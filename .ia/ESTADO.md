@@ -2,6 +2,15 @@
 
 Lo actualiza el asistente o la persona que termina una tarea. Lo más reciente arriba.
 
+## 2026-12-09 (tarde) · Claude Code
+**Hecho**
+- `docs/PROYECTO.md`: documento del juego «La Gran Obra» y de los procesos de datos (INE y Gaceta), al día con `main`. Reemplaza el PR #22, que apuntaba a la rama por defecto vieja y citaba archivos que `main` no tiene (`docs/ESTADO.md`, `.ia/PROTOCOLO.md`, `.claude/settings.json`). Pedido y aprobado por Hugo.
+- Hallazgo: los flujos programados del INE y la Gaceta corren en la rama por defecto (`claude/gracious-wright-mkglyk`); los datos del 15-11-2026 están ahí y no en `main`.
+
+**Sigue**
+- Hugo autoriza el merge del PR del documento.
+- Decidir si la rama por defecto pasa a `main` (para que los datos automáticos lleguen ahí) y si se traen los commits de datos del 15-11-2026.
+
 ## 2026-12-09 · Claude Code
 **Hecho**
 - Revisión del plan completo contra GitHub y el repositorio: `main` al día (PR #14, #15, #16, #18 y #20), sin PR abiertos; el issue #19 (acotar «empresa» y «ciudad» de los testimonios) sigue esperando a Luna; el issue #7 es el informe automático del INE.
