@@ -41,7 +41,7 @@ El repositorio contiene dos cosas:
 ## 2. Repositorio y ramas
 
 - Repositorio: `github.com/hugop1006-cpu/incerpaz-la-gran-obra`.
-- Rama de trabajo: `claude/awesome-curie-ehi971`. Todo el trabajo del sitio está ahí. **No hay pull request abierto** y no se ha fusionado a la rama principal.
+- Rama principal: `main`. Todo el trabajo del sitio está fusionado ahí (PR #14, #15, #16, #18 y #20); cada tarea nueva va en su propia rama y entra por PR. Las tareas nuevas las implementa Luna (Codex) con ENCARGO y REPORTE por GitHub; ver `.ia/COMUNICACION.md`.
 - Historial: unos 40 commits desde el 20 de octubre de 2026. Mensajes de commit en español.
 
 ---
@@ -119,7 +119,7 @@ Principios técnicos que se mantienen:
 │   ├── lib/erp/                adaptadores del ERP: local (por defecto), mock, seasoft (sin probar)
 │   ├── data/catalogo.json      generado: catálogo confiable para validar pedidos
 │   ├── data/contenido/         contenido editado desde el panel (no se sube a git)
-│   ├── test/api.test.js        12 pruebas de la API
+│   ├── test/api.test.js        15 pruebas de la API
 │   ├── crear-admin.js, respaldo.js, entrada.sh
 │   ├── README.md               variables de entorno, cuentas, seguridad
 │   ├── ERP.md                  contrato propuesto con Seasoft
@@ -158,7 +158,7 @@ Variantes del generador (variables de entorno):
 - `COMERCIO=0`: sin la parte de comercio.
 - `CONTENT_DIR`, `SITE_OUT`, `CATALOGO_OUT`: rutas de contenido y de salida.
 
-Regla: después de cambiar `site-src/` o `site/assets/`, regenerar el sitio, correr las 12 pruebas de la API y las 8 pruebas de navegador, y subir también los archivos generados.
+Regla: después de cambiar `site-src/` o `site/assets/`, regenerar el sitio, correr las 15 pruebas de la API y las 9 herramientas de navegador, y subir también los archivos generados.
 
 ---
 
@@ -287,7 +287,7 @@ Reglas mínimas para `AGENTS.md`:
 2. Trabajar en una rama propia; nunca en la principal. No publicar, no desplegar y no hacer el corte del sitio actual.
 3. No agregar dependencias de npm ni frameworks.
 4. Editar `site-src/` y `site/assets/`; regenerar con `node site-src/build.js`; no editar a mano las páginas generadas.
-5. Antes de entregar: 12 pruebas de API y 8 pruebas de navegador en verde.
+5. Antes de entregar: 15 pruebas de API y las 9 herramientas de navegador en verde.
 6. Nunca poner claves, contraseñas o tokens en archivos del repositorio.
 7. Al terminar: actualizar `.ia/ESTADO.md` y dejar un archivo en `.ia/traspasos/`.
 8. Textos de la interfaz y mensajes de commit en español.
