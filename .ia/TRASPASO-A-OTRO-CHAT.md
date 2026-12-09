@@ -13,8 +13,8 @@ Actualizado: 23 de noviembre de 2026.
 Estamos construyendo **un sitio nuevo preliminar e interno** que reemplazará a incerpaz.com y a sus tiendas. Hugo (dueño del proyecto) lo presenta al directorio y a marketing.
 
 - Repositorio: `github.com/hugop1006-cpu/incerpaz-la-gran-obra`
-- Rama de trabajo: `claude/awesome-curie-ehi971` (sin pull request; no se ha fusionado a la rama principal)
-- Las 6 tandas de los wireframes ya están hechas; el último commit está en la rama (ver `git log`)
+- Rama principal: `main`. Todo el trabajo del sitio está fusionado ahí (PR #14, #15, #16, #18 y #20). Cada tarea nueva va en su propia rama (`claude/...` o `codex/...`) y entra por PR.
+- Las 6 tandas de los wireframes y la revisión UX (prioridades 1 a 3) están hechas. Quedó al día el 9 de diciembre de 2026 (ver `git log` y `.ia/ESTADO.md`).
 
 ## 2. Qué NO se hace todavía (importante)
 
@@ -51,12 +51,12 @@ PROYECTO-INCERPAZ.md       contexto completo del proyecto
 - Decisión de Hugo: las tareas nuevas del sitio las implementa Luna (Codex en la nube) con ENCARGO y REPORTE del protocolo común. Claude, en chat o en Claude Code, diseña, escribe el ENCARGO y revisa el PR; no implementa tareas nuevas del sitio salvo que Hugo indique otra cosa para una tarea concreta. Motivo: usar Claude de forma más eficiente. Hugo sigue autorizando cada tarea, cada merge y cada deploy.
 ```sh
 node site-src/build.js                 # regenera site/ y server/data/catalogo.json
-node --test server/test/api.test.js    # 12 pruebas de la API
+node --test server/test/api.test.js    # 15 pruebas de la API
 python3 -m http.server 8080 --bind 127.0.0.1 &   # solo para tools/probar-sitio.js
 for t in sitio comercio admin proyectos pavic leads publico promos; do node tools/probar-$t.js; done
 ```
 
-Todas deben pasar antes de subir (hoy: 12 de API y 8 de navegador en verde; el servidor no sirve carpetas sin archivo, el juego se abre en `juego/index.html`). Se sube también el sitio generado. Los textos de la interfaz, la documentación y los commits van **en español**. Al terminar una tarea se actualiza `.ia/ESTADO.md`, `.ia/TAREAS.md`, `.ia/DECISIONES.md` si hubo decisiones, y se deja un archivo en `.ia/traspasos/`.
+Todas deben pasar antes de subir (hoy: 15 de API y 9 herramientas de navegador en verde; el servidor no sirve carpetas sin archivo, el juego se abre en `juego/index.html`). Se sube también el sitio generado. Los textos de la interfaz, la documentación y los commits van **en español**. Al terminar una tarea se actualiza `.ia/ESTADO.md`, `.ia/TAREAS.md`, `.ia/DECISIONES.md` si hubo decisiones, y se deja un archivo en `.ia/traspasos/`.
 
 ## 6. Lo que ya está construido
 

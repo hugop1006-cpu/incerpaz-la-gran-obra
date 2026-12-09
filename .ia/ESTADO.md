@@ -2,6 +2,16 @@
 
 Lo actualiza el asistente o la persona que termina una tarea. Lo más reciente arriba.
 
+## 2026-12-09 · Claude Code
+**Hecho**
+- Revisión del plan completo contra GitHub y el repositorio: `main` al día (PR #14, #15, #16, #18 y #20), sin PR abiertos; el issue #19 (acotar «empresa» y «ciudad» de los testimonios) sigue esperando a Luna; el issue #7 es el informe automático del INE.
+- Presentación del directorio actualizada (diapositivas: portada, hoy, etapa 1, reunión, equipo, cronograma, decisiones y cierre) y diapositiva nueva «Estado del plan» (construido, esperando a otras áreas, por decidir). Renumeradas las últimas tres.
+- Documentos al día: `PROYECTO-INCERPAZ.md` y `.ia/TRASPASO-A-OTRO-CHAT.md` (rama principal, 15 pruebas de la API y 9 herramientas de navegador); se quitó de `TAREAS.md` una fila duplicada.
+
+**Sigue**
+- Luna toma el issue #19.
+- Hugo envía los mensajes por responsable; hosting y DNS; datos de confianza (Marketing, Calidad, Legal).
+
 ## 2026-11-26 · Claude Code
 **Hecho**
 - Hugo autorizó y se fusionaron los PR de Luna: #16 (botón «Volver») y #18 (panel de confianza), este último actualizado con `main` y con el sitio regenerado. `main` verificado: sitio regenerado sin cambios, API 15 de 15 y las 9 suites de navegador en verde.
