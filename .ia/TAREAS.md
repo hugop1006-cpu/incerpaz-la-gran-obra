@@ -37,3 +37,5 @@ Estado: `pendiente` · `en curso` · `bloqueada` · `hecha`.
 | Wireframes tanda 5: calculadora de tejas por pendiente | claude-code | hecha (2026-11-21) | Pendiente mínima y ficha de la teja canal por confirmar |
 | Wireframes tanda 6: ordenar catálogo, «Nuestras marcas», enlace al juego | claude-code | hecha (2026-11-23) | Falta decidir la marca propia de tejas |
 | Marcar los productos nuevos reales | humano (Marketing) | pendiente | Desde el panel: «Destacar como nuevo hasta». Hoy ningún producto está marcado |
+| Documento del juego y de los datos (`docs/PROYECTO.md`) | claude-code | en curso | PR a `main`; espera el merge de Hugo. Reemplaza el PR #22 |
+| Rama por defecto de GitHub y datos automáticos del 15-11-2026 | humano (Hugo) | pendiente | Los flujos corren en `claude/gracious-wright-mkglyk`; sus datos no llegan a `main` |
