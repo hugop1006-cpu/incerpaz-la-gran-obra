@@ -2,6 +2,9 @@
 
 Este archivo es la fuente única de reglas del proyecto. Codex lo lee directamente; Claude Code lo lee a través de `CLAUDE.md`.
 
+## Protocolo de trabajo
+Este repositorio es público, por eso aquí no se copia el protocolo de trabajo entre asistentes. Rigen las instrucciones globales del dueño del repositorio (las que recibe cada asistente fuera de este repositorio). Este archivo solo agrega lo propio del proyecto y puede ser más estricto, nunca más permisivo. En este repositorio el estado de trabajo vive en `.ia/ESTADO.md`.
+
 ## Antes de empezar
 1. Lee `PROYECTO-INCERPAZ.md` (contexto completo) y `.ia/ESTADO.md` (en qué va el trabajo).
 2. Revisa `.ia/TAREAS.md` y toma solo tareas asignadas a ti o sin responsable.
