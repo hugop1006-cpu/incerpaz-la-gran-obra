@@ -1,0 +1,180 @@
+fecha,fuente,serie,periodo,anterior,nuevo
+2026-12-16,permisos_superficie,TOTAL,2026-01,114254.19800000002,114604.69800000002
+2026-12-16,permisos_superficie,APROBACIÓN DE PLANOS DE CONSTRUCCIÓN,2026-01,102476.82999999999,102827.32999999999
+2026-12-16,permisos_superficie,TOTAL,2026-02,136392.17999999996,136752.87999999998
+2026-12-16,permisos_superficie,LEGALIZACIÓN Y REGULARIZACIÓN,2026-02,6530.58,6891.279999999999
+2026-12-16,permisos_superficie,TOTAL,2026-03,128927.64,130369.30999999998
+2026-12-16,permisos_superficie,APROBACIÓN DE PLANOS DE CONSTRUCCIÓN,2026-03,125243.4,126685.06999999999
+2026-12-16,permisos_superficie,TOTAL,2026-04,92101.09,92553.09
+2026-12-16,permisos_superficie,LEGALIZACIÓN Y REGULARIZACIÓN,2026-04,9228.84,9680.84
+2026-12-16,permisos_superficie,TOTAL,2026-05,87775.35999999999,89076.29
+2026-12-16,permisos_superficie,APROBACIÓN DE PLANOS DE CONSTRUCCIÓN,2026-05,86013.52999999998,87314.45999999999
+2026-12-16,permisos_superficie,TOTAL,2026-06,100161.82,101894.65000000001
+2026-12-16,permisos_superficie,APROBACIÓN DE PLANOS DE CONSTRUCCIÓN,2026-06,94569.94,95617.57
+2026-12-16,permisos_superficie,OTROS,2026-06,0.0,685.2
+2026-12-16,permisos_superficie,TOTAL,2026-07,69472.25000000001,71709.78000000001
+2026-12-16,permisos_superficie,APROBACIÓN DE PLANOS DE CONSTRUCCIÓN,2026-07,67547.77,67291.77
+2026-12-16,permisos_superficie,LEGALIZACIÓN Y REGULARIZACIÓN,2026-07,1121.74,3615.2700000000004
+2026-12-16,permisos_superficie,TOTAL,2026-08,42008.93,53272.950000000004
+2026-12-16,permisos_superficie,APROBACIÓN DE PLANOS DE CONSTRUCCIÓN,2026-08,38185.79,48743.490000000005
+2026-12-16,permisos_superficie,LEGALIZACIÓN Y REGULARIZACIÓN,2026-08,2696.6,3735.83
+2026-12-16,permisos_superficie,OTROS,2026-08,1126.54,793.63
+2026-12-16,permisos_numero,TOTAL,2026-01,226.0,227.0
+2026-12-16,permisos_numero,APROBACIÓN DE PLANOS DE CONSTRUCCIÓN,2026-01,202.0,203.0
+2026-12-16,permisos_numero,TOTAL,2026-03,204.0,206.0
+2026-12-16,permisos_numero,APROBACIÓN DE PLANOS DE CONSTRUCCIÓN,2026-03,192.0,194.0
+2026-12-16,permisos_numero,TOTAL,2026-04,227.0,228.0
+2026-12-16,permisos_numero,LEGALIZACIÓN Y REGULARIZACIÓN,2026-04,17.0,18.0
+2026-12-16,permisos_numero,TOTAL,2026-05,171.0,179.0
+2026-12-16,permisos_numero,APROBACIÓN DE PLANOS DE CONSTRUCCIÓN,2026-05,165.0,173.0
+2026-12-16,permisos_numero,TOTAL,2026-06,191.0,196.0
+2026-12-16,permisos_numero,APROBACIÓN DE PLANOS DE CONSTRUCCIÓN,2026-06,178.0,181.0
+2026-12-16,permisos_numero,OTROS,2026-06,0.0,2.0
+2026-12-16,permisos_numero,TOTAL,2026-07,240.0,244.0
+2026-12-16,permisos_numero,LEGALIZACIÓN Y REGULARIZACIÓN,2026-07,5.0,9.0
+2026-12-16,permisos_numero,TOTAL,2026-08,179.0,228.0
+2026-12-16,permisos_numero,APROBACIÓN DE PLANOS DE CONSTRUCCIÓN,2026-08,154.0,210.0
+2026-12-16,permisos_numero,LEGALIZACIÓN Y REGULARIZACIÓN,2026-08,16.0,8.0
+2026-12-16,permisos_numero,OTROS,2026-08,9.0,10.0
+2026-12-16,imp_cuci,valor|TOTAL,2026-09,1121.2433700000001,1153.3853380000005
+2026-12-16,imp_cuci,valor|ANIMALES VIVOS Y PRODUCTOS ALIMENTICIOS,2026-09,64.598351,67.31568
+2026-12-16,imp_cuci,valor|Animales vivos,2026-09,1.2277959999999999,1.5474879999999998
+2026-12-16,imp_cuci,valor|Carne y preparados de carne,2026-09,0.7213289999999999,0.795275
+2026-12-16,imp_cuci,valor|Productos lácteos y huevos de ave,2026-09,1.21742,1.358981
+2026-12-16,imp_cuci,valor|Cereales y preparados de cereales,2026-09,19.114510999999997,19.34544
+2026-12-16,imp_cuci,valor|Legumbres y frutas,2026-09,4.465196000000001,4.645066000000001
+2026-12-16,imp_cuci,"valor|Azúcares, preparados de azúcar y miel",2026-09,3.313899,3.322768999999999
+2026-12-16,imp_cuci,"valor|Café, té, cacao, especias y sus preparados",2026-09,7.883424999999999,8.159956
+2026-12-16,imp_cuci,"valor|Torta de Soya, Torta de Girasol y Cereales",2026-09,5.5022,5.861505
+2026-12-16,imp_cuci,valor|Productos y preparados comestibles diversos,2026-09,20.216480000000008,21.343105000000005
+2026-12-16,imp_cuci,valor|BEBIDAS Y TABACO,2026-09,5.882498,5.995932
+2026-12-16,imp_cuci,valor|Bebidas,2026-09,4.692935,4.806369
+2026-12-16,imp_cuci,valor|MATERIALES CRUDOS NO COMESTIBLES,2026-09,11.28429,12.041628999999999
+2026-12-16,imp_cuci,valor|Caucho en bruto (incluso el caucho sintético y regenerado),2026-09,0.111241,0.11466900000000002
+2026-12-16,imp_cuci,valor|Pasta y desperdicio de papel,2026-09,2.743558,3.004212
+2026-12-16,imp_cuci,valor|Fibras textiles y desperdicios,2026-09,3.28228,3.4264959999999998
+2026-12-16,imp_cuci,valor|Abonos en bruto y minerales en bruto,2026-09,0.7899230000000002,0.8652830000000001
+2026-12-16,imp_cuci,valor|Minerales y desechos de metales,2026-09,1.220532,1.222019
+2026-12-16,imp_cuci,valor|Productos animales y vegetales en bruto,2026-09,2.019521,2.2917150000000004
+2026-12-16,imp_cuci,valor|COMBUSTIBLES Y LUBRICANTES MINERALES,2026-09,403.114904,405.75989200000004
+2026-12-16,imp_cuci,"valor|Petróleo, productos derivados del petróleo y productos conexos(1)",2026-09,402.94601700000004,405.59100500000005
+2026-12-16,imp_cuci,"valor|ACEITES, GRASAS DE ORIGEN ANIMAL Y VEGETAL",2026-09,1.9300760000000001,2.154846
+2026-12-16,imp_cuci,"valor|Aceites y grasas fijos de origen vegetal, en bruto, refinados o fraccionados",2026-09,0.490925,0.587231
+2026-12-16,imp_cuci,"valor|Aceites y grasas de origen animal y vegetal, elaborados",2026-09,1.075612,1.204076
+2026-12-16,imp_cuci,valor|PRODUCTOS QUÍMICOS Y PRODUCTOS CONEXOS,2026-09,160.93246600000003,165.919874
+2026-12-16,imp_cuci,valor|Productos químicos,2026-09,9.909371999999998,9.983725
+2026-12-16,imp_cuci,valor|Productos químicos inorgánicos,2026-09,8.938162999999998,9.392306
+2026-12-16,imp_cuci,"valor|Materias tintóreas, curtientes y colorantes",2026-09,5.220625999999999,5.273016999999999
+2026-12-16,imp_cuci,valor|Productos medicinales y farmacéuticos,2026-09,20.560298,21.273725999999996
+2026-12-16,imp_cuci,valor|Aceites esenciales,2026-09,22.600233000000003,23.109604
+2026-12-16,imp_cuci,valor|Abonos,2026-09,10.382717000000003,10.562509
+2026-12-16,imp_cuci,valor|Plásticos en formas primarias,2026-09,21.675507000000007,22.31182800000001
+2026-12-16,imp_cuci,valor|Plásticos en formas no primarias,2026-09,8.533315,9.375321000000001
+2026-12-16,imp_cuci,valor|Materias y productos químicos,2026-09,53.112235,54.637838
+2026-12-16,imp_cuci,"valor|ARTÍCULOS MANUFACTURADOS, CLASIFICADOS PRINCIPALMENTE SEGÚN EL MATERIAL",2026-09,103.19481200000004,108.19787800000005
+2026-12-16,imp_cuci,valor|Manufacturas de caucho,2026-09,11.706989999999998,12.287577000000004
+2026-12-16,imp_cuci,valor|Manufacturas de corcho y de madera,2026-09,3.31555,3.510445
+2026-12-16,imp_cuci,"valor|Papel, cartón y artículos de pasta de papel",2026-09,12.864494,13.347662999999995
+2026-12-16,imp_cuci,"valor|Hilados, tejidos, artículos confeccionados de fibras textiles",2026-09,8.966551999999998,9.199248999999998
+2026-12-16,imp_cuci,valor|Manufacturas de minerales no metálicos,2026-09,8.46713,8.819294999999997
+2026-12-16,imp_cuci,valor|Hierro y acero,2026-09,28.458581,30.529612
+2026-12-16,imp_cuci,valor|Metales no ferrosos,2026-09,6.132649000000002,6.14625
+2026-12-16,imp_cuci,valor|Manufacturas de metales,2026-09,23.249817000000043,24.324738000000046
+2026-12-16,imp_cuci,valor|MAQUINARIA Y EQUIPO DE TRANSPORTE,2026-09,317.201269,330.771147
+2026-12-16,imp_cuci,valor|Maquinaria y equipo generadores de fuerza,2026-09,8.550231000000004,8.731792000000004
+2026-12-16,imp_cuci,valor|Maquinarias especiales para determinadas industrias,2026-09,91.48121500000002,95.85443299999997
+2026-12-16,imp_cuci,valor|Máquinas para trabajar metales,2026-09,1.430169,1.435226
+2026-12-16,imp_cuci,"valor|Maquinas y equipo industrial en general n.e.p.; y partes de y piezas de maquinas, n.e.p.",2026-09,39.64433900000002,41.68472500000002
+2026-12-16,imp_cuci,valor|Máquinas de oficina y máquinas de procesamiento automático de datos,2026-09,7.493866999999995,7.792489999999998
+2026-12-16,imp_cuci,valor|Aparatos y equipo para telecomunicaciones y para grabación y reproducción de sonido,2026-09,14.771198999999994,15.149616000000002
+2026-12-16,imp_cuci,"valor|Maquinaria, aparatos y artefactos eléctricos",2026-09,33.00832100000004,34.20803800000002
+2026-12-16,imp_cuci,valor|Vehículos de Carretera (incluso aerodeslizadores),2026-09,120.449371,125.53729099999995
+2026-12-16,imp_cuci,valor|Otro equipo de transporte,2026-09,0.372557,0.377536
+2026-12-16,imp_cuci,valor|ARTÍCULOS MANUFACTURADOS DIVERSOS,2026-09,51.751022000000006,53.87311899999998
+2026-12-16,imp_cuci,"valor|Edificios prefabricados; artefactos y accesorios sanitarios y para sistemas de conducción de aguas, calefacción y alumbrado n.e.p.",2026-09,1.8500159999999999,1.9559400000000002
+2026-12-16,imp_cuci,valor|Muebles y sus partes,2026-09,3.1544140000000014,3.2608250000000005
+2026-12-16,imp_cuci,"valor|Artículos de viaje, bolsos de mano y artículos análogos",2026-09,0.907357,0.9451019999999999
+2026-12-16,imp_cuci,valor|Prendas y accesorios de vestir,2026-09,3.2943230000000003,3.426247000000001
+2026-12-16,imp_cuci,valor|Calzado,2026-09,6.615802000000001,6.8041480000000005
+2026-12-16,imp_cuci,"valor|Instrumentos y Aparatos profesionales, Científicos y de Control n.e.p.",2026-09,8.922918999999998,9.339333999999996
+2026-12-16,imp_cuci,"valor|Aparatos, equipos y materiales fotográficos y artículos de óptica, n.e.p., relojes",2026-09,1.140696,1.221061
+2026-12-16,imp_cuci,valor|Artículos manufacturados diversos n.e.p.,2026-09,25.865495000000003,26.920461999999983
+2026-12-16,imp_cuci,valor|Efectos Personales,2026-09,0.339768,0.34142700000000004
+2026-12-16,imp_cuci,volumen|TOTAL,2026-09,578068.9839999999,593517.3559999999
+2026-12-16,imp_cuci,volumen|ANIMALES VIVOS Y PRODUCTOS ALIMENTICIOS,2026-09,61662.90300000002,63136.626000000004
+2026-12-16,imp_cuci,volumen|Animales vivos,2026-09,11.456,13.787
+2026-12-16,imp_cuci,volumen|Carne y preparados de carne,2026-09,566.315,621.3900000000001
+2026-12-16,imp_cuci,volumen|Productos lácteos y huevos de ave,2026-09,494.40299999999996,548.6389999999999
+2026-12-16,imp_cuci,volumen|Cereales y preparados de cereales,2026-09,43741.49200000001,44254.071
+2026-12-16,imp_cuci,volumen|Legumbres y frutas,2026-09,5778.2159999999985,6080.655
+2026-12-16,imp_cuci,"volumen|Azúcares, preparados de azúcar y miel",2026-09,2097.703,2101.1140000000005
+2026-12-16,imp_cuci,"volumen|Café, té, cacao, especias y sus preparados",2026-09,1934.6140000000003,2012.0499999999997
+2026-12-16,imp_cuci,"volumen|Torta de Soya, Torta de Girasol y Cereales",2026-09,3160.069,3316.1169999999997
+2026-12-16,imp_cuci,volumen|Productos y preparados comestibles diversos,2026-09,3294.152,3604.32
+2026-12-16,imp_cuci,volumen|BEBIDAS Y TABACO,2026-09,6376.638,6543.205999999999
+2026-12-16,imp_cuci,volumen|Bebidas,2026-09,6250.159,6416.726999999999
+2026-12-16,imp_cuci,volumen|MATERIALES CRUDOS NO COMESTIBLES,2026-09,20003.438999999995,21318.003999999997
+2026-12-16,imp_cuci,volumen|Caucho en bruto (incluso el caucho sintético y regenerado),2026-09,63.081,65.51100000000001
+2026-12-16,imp_cuci,volumen|Pasta y desperdicio de papel,2026-09,4770.753999999999,5241.753999999999
+2026-12-16,imp_cuci,volumen|Fibras textiles y desperdicios,2026-09,1091.5210000000002,1117.216
+2026-12-16,imp_cuci,volumen|Abonos en bruto y minerales en bruto,2026-09,7329.710999999999,8067.921
+2026-12-16,imp_cuci,volumen|Minerales y desechos de metales,2026-09,5038.423000000001,5038.495
+2026-12-16,imp_cuci,volumen|Productos animales y vegetales en bruto,2026-09,448.902,526.0600000000002
+2026-12-16,imp_cuci,volumen|COMBUSTIBLES Y LUBRICANTES MINERALES,2026-09,252866.31999999995,254331.17499999996
+2026-12-16,imp_cuci,"volumen|Petróleo, productos derivados del petróleo y productos conexos(1)",2026-09,252260.18899999995,253725.04399999997
+2026-12-16,imp_cuci,"volumen|ACEITES, GRASAS DE ORIGEN ANIMAL Y VEGETAL",2026-09,989.145,1111.157
+2026-12-16,imp_cuci,"volumen|Aceites y grasas fijos de origen vegetal, en bruto, refinados o fraccionados",2026-09,198.65,249.183
+2026-12-16,imp_cuci,"volumen|Aceites y grasas de origen animal y vegetal, elaborados",2026-09,540.03,611.5089999999999
+2026-12-16,imp_cuci,volumen|PRODUCTOS QUÍMICOS Y PRODUCTOS CONEXOS,2026-09,74670.833,76840.17800000001
+2026-12-16,imp_cuci,volumen|Productos químicos,2026-09,3792.7940000000003,3811.871
+2026-12-16,imp_cuci,volumen|Productos químicos inorgánicos,2026-09,8224.356,8651.159
+2026-12-16,imp_cuci,"volumen|Materias tintóreas, curtientes y colorantes",2026-09,2037.432,2050.8759999999993
+2026-12-16,imp_cuci,volumen|Productos medicinales y farmacéuticos,2026-09,605.569,635.1149999999997
+2026-12-16,imp_cuci,volumen|Aceites esenciales,2026-09,11754.446999999998,11920.828000000001
+2026-12-16,imp_cuci,volumen|Abonos,2026-09,11003.65,11190.470000000001
+2026-12-16,imp_cuci,volumen|Plásticos en formas primarias,2026-09,17249.881999999998,17683.134000000002
+2026-12-16,imp_cuci,volumen|Plásticos en formas no primarias,2026-09,3283.48,3552.6609999999996
+2026-12-16,imp_cuci,volumen|Materias y productos químicos,2026-09,16719.222999999994,17344.064000000006
+2026-12-16,imp_cuci,"volumen|ARTÍCULOS MANUFACTURADOS, CLASIFICADOS PRINCIPALMENTE SEGÚN EL MATERIAL",2026-09,91568.23000000001,97386.79500000003
+2026-12-16,imp_cuci,volumen|Manufacturas de caucho,2026-09,5128.451999999999,5454.210000000002
+2026-12-16,imp_cuci,volumen|Manufacturas de corcho y de madera,2026-09,6928.123000000001,7286.349000000002
+2026-12-16,imp_cuci,"volumen|Papel, cartón y artículos de pasta de papel",2026-09,9913.564999999999,10291.445999999996
+2026-12-16,imp_cuci,"volumen|Hilados, tejidos, artículos confeccionados de fibras textiles",2026-09,5035.958000000002,5202.947000000004
+2026-12-16,imp_cuci,volumen|Manufacturas de minerales no metálicos,2026-09,13802.160000000005,14536.384000000004
+2026-12-16,imp_cuci,volumen|Hierro y acero,2026-09,39932.53199999999,43246.702000000005
+2026-12-16,imp_cuci,volumen|Metales no ferrosos,2026-09,1408.6889999999999,1418.651
+2026-12-16,imp_cuci,volumen|Manufacturas de metales,2026-09,9403.61100000001,9934.96600000001
+2026-12-16,imp_cuci,volumen|MAQUINARIA Y EQUIPO DE TRANSPORTE,2026-09,53802.592000000004,56059.728
+2026-12-16,imp_cuci,volumen|Maquinaria y equipo generadores de fuerza,2026-09,1900.0239999999997,1939.3550000000002
+2026-12-16,imp_cuci,volumen|Maquinarias especiales para determinadas industrias,2026-09,18317.219999999998,19252.322000000004
+2026-12-16,imp_cuci,volumen|Máquinas para trabajar metales,2026-09,496.16999999999996,497.54900000000004
+2026-12-16,imp_cuci,"volumen|Maquinas y equipo industrial en general n.e.p.; y partes de y piezas de maquinas, n.e.p.",2026-09,6208.181000000003,6531.195999999997
+2026-12-16,imp_cuci,volumen|Máquinas de oficina y máquinas de procesamiento automático de datos,2026-09,233.27099999999996,241.55100000000004
+2026-12-16,imp_cuci,volumen|Aparatos y equipo para telecomunicaciones y para grabación y reproducción de sonido,2026-09,960.3199999999996,993.8259999999998
+2026-12-16,imp_cuci,"volumen|Maquinaria, aparatos y artefactos eléctricos",2026-09,6848.747000000004,7036.426000000007
+2026-12-16,imp_cuci,volumen|Vehículos de Carretera (incluso aerodeslizadores),2026-09,18822.724000000006,19544.206000000002
+2026-12-16,imp_cuci,volumen|Otro equipo de transporte,2026-09,15.935000000000002,23.297
+2026-12-16,imp_cuci,volumen|ARTÍCULOS MANUFACTURADOS DIVERSOS,2026-09,15851.996000000014,16513.541000000016
+2026-12-16,imp_cuci,"volumen|Edificios prefabricados; artefactos y accesorios sanitarios y para sistemas de conducción de aguas, calefacción y alumbrado n.e.p.",2026-09,943.2649999999999,1037.491
+2026-12-16,imp_cuci,volumen|Muebles y sus partes,2026-09,1384.1650000000002,1427.7589999999998
+2026-12-16,imp_cuci,"volumen|Artículos de viaje, bolsos de mano y artículos análogos",2026-09,363.0039999999999,377.27199999999993
+2026-12-16,imp_cuci,volumen|Prendas y accesorios de vestir,2026-09,412.878,421.767
+2026-12-16,imp_cuci,volumen|Calzado,2026-09,1296.6990000000008,1381.3740000000007
+2026-12-16,imp_cuci,"volumen|Instrumentos y Aparatos profesionales, Científicos y de Control n.e.p.",2026-09,598.9859999999993,617.6609999999995
+2026-12-16,imp_cuci,"volumen|Aparatos, equipos y materiales fotográficos y artículos de óptica, n.e.p., relojes",2026-09,132.09300000000002,132.96200000000007
+2026-12-16,imp_cuci,volumen|Artículos manufacturados diversos n.e.p.,2026-09,10720.906000000014,11117.255000000016
+2026-12-16,imp_cuci,volumen|Efectos Personales,2026-09,165.009,165.06700000000004
+2026-12-16,imp_micro_2026,Alambre de hierro o acero (7217)|t,2026-09,890.71,972.65
+2026-12-16,imp_micro_2026,Alambre de hierro o acero (7217)|usd,2026-09,826832.0,917937.0
+2026-12-16,imp_micro_2026,Baldosas y revestimientos ceramicos (6907)|t,2026-09,5135.788,5248.99
+2026-12-16,imp_micro_2026,Baldosas y revestimientos ceramicos (6907)|usd,2026-09,1654441.0,1695644.0
+2026-12-16,imp_micro_2026,Barras corrugadas (7214.20)|t,2026-09,6706.341,7057.483
+2026-12-16,imp_micro_2026,Barras corrugadas (7214.20)|usd,2026-09,4654049.0,4924114.0
+2026-12-16,imp_micro_2026,Barras de acero aleado (7228)|t,2026-09,451.159,453.691
+2026-12-16,imp_micro_2026,Barras de acero aleado (7228)|usd,2026-09,437887.0,440312.0
+2026-12-16,imp_micro_2026,Barras de acero aleado (7228)|filas,2026-09,9.0,10.0
+2026-12-16,imp_micro_2026,Otras barras laminadas (7214 sin corrugadas)|t,2026-09,1874.171,1874.362
+2026-12-16,imp_micro_2026,Otras barras laminadas (7214 sin corrugadas)|usd,2026-09,1310212.0,1310403.0
+2026-12-16,imp_micro_2026,Perfiles (7216)|t,2026-09,3573.067,3951.825
+2026-12-16,imp_micro_2026,Perfiles (7216)|usd,2026-09,2581631.0,2817067.0
+2026-12-16,imp_micro_2026,Perfiles (7216)|filas,2026-09,55.0,61.0

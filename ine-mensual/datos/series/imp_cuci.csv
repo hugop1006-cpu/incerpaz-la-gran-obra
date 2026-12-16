@@ -415,7 +415,8 @@ serie,periodo,valor,preliminar,valor_inicial,desde
 "valor|ACEITES, GRASAS DE ORIGEN ANIMAL Y VEGETAL",2026-06,1.3646759999999998,0,1.3646759999999998,2026-11-11
 "valor|ACEITES, GRASAS DE ORIGEN ANIMAL Y VEGETAL",2026-07,2.056299,0,2.056299,2026-11-11
 "valor|ACEITES, GRASAS DE ORIGEN ANIMAL Y VEGETAL",2026-08,1.326842,0,1.326842,2026-11-11
-"valor|ACEITES, GRASAS DE ORIGEN ANIMAL Y VEGETAL",2026-09,1.9300760000000001,0,1.9300760000000001,2026-11-11
+"valor|ACEITES, GRASAS DE ORIGEN ANIMAL Y VEGETAL",2026-09,2.154846,0,1.9300760000000001,2026-11-11
+"valor|ACEITES, GRASAS DE ORIGEN ANIMAL Y VEGETAL",2026-10,2.318415,0,2.318415,2026-12-16
 valor|ANIMALES VIVOS Y PRODUCTOS ALIMENTICIOS,1992-01,12.850432,0,12.850432,2026-11-11
 valor|ANIMALES VIVOS Y PRODUCTOS ALIMENTICIOS,1992-02,8.967099,0,8.967099,2026-11-11
 valor|ANIMALES VIVOS Y PRODUCTOS ALIMENTICIOS,1992-03,6.153443000000001,0,6.153443000000001,2026-11-11
@@ -832,7 +833,8 @@ valor|ANIMALES VIVOS Y PRODUCTOS ALIMENTICIOS,2026-05,44.43886,0,44.43886,2026-1
 valor|ANIMALES VIVOS Y PRODUCTOS ALIMENTICIOS,2026-06,43.795162000000005,0,43.795162000000005,2026-11-11
 valor|ANIMALES VIVOS Y PRODUCTOS ALIMENTICIOS,2026-07,62.549693000000005,0,62.549693000000005,2026-11-11
 valor|ANIMALES VIVOS Y PRODUCTOS ALIMENTICIOS,2026-08,56.702622,0,56.702622,2026-11-11
-valor|ANIMALES VIVOS Y PRODUCTOS ALIMENTICIOS,2026-09,64.598351,0,64.598351,2026-11-11
+valor|ANIMALES VIVOS Y PRODUCTOS ALIMENTICIOS,2026-09,67.31568,0,64.598351,2026-11-11
+valor|ANIMALES VIVOS Y PRODUCTOS ALIMENTICIOS,2026-10,61.39514799999999,0,61.39514799999999,2026-12-16
 valor|ARTÍCULOS MANUFACTURADOS DIVERSOS,1992-01,6.364767,0,6.364767,2026-11-11
 valor|ARTÍCULOS MANUFACTURADOS DIVERSOS,1992-02,7.541904000000001,0,7.541904000000001,2026-11-11
 valor|ARTÍCULOS MANUFACTURADOS DIVERSOS,1992-03,5.739576,0,5.739576,2026-11-11
@@ -1249,7 +1251,8 @@ valor|ARTÍCULOS MANUFACTURADOS DIVERSOS,2026-05,39.193689000000006,0,39.1936890
 valor|ARTÍCULOS MANUFACTURADOS DIVERSOS,2026-06,42.37655200000001,0,42.37655200000001,2026-11-11
 valor|ARTÍCULOS MANUFACTURADOS DIVERSOS,2026-07,63.62589999999999,0,63.62589999999999,2026-11-11
 valor|ARTÍCULOS MANUFACTURADOS DIVERSOS,2026-08,57.86841900000001,0,57.86841900000001,2026-11-11
-valor|ARTÍCULOS MANUFACTURADOS DIVERSOS,2026-09,51.751022000000006,0,51.751022000000006,2026-11-11
+valor|ARTÍCULOS MANUFACTURADOS DIVERSOS,2026-09,53.87311899999998,0,51.751022000000006,2026-11-11
+valor|ARTÍCULOS MANUFACTURADOS DIVERSOS,2026-10,59.529167,0,59.529167,2026-12-16
 "valor|ARTÍCULOS MANUFACTURADOS, CLASIFICADOS PRINCIPALMENTE SEGÚN EL MATERIAL",1992-01,16.772952,0,16.772952,2026-11-11
 "valor|ARTÍCULOS MANUFACTURADOS, CLASIFICADOS PRINCIPALMENTE SEGÚN EL MATERIAL",1992-02,20.158307,0,20.158307,2026-11-11
 "valor|ARTÍCULOS MANUFACTURADOS, CLASIFICADOS PRINCIPALMENTE SEGÚN EL MATERIAL",1992-03,12.29539,0,12.29539,2026-11-11
@@ -1666,7 +1669,8 @@ valor|ARTÍCULOS MANUFACTURADOS DIVERSOS,2026-09,51.751022000000006,0,51.7510220
 "valor|ARTÍCULOS MANUFACTURADOS, CLASIFICADOS PRINCIPALMENTE SEGÚN EL MATERIAL",2026-06,91.043899,0,91.043899,2026-11-11
 "valor|ARTÍCULOS MANUFACTURADOS, CLASIFICADOS PRINCIPALMENTE SEGÚN EL MATERIAL",2026-07,145.48233099999996,0,145.48233099999996,2026-11-11
 "valor|ARTÍCULOS MANUFACTURADOS, CLASIFICADOS PRINCIPALMENTE SEGÚN EL MATERIAL",2026-08,110.61779599999997,0,110.61779599999997,2026-11-11
-"valor|ARTÍCULOS MANUFACTURADOS, CLASIFICADOS PRINCIPALMENTE SEGÚN EL MATERIAL",2026-09,103.19481200000004,0,103.19481200000004,2026-11-11
+"valor|ARTÍCULOS MANUFACTURADOS, CLASIFICADOS PRINCIPALMENTE SEGÚN EL MATERIAL",2026-09,108.19787800000005,0,103.19481200000004,2026-11-11
+"valor|ARTÍCULOS MANUFACTURADOS, CLASIFICADOS PRINCIPALMENTE SEGÚN EL MATERIAL",2026-10,108.21127100000001,0,108.21127100000001,2026-12-16
 valor|Abonos,1992-01,0.7137740000000001,0,0.7137740000000001,2026-11-11
 valor|Abonos,1992-02,0.7403559999999999,0,0.7403559999999999,2026-11-11
 valor|Abonos,1992-03,0.056523,0,0.056523,2026-11-11
@@ -2083,7 +2087,8 @@ valor|Abonos,2026-05,3.7215399999999996,0,3.7215399999999996,2026-11-11
 valor|Abonos,2026-06,3.1802259999999998,0,3.1802259999999998,2026-11-11
 valor|Abonos,2026-07,9.955263999999998,0,9.955263999999998,2026-11-11
 valor|Abonos,2026-08,8.387801999999999,0,8.387801999999999,2026-11-11
-valor|Abonos,2026-09,10.382717000000003,0,10.382717000000003,2026-11-11
+valor|Abonos,2026-09,10.562509,0,10.382717000000003,2026-11-11
+valor|Abonos,2026-10,19.060567999999996,0,19.060567999999996,2026-12-16
 valor|Abonos en bruto y minerales en bruto,1992-01,0.608228,0,0.608228,2026-11-11
 valor|Abonos en bruto y minerales en bruto,1992-02,0.25692,0,0.25692,2026-11-11
 valor|Abonos en bruto y minerales en bruto,1992-03,0.20398299999999994,0,0.20398299999999994,2026-11-11
@@ -2500,7 +2505,8 @@ valor|Abonos en bruto y minerales en bruto,2026-05,1.407781,0,1.407781,2026-11-1
 valor|Abonos en bruto y minerales en bruto,2026-06,0.9326139999999998,0,0.9326139999999998,2026-11-11
 valor|Abonos en bruto y minerales en bruto,2026-07,1.3723789999999998,0,1.3723789999999998,2026-11-11
 valor|Abonos en bruto y minerales en bruto,2026-08,0.5801740000000001,0,0.5801740000000001,2026-11-11
-valor|Abonos en bruto y minerales en bruto,2026-09,0.7899230000000002,0,0.7899230000000002,2026-11-11
+valor|Abonos en bruto y minerales en bruto,2026-09,0.8652830000000001,0,0.7899230000000002,2026-11-11
+valor|Abonos en bruto y minerales en bruto,2026-10,1.6765180000000004,0,1.6765180000000004,2026-12-16
 valor|Aceites esenciales,1992-01,0.850841,0,0.850841,2026-11-11
 valor|Aceites esenciales,1992-02,0.878215,0,0.878215,2026-11-11
 valor|Aceites esenciales,1992-03,1.052621,0,1.052621,2026-11-11
@@ -2917,7 +2923,8 @@ valor|Aceites esenciales,2026-05,16.837166000000003,0,16.837166000000003,2026-11
 valor|Aceites esenciales,2026-06,15.924462000000002,0,15.924462000000002,2026-11-11
 valor|Aceites esenciales,2026-07,29.587186999999997,0,29.587186999999997,2026-11-11
 valor|Aceites esenciales,2026-08,22.304096999999995,0,22.304096999999995,2026-11-11
-valor|Aceites esenciales,2026-09,22.600233000000003,0,22.600233000000003,2026-11-11
+valor|Aceites esenciales,2026-09,23.109604,0,22.600233000000003,2026-11-11
+valor|Aceites esenciales,2026-10,25.884178999999996,0,25.884178999999996,2026-12-16
 valor|Aceites y grasas de origen animal,1992-01,0.07085899999999999,0,0.07085899999999999,2026-11-11
 valor|Aceites y grasas de origen animal,1992-02,0.001031,0,0.001031,2026-11-11
 valor|Aceites y grasas de origen animal,1992-03,0.056034,0,0.056034,2026-11-11
@@ -3333,6 +3340,7 @@ valor|Aceites y grasas de origen animal,2026-06,0.6682809999999999,0,0.668280999
 valor|Aceites y grasas de origen animal,2026-07,0.586383,0,0.586383,2026-11-11
 valor|Aceites y grasas de origen animal,2026-08,0.249376,0,0.249376,2026-11-11
 valor|Aceites y grasas de origen animal,2026-09,0.363539,0,0.363539,2026-11-11
+valor|Aceites y grasas de origen animal,2026-10,0.425497,0,0.425497,2026-12-16
 "valor|Aceites y grasas de origen animal y vegetal, elaborados",1992-01,0.01476,0,0.01476,2026-11-11
 "valor|Aceites y grasas de origen animal y vegetal, elaborados",1992-02,0.033458,0,0.033458,2026-11-11
 "valor|Aceites y grasas de origen animal y vegetal, elaborados",1992-03,0.082035,0,0.082035,2026-11-11
@@ -3745,7 +3753,8 @@ valor|Aceites y grasas de origen animal,2026-09,0.363539,0,0.363539,2026-11-11
 "valor|Aceites y grasas de origen animal y vegetal, elaborados",2026-06,0.283764,0,0.283764,2026-11-11
 "valor|Aceites y grasas de origen animal y vegetal, elaborados",2026-07,0.764751,0,0.764751,2026-11-11
 "valor|Aceites y grasas de origen animal y vegetal, elaborados",2026-08,0.43709200000000004,0,0.43709200000000004,2026-11-11
-"valor|Aceites y grasas de origen animal y vegetal, elaborados",2026-09,1.075612,0,1.075612,2026-11-11
+"valor|Aceites y grasas de origen animal y vegetal, elaborados",2026-09,1.204076,0,1.075612,2026-11-11
+"valor|Aceites y grasas de origen animal y vegetal, elaborados",2026-10,0.9560440000000001,0,0.9560440000000001,2026-12-16
 "valor|Aceites y grasas fijos de origen vegetal, en bruto, refinados o fraccionados",1992-01,0.831681,0,0.831681,2026-11-11
 "valor|Aceites y grasas fijos de origen vegetal, en bruto, refinados o fraccionados",1992-02,0.020149,0,0.020149,2026-11-11
 "valor|Aceites y grasas fijos de origen vegetal, en bruto, refinados o fraccionados",1992-03,0.098585,0,0.098585,2026-11-11
@@ -4162,7 +4171,8 @@ valor|Aceites y grasas de origen animal,2026-09,0.363539,0,0.363539,2026-11-11
 "valor|Aceites y grasas fijos de origen vegetal, en bruto, refinados o fraccionados",2026-06,0.412631,0,0.412631,2026-11-11
 "valor|Aceites y grasas fijos de origen vegetal, en bruto, refinados o fraccionados",2026-07,0.705165,0,0.705165,2026-11-11
 "valor|Aceites y grasas fijos de origen vegetal, en bruto, refinados o fraccionados",2026-08,0.640374,0,0.640374,2026-11-11
-"valor|Aceites y grasas fijos de origen vegetal, en bruto, refinados o fraccionados",2026-09,0.490925,0,0.490925,2026-11-11
+"valor|Aceites y grasas fijos de origen vegetal, en bruto, refinados o fraccionados",2026-09,0.587231,0,0.490925,2026-11-11
+"valor|Aceites y grasas fijos de origen vegetal, en bruto, refinados o fraccionados",2026-10,0.9368739999999999,0,0.9368739999999999,2026-12-16
 valor|Animales vivos,1992-01,0.062334,0,0.062334,2026-11-11
 valor|Animales vivos,1992-02,0.08622900000000001,0,0.08622900000000001,2026-11-11
 valor|Animales vivos,1992-03,0.10797400000000001,0,0.10797400000000001,2026-11-11
@@ -4579,7 +4589,8 @@ valor|Animales vivos,2026-05,2.095339,0,2.095339,2026-11-11
 valor|Animales vivos,2026-06,2.542982,0,2.542982,2026-11-11
 valor|Animales vivos,2026-07,2.208141,0,2.208141,2026-11-11
 valor|Animales vivos,2026-08,1.5142729999999998,0,1.5142729999999998,2026-11-11
-valor|Animales vivos,2026-09,1.2277959999999999,0,1.2277959999999999,2026-11-11
+valor|Animales vivos,2026-09,1.5474879999999998,0,1.2277959999999999,2026-11-11
+valor|Animales vivos,2026-10,2.818944,0,2.818944,2026-12-16
 valor|Aparatos y equipo para telecomunicaciones y para grabación y reproducción de sonido,1992-01,3.750311,0,3.750311,2026-11-11
 valor|Aparatos y equipo para telecomunicaciones y para grabación y reproducción de sonido,1992-02,1.7316030000000002,0,1.7316030000000002,2026-11-11
 valor|Aparatos y equipo para telecomunicaciones y para grabación y reproducción de sonido,1992-03,1.4225160000000001,0,1.4225160000000001,2026-11-11
@@ -4996,7 +5007,8 @@ valor|Aparatos y equipo para telecomunicaciones y para grabación y reproducció
 valor|Aparatos y equipo para telecomunicaciones y para grabación y reproducción de sonido,2026-06,25.022772,0,25.022772,2026-11-11
 valor|Aparatos y equipo para telecomunicaciones y para grabación y reproducción de sonido,2026-07,25.376365000000003,0,25.376365000000003,2026-11-11
 valor|Aparatos y equipo para telecomunicaciones y para grabación y reproducción de sonido,2026-08,24.218515999999994,0,24.218515999999994,2026-11-11
-valor|Aparatos y equipo para telecomunicaciones y para grabación y reproducción de sonido,2026-09,14.771198999999994,0,14.771198999999994,2026-11-11
+valor|Aparatos y equipo para telecomunicaciones y para grabación y reproducción de sonido,2026-09,15.149616000000002,0,14.771198999999994,2026-11-11
+valor|Aparatos y equipo para telecomunicaciones y para grabación y reproducción de sonido,2026-10,13.132004999999998,0,13.132004999999998,2026-12-16
 "valor|Aparatos, equipos y materiales fotográficos y artículos de óptica, n.e.p., relojes",1992-01,0.46688499999999994,0,0.46688499999999994,2026-11-11
 "valor|Aparatos, equipos y materiales fotográficos y artículos de óptica, n.e.p., relojes",1992-02,0.292439,0,0.292439,2026-11-11
 "valor|Aparatos, equipos y materiales fotográficos y artículos de óptica, n.e.p., relojes",1992-03,0.3710509999999999,0,0.3710509999999999,2026-11-11
@@ -5413,7 +5425,8 @@ valor|Aparatos y equipo para telecomunicaciones y para grabación y reproducció
 "valor|Aparatos, equipos y materiales fotográficos y artículos de óptica, n.e.p., relojes",2026-06,1.4113540000000007,0,1.4113540000000007,2026-11-11
 "valor|Aparatos, equipos y materiales fotográficos y artículos de óptica, n.e.p., relojes",2026-07,1.400383000000001,0,1.400383000000001,2026-11-11
 "valor|Aparatos, equipos y materiales fotográficos y artículos de óptica, n.e.p., relojes",2026-08,1.5409969999999993,0,1.5409969999999993,2026-11-11
-"valor|Aparatos, equipos y materiales fotográficos y artículos de óptica, n.e.p., relojes",2026-09,1.140696,0,1.140696,2026-11-11
+"valor|Aparatos, equipos y materiales fotográficos y artículos de óptica, n.e.p., relojes",2026-09,1.221061,0,1.140696,2026-11-11
+"valor|Aparatos, equipos y materiales fotográficos y artículos de óptica, n.e.p., relojes",2026-10,1.5956350000000001,0,1.5956350000000001,2026-12-16
 "valor|Artículos de viaje, bolsos de mano y artículos análogos",1992-01,0.013923999999999999,0,0.013923999999999999,2026-11-11
 "valor|Artículos de viaje, bolsos de mano y artículos análogos",1992-02,0.019715,0,0.019715,2026-11-11
 "valor|Artículos de viaje, bolsos de mano y artículos análogos",1992-03,0.013656999999999999,0,0.013656999999999999,2026-11-11
@@ -5830,7 +5843,8 @@ valor|Aparatos y equipo para telecomunicaciones y para grabación y reproducció
 "valor|Artículos de viaje, bolsos de mano y artículos análogos",2026-06,0.6351899999999999,0,0.6351899999999999,2026-11-11
 "valor|Artículos de viaje, bolsos de mano y artículos análogos",2026-07,0.8169039999999995,0,0.8169039999999995,2026-11-11
 "valor|Artículos de viaje, bolsos de mano y artículos análogos",2026-08,0.807632,0,0.807632,2026-11-11
-"valor|Artículos de viaje, bolsos de mano y artículos análogos",2026-09,0.907357,0,0.907357,2026-11-11
+"valor|Artículos de viaje, bolsos de mano y artículos análogos",2026-09,0.9451019999999999,0,0.907357,2026-11-11
+"valor|Artículos de viaje, bolsos de mano y artículos análogos",2026-10,2.2615909999999997,0,2.2615909999999997,2026-12-16
 valor|Artículos manufacturados diversos n.e.p.,1992-01,2.1333889999999993,0,2.1333889999999993,2026-11-11
 valor|Artículos manufacturados diversos n.e.p.,1992-02,3.266582,0,3.266582,2026-11-11
 valor|Artículos manufacturados diversos n.e.p.,1992-03,2.303168,0,2.303168,2026-11-11
@@ -6247,7 +6261,8 @@ valor|Artículos manufacturados diversos n.e.p.,2026-05,18.154834,0,18.154834,20
 valor|Artículos manufacturados diversos n.e.p.,2026-06,19.50677200000001,0,19.50677200000001,2026-11-11
 valor|Artículos manufacturados diversos n.e.p.,2026-07,30.404007999999987,0,30.404007999999987,2026-11-11
 valor|Artículos manufacturados diversos n.e.p.,2026-08,31.27965000000001,0,31.27965000000001,2026-11-11
-valor|Artículos manufacturados diversos n.e.p.,2026-09,25.865495000000003,0,25.865495000000003,2026-11-11
+valor|Artículos manufacturados diversos n.e.p.,2026-09,26.920461999999983,0,25.865495000000003,2026-11-11
+valor|Artículos manufacturados diversos n.e.p.,2026-10,31.36204800000001,0,31.36204800000001,2026-12-16
 "valor|Azúcares, preparados de azúcar y miel",1992-01,0.21111800000000003,0,0.21111800000000003,2026-11-11
 "valor|Azúcares, preparados de azúcar y miel",1992-02,0.27295800000000003,0,0.27295800000000003,2026-11-11
 "valor|Azúcares, preparados de azúcar y miel",1992-03,0.276175,0,0.276175,2026-11-11
@@ -6664,7 +6679,8 @@ valor|Artículos manufacturados diversos n.e.p.,2026-09,25.865495000000003,0,25.
 "valor|Azúcares, preparados de azúcar y miel",2026-06,3.1172649999999997,0,3.1172649999999997,2026-11-11
 "valor|Azúcares, preparados de azúcar y miel",2026-07,4.166524999999999,0,4.166524999999999,2026-11-11
 "valor|Azúcares, preparados de azúcar y miel",2026-08,3.3989980000000006,0,3.3989980000000006,2026-11-11
-"valor|Azúcares, preparados de azúcar y miel",2026-09,3.313899,0,3.313899,2026-11-11
+"valor|Azúcares, preparados de azúcar y miel",2026-09,3.322768999999999,0,3.313899,2026-11-11
+"valor|Azúcares, preparados de azúcar y miel",2026-10,3.2880290000000003,0,3.2880290000000003,2026-12-16
 valor|BEBIDAS Y TABACO,1992-01,0.046676999999999996,0,0.046676999999999996,2026-11-11
 valor|BEBIDAS Y TABACO,1992-02,0.858856,0,0.858856,2026-11-11
 valor|BEBIDAS Y TABACO,1992-03,0.105863,0,0.105863,2026-11-11
@@ -7081,7 +7097,8 @@ valor|BEBIDAS Y TABACO,2026-05,4.857184,0,4.857184,2026-11-11
 valor|BEBIDAS Y TABACO,2026-06,8.921829,0,8.921829,2026-11-11
 valor|BEBIDAS Y TABACO,2026-07,8.431742,0,8.431742,2026-11-11
 valor|BEBIDAS Y TABACO,2026-08,11.200600000000001,0,11.200600000000001,2026-11-11
-valor|BEBIDAS Y TABACO,2026-09,5.882498,0,5.882498,2026-11-11
+valor|BEBIDAS Y TABACO,2026-09,5.995932,0,5.882498,2026-11-11
+valor|BEBIDAS Y TABACO,2026-10,8.666450000000001,0,8.666450000000001,2026-12-16
 valor|Bebidas,1992-01,0.023138,0,0.023138,2026-11-11
 valor|Bebidas,1992-02,0.233339,0,0.233339,2026-11-11
 valor|Bebidas,1992-03,0.068093,0,0.068093,2026-11-11
@@ -7498,7 +7515,8 @@ valor|Bebidas,2026-05,4.0715200000000005,0,4.0715200000000005,2026-11-11
 valor|Bebidas,2026-06,7.286063,0,7.286063,2026-11-11
 valor|Bebidas,2026-07,6.677865,0,6.677865,2026-11-11
 valor|Bebidas,2026-08,9.697220000000002,0,9.697220000000002,2026-11-11
-valor|Bebidas,2026-09,4.692935,0,4.692935,2026-11-11
+valor|Bebidas,2026-09,4.806369,0,4.692935,2026-11-11
+valor|Bebidas,2026-10,6.119020000000001,0,6.119020000000001,2026-12-16
 valor|COMBUSTIBLES Y LUBRICANTES MINERALES,1992-01,1.9932880000000002,0,1.9932880000000002,2026-11-11
 valor|COMBUSTIBLES Y LUBRICANTES MINERALES,1992-02,1.903847,0,1.903847,2026-11-11
 valor|COMBUSTIBLES Y LUBRICANTES MINERALES,1992-03,2.5704180000000005,0,2.5704180000000005,2026-11-11
@@ -7915,7 +7933,8 @@ valor|COMBUSTIBLES Y LUBRICANTES MINERALES,2026-05,246.40588700000004,0,246.4058
 valor|COMBUSTIBLES Y LUBRICANTES MINERALES,2026-06,142.295548,0,142.295548,2026-11-11
 valor|COMBUSTIBLES Y LUBRICANTES MINERALES,2026-07,561.9850509999999,0,561.9850509999999,2026-11-11
 valor|COMBUSTIBLES Y LUBRICANTES MINERALES,2026-08,120.36981700000001,0,120.36981700000001,2026-11-11
-valor|COMBUSTIBLES Y LUBRICANTES MINERALES,2026-09,403.114904,0,403.114904,2026-11-11
+valor|COMBUSTIBLES Y LUBRICANTES MINERALES,2026-09,405.75989200000004,0,403.114904,2026-11-11
+valor|COMBUSTIBLES Y LUBRICANTES MINERALES,2026-10,518.5518109999998,0,518.5518109999998,2026-12-16
 "valor|Café, té, cacao, especias y sus preparados",1992-01,0.154804,0,0.154804,2026-11-11
 "valor|Café, té, cacao, especias y sus preparados",1992-02,0.216776,0,0.216776,2026-11-11
 "valor|Café, té, cacao, especias y sus preparados",1992-03,0.086405,0,0.086405,2026-11-11
@@ -8332,7 +8351,8 @@ valor|COMBUSTIBLES Y LUBRICANTES MINERALES,2026-09,403.114904,0,403.114904,2026-
 "valor|Café, té, cacao, especias y sus preparados",2026-06,3.0631480000000004,0,3.0631480000000004,2026-11-11
 "valor|Café, té, cacao, especias y sus preparados",2026-07,10.121075999999999,0,10.121075999999999,2026-11-11
 "valor|Café, té, cacao, especias y sus preparados",2026-08,6.964765000000001,0,6.964765000000001,2026-11-11
-"valor|Café, té, cacao, especias y sus preparados",2026-09,7.883424999999999,0,7.883424999999999,2026-11-11
+"valor|Café, té, cacao, especias y sus preparados",2026-09,8.159956,0,7.883424999999999,2026-11-11
+"valor|Café, té, cacao, especias y sus preparados",2026-10,7.7243260000000005,0,7.7243260000000005,2026-12-16
 valor|Calzado,1992-01,0.284706,0,0.284706,2026-11-11
 valor|Calzado,1992-02,0.41372999999999993,0,0.41372999999999993,2026-11-11
 valor|Calzado,1992-03,0.24881499999999998,0,0.24881499999999998,2026-11-11
@@ -8749,7 +8769,8 @@ valor|Calzado,2026-05,5.491052000000002,0,5.491052000000002,2026-11-11
 valor|Calzado,2026-06,4.577542999999998,0,4.577542999999998,2026-11-11
 valor|Calzado,2026-07,6.138492000000001,0,6.138492000000001,2026-11-11
 valor|Calzado,2026-08,5.998785,0,5.998785,2026-11-11
-valor|Calzado,2026-09,6.615802000000001,0,6.615802000000001,2026-11-11
+valor|Calzado,2026-09,6.8041480000000005,0,6.615802000000001,2026-11-11
+valor|Calzado,2026-10,7.328123999999999,0,7.328123999999999,2026-12-16
 valor|Carne y preparados de carne,1992-01,0.042249999999999996,0,0.042249999999999996,2026-11-11
 valor|Carne y preparados de carne,1992-02,0.020601,0,0.020601,2026-11-11
 valor|Carne y preparados de carne,1992-03,0.6874319999999999,0,0.6874319999999999,2026-11-11
@@ -9166,7 +9187,8 @@ valor|Carne y preparados de carne,2026-05,1.206279,0,1.206279,2026-11-11
 valor|Carne y preparados de carne,2026-06,0.722056,0,0.722056,2026-11-11
 valor|Carne y preparados de carne,2026-07,0.9538300000000001,0,0.9538300000000001,2026-11-11
 valor|Carne y preparados de carne,2026-08,0.38914699999999997,0,0.38914699999999997,2026-11-11
-valor|Carne y preparados de carne,2026-09,0.7213289999999999,0,0.7213289999999999,2026-11-11
+valor|Carne y preparados de carne,2026-09,0.795275,0,0.7213289999999999,2026-11-11
+valor|Carne y preparados de carne,2026-10,0.534898,0,0.534898,2026-12-16
 valor|Caucho en bruto (incluso el caucho sintético y regenerado),1992-01,0.057627,0,0.057627,2026-11-11
 valor|Caucho en bruto (incluso el caucho sintético y regenerado),1992-02,0.011446999999999999,0,0.011446999999999999,2026-11-11
 valor|Caucho en bruto (incluso el caucho sintético y regenerado),1992-03,0.002175,0,0.002175,2026-11-11
@@ -9581,7 +9603,8 @@ valor|Caucho en bruto (incluso el caucho sintético y regenerado),2026-05,0.1046
 valor|Caucho en bruto (incluso el caucho sintético y regenerado),2026-06,0.009097000000000001,0,0.009097000000000001,2026-11-11
 valor|Caucho en bruto (incluso el caucho sintético y regenerado),2026-07,0.121721,0,0.121721,2026-11-11
 valor|Caucho en bruto (incluso el caucho sintético y regenerado),2026-08,0.021348000000000002,0,0.021348000000000002,2026-11-11
-valor|Caucho en bruto (incluso el caucho sintético y regenerado),2026-09,0.111241,0,0.111241,2026-11-11
+valor|Caucho en bruto (incluso el caucho sintético y regenerado),2026-09,0.11466900000000002,0,0.111241,2026-11-11
+valor|Caucho en bruto (incluso el caucho sintético y regenerado),2026-10,0.031466,0,0.031466,2026-12-16
 valor|Cereales y preparados de cereales,1992-01,8.800044,0,8.800044,2026-11-11
 valor|Cereales y preparados de cereales,1992-02,6.002952,0,6.002952,2026-11-11
 valor|Cereales y preparados de cereales,1992-03,3.276638,0,3.276638,2026-11-11
@@ -9998,7 +10021,8 @@ valor|Cereales y preparados de cereales,2026-05,16.084552,0,16.084552,2026-11-11
 valor|Cereales y preparados de cereales,2026-06,13.053405000000001,0,13.053405000000001,2026-11-11
 valor|Cereales y preparados de cereales,2026-07,16.227674,0,16.227674,2026-11-11
 valor|Cereales y preparados de cereales,2026-08,15.284957,0,15.284957,2026-11-11
-valor|Cereales y preparados de cereales,2026-09,19.114510999999997,0,19.114510999999997,2026-11-11
+valor|Cereales y preparados de cereales,2026-09,19.34544,0,19.114510999999997,2026-11-11
+valor|Cereales y preparados de cereales,2026-10,16.046273,0,16.046273,2026-12-16
 valor|Corcho y madera,1992-02,0.0005110000000000001,0,0.0005110000000000001,2026-11-11
 valor|Corcho y madera,1992-04,0.001575,0,0.001575,2026-11-11
 valor|Corcho y madera,1992-07,0.012386,0,0.012386,2026-11-11
@@ -10374,6 +10398,7 @@ valor|Corcho y madera,2026-04,0.030992,0,0.030992,2026-11-11
 valor|Corcho y madera,2026-07,0.114836,0,0.114836,2026-11-11
 valor|Corcho y madera,2026-08,0.019479,0,0.019479,2026-11-11
 valor|Corcho y madera,2026-09,0.039667,0,0.039667,2026-11-11
+valor|Corcho y madera,2026-10,0.011524,0,0.011524,2026-12-16
 valor|Corriente Electrica,1992-12,1.50078,0,1.50078,2026-11-11
 valor|Corriente Electrica,1993-12,0.6579,0,0.6579,2026-11-11
 valor|Corriente Electrica,1994-12,0.497452,0,0.497452,2026-11-11
@@ -10793,6 +10818,7 @@ valor|Cueros y manufacturas de cuero,2026-06,0.061021,0,0.061021,2026-11-11
 valor|Cueros y manufacturas de cuero,2026-07,0.070248,0,0.070248,2026-11-11
 valor|Cueros y manufacturas de cuero,2026-08,0.097439,0,0.097439,2026-11-11
 valor|Cueros y manufacturas de cuero,2026-09,0.033048999999999995,0,0.033048999999999995,2026-11-11
+valor|Cueros y manufacturas de cuero,2026-10,0.044111,0,0.044111,2026-12-16
 "valor|Cueros, pieles y pieles finas sin curtir",1992-11,0.000509,0,0.000509,2026-11-11
 "valor|Cueros, pieles y pieles finas sin curtir",1993-03,0.002349,0,0.002349,2026-11-11
 "valor|Cueros, pieles y pieles finas sin curtir",1994-04,0.00759,0,0.00759,2026-11-11
@@ -11340,7 +11366,8 @@ valor|Cueros y manufacturas de cuero,2026-09,0.033048999999999995,0,0.0330489999
 "valor|Edificios prefabricados; artefactos y accesorios sanitarios y para sistemas de conducción de aguas, calefacción y alumbrado n.e.p.",2026-06,2.332485,0,2.332485,2026-11-11
 "valor|Edificios prefabricados; artefactos y accesorios sanitarios y para sistemas de conducción de aguas, calefacción y alumbrado n.e.p.",2026-07,4.705949999999999,0,4.705949999999999,2026-11-11
 "valor|Edificios prefabricados; artefactos y accesorios sanitarios y para sistemas de conducción de aguas, calefacción y alumbrado n.e.p.",2026-08,2.4752910000000004,0,2.4752910000000004,2026-11-11
-"valor|Edificios prefabricados; artefactos y accesorios sanitarios y para sistemas de conducción de aguas, calefacción y alumbrado n.e.p.",2026-09,1.8500159999999999,0,1.8500159999999999,2026-11-11
+"valor|Edificios prefabricados; artefactos y accesorios sanitarios y para sistemas de conducción de aguas, calefacción y alumbrado n.e.p.",2026-09,1.9559400000000002,0,1.8500159999999999,2026-11-11
+"valor|Edificios prefabricados; artefactos y accesorios sanitarios y para sistemas de conducción de aguas, calefacción y alumbrado n.e.p.",2026-10,2.365209,0,2.365209,2026-12-16
 valor|Efectos Personales,1992-01,0.060727,0,0.060727,2026-11-11
 valor|Efectos Personales,1992-02,0.030455000000000006,0,0.030455000000000006,2026-11-11
 valor|Efectos Personales,1992-03,0.068366,0,0.068366,2026-11-11
@@ -11666,7 +11693,8 @@ valor|Efectos Personales,2026-05,0.229195,0,0.229195,2026-11-11
 valor|Efectos Personales,2026-06,0.108241,0,0.108241,2026-11-11
 valor|Efectos Personales,2026-07,0.232078,0,0.232078,2026-11-11
 valor|Efectos Personales,2026-08,0.24555199999999996,0,0.24555199999999996,2026-11-11
-valor|Efectos Personales,2026-09,0.339768,0,0.339768,2026-11-11
+valor|Efectos Personales,2026-09,0.34142700000000004,0,0.339768,2026-11-11
+valor|Efectos Personales,2026-10,0.29767999999999994,0,0.29767999999999994,2026-12-16
 valor|Fibras textiles y desperdicios,1992-01,1.0445680000000002,0,1.0445680000000002,2026-11-11
 valor|Fibras textiles y desperdicios,1992-02,1.235011,0,1.235011,2026-11-11
 valor|Fibras textiles y desperdicios,1992-03,1.036789,0,1.036789,2026-11-11
@@ -12083,7 +12111,8 @@ valor|Fibras textiles y desperdicios,2026-05,1.6457609999999998,0,1.645760999999
 valor|Fibras textiles y desperdicios,2026-06,1.8854209999999996,0,1.8854209999999996,2026-11-11
 valor|Fibras textiles y desperdicios,2026-07,3.6105639999999997,0,3.6105639999999997,2026-11-11
 valor|Fibras textiles y desperdicios,2026-08,3.328343,0,3.328343,2026-11-11
-valor|Fibras textiles y desperdicios,2026-09,3.28228,0,3.28228,2026-11-11
+valor|Fibras textiles y desperdicios,2026-09,3.4264959999999998,0,3.28228,2026-11-11
+valor|Fibras textiles y desperdicios,2026-10,2.205854,0,2.205854,2026-12-16
 valor|Gas natural y manufacturado,1992-02,0.000479,0,0.000479,2026-11-11
 valor|Gas natural y manufacturado,1992-04,0.000149,0,0.000149,2026-11-11
 valor|Gas natural y manufacturado,1992-07,2e-05,0,2e-05,2026-11-11
@@ -12376,6 +12405,7 @@ valor|Gas natural y manufacturado,2026-01,0.034421,0,0.034421,2026-11-11
 valor|Gas natural y manufacturado,2026-02,0.03443,0,0.03443,2026-11-11
 valor|Gas natural y manufacturado,2026-08,0.014383,0,0.014383,2026-11-11
 valor|Gas natural y manufacturado,2026-09,4e-06,0,4e-06,2026-11-11
+valor|Gas natural y manufacturado,2026-10,0.014516,0,0.014516,2026-12-16
 valor|Hierro y acero,1992-01,6.995186999999999,0,6.995186999999999,2026-11-11
 valor|Hierro y acero,1992-02,8.701665,0,8.701665,2026-11-11
 valor|Hierro y acero,1992-03,4.012281,0,4.012281,2026-11-11
@@ -12792,7 +12822,8 @@ valor|Hierro y acero,2026-05,31.250507,0,31.250507,2026-11-11
 valor|Hierro y acero,2026-06,23.696509999999993,0,23.696509999999993,2026-11-11
 valor|Hierro y acero,2026-07,36.58062099999998,0,36.58062099999998,2026-11-11
 valor|Hierro y acero,2026-08,34.11393,0,34.11393,2026-11-11
-valor|Hierro y acero,2026-09,28.458581,0,28.458581,2026-11-11
+valor|Hierro y acero,2026-09,30.529612,0,28.458581,2026-11-11
+valor|Hierro y acero,2026-10,33.97455700000001,0,33.97455700000001,2026-12-16
 "valor|Hilados, tejidos, artículos confeccionados de fibras textiles",1992-01,1.1838389999999999,0,1.1838389999999999,2026-11-11
 "valor|Hilados, tejidos, artículos confeccionados de fibras textiles",1992-02,1.5454269999999997,0,1.5454269999999997,2026-11-11
 "valor|Hilados, tejidos, artículos confeccionados de fibras textiles",1992-03,0.946874,0,0.946874,2026-11-11
@@ -13209,7 +13240,8 @@ valor|Hierro y acero,2026-09,28.458581,0,28.458581,2026-11-11
 "valor|Hilados, tejidos, artículos confeccionados de fibras textiles",2026-06,7.558891000000001,0,7.558891000000001,2026-11-11
 "valor|Hilados, tejidos, artículos confeccionados de fibras textiles",2026-07,14.830863000000003,0,14.830863000000003,2026-11-11
 "valor|Hilados, tejidos, artículos confeccionados de fibras textiles",2026-08,8.896910000000002,0,8.896910000000002,2026-11-11
-"valor|Hilados, tejidos, artículos confeccionados de fibras textiles",2026-09,8.966551999999998,0,8.966551999999998,2026-11-11
+"valor|Hilados, tejidos, artículos confeccionados de fibras textiles",2026-09,9.199248999999998,0,8.966551999999998,2026-11-11
+"valor|Hilados, tejidos, artículos confeccionados de fibras textiles",2026-10,10.387791999999997,0,10.387791999999997,2026-12-16
 "valor|Hulla, coque y briquetas",1992-09,0.002372,0,0.002372,2026-11-11
 "valor|Hulla, coque y briquetas",1992-10,0.00168,0,0.00168,2026-11-11
 "valor|Hulla, coque y briquetas",1993-01,0.001725,0,0.001725,2026-11-11
@@ -13478,6 +13510,7 @@ valor|Hierro y acero,2026-09,28.458581,0,28.458581,2026-11-11
 "valor|Hulla, coque y briquetas",2026-07,0.27156699999999995,0,0.27156699999999995,2026-11-11
 "valor|Hulla, coque y briquetas",2026-08,0.235916,0,0.235916,2026-11-11
 "valor|Hulla, coque y briquetas",2026-09,0.168883,0,0.168883,2026-11-11
+"valor|Hulla, coque y briquetas",2026-10,0.316643,0,0.316643,2026-12-16
 "valor|Instrumentos y Aparatos profesionales, Científicos y de Control n.e.p.",1992-01,2.472213,0,2.472213,2026-11-11
 "valor|Instrumentos y Aparatos profesionales, Científicos y de Control n.e.p.",1992-02,2.64347,0,2.64347,2026-11-11
 "valor|Instrumentos y Aparatos profesionales, Científicos y de Control n.e.p.",1992-03,1.9657509999999998,0,1.9657509999999998,2026-11-11
@@ -13894,7 +13927,8 @@ valor|Hierro y acero,2026-09,28.458581,0,28.458581,2026-11-11
 "valor|Instrumentos y Aparatos profesionales, Científicos y de Control n.e.p.",2026-06,8.240797,0,8.240797,2026-11-11
 "valor|Instrumentos y Aparatos profesionales, Científicos y de Control n.e.p.",2026-07,11.756492999999992,0,11.756492999999992,2026-11-11
 "valor|Instrumentos y Aparatos profesionales, Científicos y de Control n.e.p.",2026-08,9.531712999999996,0,9.531712999999996,2026-11-11
-"valor|Instrumentos y Aparatos profesionales, Científicos y de Control n.e.p.",2026-09,8.922918999999998,0,8.922918999999998,2026-11-11
+"valor|Instrumentos y Aparatos profesionales, Científicos y de Control n.e.p.",2026-09,9.339333999999996,0,8.922918999999998,2026-11-11
+"valor|Instrumentos y Aparatos profesionales, Científicos y de Control n.e.p.",2026-10,7.795010000000002,0,7.795010000000002,2026-12-16
 valor|Legumbres y frutas,1992-01,1.2714789999999998,0,1.2714789999999998,2026-11-11
 valor|Legumbres y frutas,1992-02,1.161726,0,1.161726,2026-11-11
 valor|Legumbres y frutas,1992-03,0.11356600000000001,0,0.11356600000000001,2026-11-11
@@ -14311,7 +14345,8 @@ valor|Legumbres y frutas,2026-05,2.7650849999999996,0,2.7650849999999996,2026-11
 valor|Legumbres y frutas,2026-06,2.6553240000000002,0,2.6553240000000002,2026-11-11
 valor|Legumbres y frutas,2026-07,4.394269000000001,0,4.394269000000001,2026-11-11
 valor|Legumbres y frutas,2026-08,3.7343410000000006,0,3.7343410000000006,2026-11-11
-valor|Legumbres y frutas,2026-09,4.465196000000001,0,4.465196000000001,2026-11-11
+valor|Legumbres y frutas,2026-09,4.645066000000001,0,4.465196000000001,2026-11-11
+valor|Legumbres y frutas,2026-10,3.701006,0,3.701006,2026-12-16
 valor|MAQUINARIA Y EQUIPO DE TRANSPORTE,1992-01,44.57860600000001,0,44.57860600000001,2026-11-11
 valor|MAQUINARIA Y EQUIPO DE TRANSPORTE,1992-02,38.372280999999994,0,38.372280999999994,2026-11-11
 valor|MAQUINARIA Y EQUIPO DE TRANSPORTE,1992-03,39.627912,0,39.627912,2026-11-11
@@ -14728,7 +14763,8 @@ valor|MAQUINARIA Y EQUIPO DE TRANSPORTE,2026-05,191.00686500000003,0,191.0068650
 valor|MAQUINARIA Y EQUIPO DE TRANSPORTE,2026-06,224.17495299999996,0,224.17495299999996,2026-11-11
 valor|MAQUINARIA Y EQUIPO DE TRANSPORTE,2026-07,381.7143890000002,0,381.7143890000002,2026-11-11
 valor|MAQUINARIA Y EQUIPO DE TRANSPORTE,2026-08,293.68925200000007,0,293.68925200000007,2026-11-11
-valor|MAQUINARIA Y EQUIPO DE TRANSPORTE,2026-09,317.201269,0,317.201269,2026-11-11
+valor|MAQUINARIA Y EQUIPO DE TRANSPORTE,2026-09,330.771147,0,317.201269,2026-11-11
+valor|MAQUINARIA Y EQUIPO DE TRANSPORTE,2026-10,327.56672800000007,0,327.56672800000007,2026-12-16
 valor|MATERIALES CRUDOS NO COMESTIBLES,1992-01,1.846734,0,1.846734,2026-11-11
 valor|MATERIALES CRUDOS NO COMESTIBLES,1992-02,1.5834720000000002,0,1.5834720000000002,2026-11-11
 valor|MATERIALES CRUDOS NO COMESTIBLES,1992-03,1.3851779999999998,0,1.3851779999999998,2026-11-11
@@ -15145,7 +15181,8 @@ valor|MATERIALES CRUDOS NO COMESTIBLES,2026-05,8.222185999999999,0,8.22218599999
 valor|MATERIALES CRUDOS NO COMESTIBLES,2026-06,8.996090999999998,0,8.996090999999998,2026-11-11
 valor|MATERIALES CRUDOS NO COMESTIBLES,2026-07,9.312251999999999,0,9.312251999999999,2026-11-11
 valor|MATERIALES CRUDOS NO COMESTIBLES,2026-08,11.327710000000002,0,11.327710000000002,2026-11-11
-valor|MATERIALES CRUDOS NO COMESTIBLES,2026-09,11.28429,0,11.28429,2026-11-11
+valor|MATERIALES CRUDOS NO COMESTIBLES,2026-09,12.041628999999999,0,11.28429,2026-11-11
+valor|MATERIALES CRUDOS NO COMESTIBLES,2026-10,12.491463,0,12.491463,2026-12-16
 valor|Manufacturas de caucho,1992-01,1.196951,0,1.196951,2026-11-11
 valor|Manufacturas de caucho,1992-02,0.8375490000000001,0,0.8375490000000001,2026-11-11
 valor|Manufacturas de caucho,1992-03,0.523695,0,0.523695,2026-11-11
@@ -15562,7 +15599,8 @@ valor|Manufacturas de caucho,2026-05,15.162610000000003,0,15.162610000000003,202
 valor|Manufacturas de caucho,2026-06,16.500535000000003,0,16.500535000000003,2026-11-11
 valor|Manufacturas de caucho,2026-07,22.436452000000006,0,22.436452000000006,2026-11-11
 valor|Manufacturas de caucho,2026-08,14.780232,0,14.780232,2026-11-11
-valor|Manufacturas de caucho,2026-09,11.706989999999998,0,11.706989999999998,2026-11-11
+valor|Manufacturas de caucho,2026-09,12.287577000000004,0,11.706989999999998,2026-11-11
+valor|Manufacturas de caucho,2026-10,11.486178999999995,0,11.486178999999995,2026-12-16
 valor|Manufacturas de corcho y de madera,1992-01,0.066591,0,0.066591,2026-11-11
 valor|Manufacturas de corcho y de madera,1992-02,0.08191599999999999,0,0.08191599999999999,2026-11-11
 valor|Manufacturas de corcho y de madera,1992-03,0.032633999999999996,0,0.032633999999999996,2026-11-11
@@ -15979,7 +16017,8 @@ valor|Manufacturas de corcho y de madera,2026-05,3.2694069999999997,0,3.26940699
 valor|Manufacturas de corcho y de madera,2026-06,3.1793080000000002,0,3.1793080000000002,2026-11-11
 valor|Manufacturas de corcho y de madera,2026-07,3.34994,0,3.34994,2026-11-11
 valor|Manufacturas de corcho y de madera,2026-08,2.5257769999999997,0,2.5257769999999997,2026-11-11
-valor|Manufacturas de corcho y de madera,2026-09,3.31555,0,3.31555,2026-11-11
+valor|Manufacturas de corcho y de madera,2026-09,3.510445,0,3.31555,2026-11-11
+valor|Manufacturas de corcho y de madera,2026-10,2.9213810000000002,0,2.9213810000000002,2026-12-16
 valor|Manufacturas de metales,1992-01,3.6347370000000008,0,3.6347370000000008,2026-11-11
 valor|Manufacturas de metales,1992-02,5.069199,0,5.069199,2026-11-11
 valor|Manufacturas de metales,1992-03,3.6866669999999995,0,3.6866669999999995,2026-11-11
@@ -16396,7 +16435,8 @@ valor|Manufacturas de metales,2026-05,25.175751999999974,0,25.175751999999974,20
 valor|Manufacturas de metales,2026-06,18.639386000000012,0,18.639386000000012,2026-11-11
 valor|Manufacturas de metales,2026-07,28.374802999999982,0,28.374802999999982,2026-11-11
 valor|Manufacturas de metales,2026-08,22.867492999999975,0,22.867492999999975,2026-11-11
-valor|Manufacturas de metales,2026-09,23.249817000000043,0,23.249817000000043,2026-11-11
+valor|Manufacturas de metales,2026-09,24.324738000000046,0,23.249817000000043,2026-11-11
+valor|Manufacturas de metales,2026-10,21.653086999999996,0,21.653086999999996,2026-12-16
 valor|Manufacturas de minerales no metálicos,1992-01,1.1653240000000002,0,1.1653240000000002,2026-11-11
 valor|Manufacturas de minerales no metálicos,1992-02,1.031845,0,1.031845,2026-11-11
 valor|Manufacturas de minerales no metálicos,1992-03,1.2201739999999996,0,1.2201739999999996,2026-11-11
@@ -16813,7 +16853,8 @@ valor|Manufacturas de minerales no metálicos,2026-05,9.436779000000001,0,9.4367
 valor|Manufacturas de minerales no metálicos,2026-06,6.873256,0,6.873256,2026-11-11
 valor|Manufacturas de minerales no metálicos,2026-07,11.771378999999996,0,11.771378999999996,2026-11-11
 valor|Manufacturas de minerales no metálicos,2026-08,8.83533,0,8.83533,2026-11-11
-valor|Manufacturas de minerales no metálicos,2026-09,8.46713,0,8.46713,2026-11-11
+valor|Manufacturas de minerales no metálicos,2026-09,8.819294999999997,0,8.46713,2026-11-11
+valor|Manufacturas de minerales no metálicos,2026-10,8.933833999999997,0,8.933833999999997,2026-12-16
 valor|Maquinaria y equipo generadores de fuerza,1992-01,5.877289,0,5.877289,2026-11-11
 valor|Maquinaria y equipo generadores de fuerza,1992-02,1.6753749999999998,0,1.6753749999999998,2026-11-11
 valor|Maquinaria y equipo generadores de fuerza,1992-03,3.7354529999999992,0,3.7354529999999992,2026-11-11
@@ -17230,7 +17271,8 @@ valor|Maquinaria y equipo generadores de fuerza,2026-05,7.648585000000001,0,7.64
 valor|Maquinaria y equipo generadores de fuerza,2026-06,9.388968,0,9.388968,2026-11-11
 valor|Maquinaria y equipo generadores de fuerza,2026-07,12.892724000000003,0,12.892724000000003,2026-11-11
 valor|Maquinaria y equipo generadores de fuerza,2026-08,10.806873999999999,0,10.806873999999999,2026-11-11
-valor|Maquinaria y equipo generadores de fuerza,2026-09,8.550231000000004,0,8.550231000000004,2026-11-11
+valor|Maquinaria y equipo generadores de fuerza,2026-09,8.731792000000004,0,8.550231000000004,2026-11-11
+valor|Maquinaria y equipo generadores de fuerza,2026-10,15.593252,0,15.593252,2026-12-16
 "valor|Maquinaria, aparatos y artefactos eléctricos",1992-01,3.064348,0,3.064348,2026-11-11
 "valor|Maquinaria, aparatos y artefactos eléctricos",1992-02,2.8073570000000005,0,2.8073570000000005,2026-11-11
 "valor|Maquinaria, aparatos y artefactos eléctricos",1992-03,2.796922,0,2.796922,2026-11-11
@@ -17647,7 +17689,8 @@ valor|Maquinaria y equipo generadores de fuerza,2026-09,8.550231000000004,0,8.55
 "valor|Maquinaria, aparatos y artefactos eléctricos",2026-06,25.779313999999985,0,25.779313999999985,2026-11-11
 "valor|Maquinaria, aparatos y artefactos eléctricos",2026-07,43.95803600000002,0,43.95803600000002,2026-11-11
 "valor|Maquinaria, aparatos y artefactos eléctricos",2026-08,40.54676699999998,0,40.54676699999998,2026-11-11
-"valor|Maquinaria, aparatos y artefactos eléctricos",2026-09,33.00832100000004,0,33.00832100000004,2026-11-11
+"valor|Maquinaria, aparatos y artefactos eléctricos",2026-09,34.20803800000002,0,33.00832100000004,2026-11-11
+"valor|Maquinaria, aparatos y artefactos eléctricos",2026-10,29.01315799999997,0,29.01315799999997,2026-12-16
 valor|Maquinarias especiales para determinadas industrias,1992-01,8.145117,0,8.145117,2026-11-11
 valor|Maquinarias especiales para determinadas industrias,1992-02,7.860381,0,7.860381,2026-11-11
 valor|Maquinarias especiales para determinadas industrias,1992-03,7.840917000000002,0,7.840917000000002,2026-11-11
@@ -18064,7 +18107,8 @@ valor|Maquinarias especiales para determinadas industrias,2026-05,43.92278899999
 valor|Maquinarias especiales para determinadas industrias,2026-06,52.51271399999998,0,52.51271399999998,2026-11-11
 valor|Maquinarias especiales para determinadas industrias,2026-07,90.83818900000007,0,90.83818900000007,2026-11-11
 valor|Maquinarias especiales para determinadas industrias,2026-08,51.54971300000003,0,51.54971300000003,2026-11-11
-valor|Maquinarias especiales para determinadas industrias,2026-09,91.48121500000002,0,91.48121500000002,2026-11-11
+valor|Maquinarias especiales para determinadas industrias,2026-09,95.85443299999997,0,91.48121500000002,2026-11-11
+valor|Maquinarias especiales para determinadas industrias,2026-10,86.14806600000001,0,86.14806600000001,2026-12-16
 "valor|Maquinas y equipo industrial en general n.e.p.; y partes de y piezas de maquinas, n.e.p.",1992-01,5.49922,0,5.49922,2026-11-11
 "valor|Maquinas y equipo industrial en general n.e.p.; y partes de y piezas de maquinas, n.e.p.",1992-02,6.2824139999999975,0,6.2824139999999975,2026-11-11
 "valor|Maquinas y equipo industrial en general n.e.p.; y partes de y piezas de maquinas, n.e.p.",1992-03,5.345138,0,5.345138,2026-11-11
@@ -18481,7 +18525,8 @@ valor|Maquinarias especiales para determinadas industrias,2026-09,91.48121500000
 "valor|Maquinas y equipo industrial en general n.e.p.; y partes de y piezas de maquinas, n.e.p.",2026-06,29.839145999999992,0,29.839145999999992,2026-11-11
 "valor|Maquinas y equipo industrial en general n.e.p.; y partes de y piezas de maquinas, n.e.p.",2026-07,55.072331000000005,0,55.072331000000005,2026-11-11
 "valor|Maquinas y equipo industrial en general n.e.p.; y partes de y piezas de maquinas, n.e.p.",2026-08,42.29293000000003,0,42.29293000000003,2026-11-11
-"valor|Maquinas y equipo industrial en general n.e.p.; y partes de y piezas de maquinas, n.e.p.",2026-09,39.64433900000002,0,39.64433900000002,2026-11-11
+"valor|Maquinas y equipo industrial en general n.e.p.; y partes de y piezas de maquinas, n.e.p.",2026-09,41.68472500000002,0,39.64433900000002,2026-11-11
+"valor|Maquinas y equipo industrial en general n.e.p.; y partes de y piezas de maquinas, n.e.p.",2026-10,45.02105499999998,0,45.02105499999998,2026-12-16
 "valor|Materias tintóreas, curtientes y colorantes",1992-01,0.653733,0,0.653733,2026-11-11
 "valor|Materias tintóreas, curtientes y colorantes",1992-02,0.7944089999999999,0,0.7944089999999999,2026-11-11
 "valor|Materias tintóreas, curtientes y colorantes",1992-03,0.6968209999999999,0,0.6968209999999999,2026-11-11
@@ -18898,7 +18943,8 @@ valor|Maquinarias especiales para determinadas industrias,2026-09,91.48121500000
 "valor|Materias tintóreas, curtientes y colorantes",2026-06,4.865071,0,4.865071,2026-11-11
 "valor|Materias tintóreas, curtientes y colorantes",2026-07,6.6947480000000015,0,6.6947480000000015,2026-11-11
 "valor|Materias tintóreas, curtientes y colorantes",2026-08,5.023488999999999,0,5.023488999999999,2026-11-11
-"valor|Materias tintóreas, curtientes y colorantes",2026-09,5.220625999999999,0,5.220625999999999,2026-11-11
+"valor|Materias tintóreas, curtientes y colorantes",2026-09,5.273016999999999,0,5.220625999999999,2026-11-11
+"valor|Materias tintóreas, curtientes y colorantes",2026-10,5.2945090000000015,0,5.2945090000000015,2026-12-16
 valor|Materias y productos químicos,1992-01,1.9077449999999996,0,1.9077449999999996,2026-11-11
 valor|Materias y productos químicos,1992-02,1.3661139999999998,0,1.3661139999999998,2026-11-11
 valor|Materias y productos químicos,1992-03,1.01512,0,1.01512,2026-11-11
@@ -19315,7 +19361,8 @@ valor|Materias y productos químicos,2026-05,24.496595000000006,0,24.49659500000
 valor|Materias y productos químicos,2026-06,21.979835,0,21.979835,2026-11-11
 valor|Materias y productos químicos,2026-07,42.66824200000001,0,42.66824200000001,2026-11-11
 valor|Materias y productos químicos,2026-08,39.44884499999999,0,39.44884499999999,2026-11-11
-valor|Materias y productos químicos,2026-09,53.112235,0,53.112235,2026-11-11
+valor|Materias y productos químicos,2026-09,54.637838,0,53.112235,2026-11-11
+valor|Materias y productos químicos,2026-10,41.51932699999999,0,41.51932699999999,2026-12-16
 valor|Metales no ferrosos,1992-01,0.37503299999999995,0,0.37503299999999995,2026-11-11
 valor|Metales no ferrosos,1992-02,0.42413900000000004,0,0.42413900000000004,2026-11-11
 valor|Metales no ferrosos,1992-03,0.436391,0,0.436391,2026-11-11
@@ -19732,7 +19779,8 @@ valor|Metales no ferrosos,2026-05,4.125498,0,4.125498,2026-11-11
 valor|Metales no ferrosos,2026-06,5.589152999999998,0,5.589152999999998,2026-11-11
 valor|Metales no ferrosos,2026-07,9.455029999999999,0,9.455029999999999,2026-11-11
 valor|Metales no ferrosos,2026-08,7.082765000000002,0,7.082765000000002,2026-11-11
-valor|Metales no ferrosos,2026-09,6.132649000000002,0,6.132649000000002,2026-11-11
+valor|Metales no ferrosos,2026-09,6.14625,0,6.132649000000002,2026-11-11
+valor|Metales no ferrosos,2026-10,5.442705,0,5.442705,2026-12-16
 valor|Minerales y desechos de metales,1992-03,0.000171,0,0.000171,2026-11-11
 valor|Minerales y desechos de metales,1992-05,0.01306,0,0.01306,2026-11-11
 valor|Minerales y desechos de metales,1992-06,0.002502,0,0.002502,2026-11-11
@@ -20137,7 +20185,8 @@ valor|Minerales y desechos de metales,2026-05,0.984435,0,0.984435,2026-11-11
 valor|Minerales y desechos de metales,2026-06,1.73982,0,1.73982,2026-11-11
 valor|Minerales y desechos de metales,2026-07,1.46221,0,1.46221,2026-11-11
 valor|Minerales y desechos de metales,2026-08,1.501052,0,1.501052,2026-11-11
-valor|Minerales y desechos de metales,2026-09,1.220532,0,1.220532,2026-11-11
+valor|Minerales y desechos de metales,2026-09,1.222019,0,1.220532,2026-11-11
+valor|Minerales y desechos de metales,2026-10,1.103849,0,1.103849,2026-12-16
 valor|Monedas (Excepto de oro) que no tengan curso legal,1996-12,0.000611,0,0.000611,2026-11-11
 valor|Monedas (Excepto de oro) que no tengan curso legal,1998-04,0.005725,0,0.005725,2026-11-11
 valor|Monedas (Excepto de oro) que no tengan curso legal,2001-07,6.5e-05,0,6.5e-05,2026-11-11
@@ -20176,6 +20225,7 @@ valor|Monedas (Excepto de oro) que no tengan curso legal,2025-11,0.24534,0,0.245
 valor|Monedas (Excepto de oro) que no tengan curso legal,2025-12,1.40439,0,1.40439,2026-11-11
 valor|Monedas (Excepto de oro) que no tengan curso legal,2026-05,0.36621,0,0.36621,2026-11-11
 valor|Monedas (Excepto de oro) que no tengan curso legal,2026-09,1.013785,0,1.013785,2026-11-11
+valor|Monedas (Excepto de oro) que no tengan curso legal,2026-10,0.470196,0,0.470196,2026-12-16
 valor|Muebles y sus partes,1992-01,0.280411,0,0.280411,2026-11-11
 valor|Muebles y sus partes,1992-02,0.162599,0,0.162599,2026-11-11
 valor|Muebles y sus partes,1992-03,0.27800099999999994,0,0.27800099999999994,2026-11-11
@@ -20592,7 +20642,8 @@ valor|Muebles y sus partes,2026-05,3.767797,0,3.767797,2026-11-11
 valor|Muebles y sus partes,2026-06,3.182453,0,3.182453,2026-11-11
 valor|Muebles y sus partes,2026-07,4.877909000000001,0,4.877909000000001,2026-11-11
 valor|Muebles y sus partes,2026-08,3.1212660000000003,0,3.1212660000000003,2026-11-11
-valor|Muebles y sus partes,2026-09,3.1544140000000014,0,3.1544140000000014,2026-11-11
+valor|Muebles y sus partes,2026-09,3.2608250000000005,0,3.1544140000000014,2026-11-11
+valor|Muebles y sus partes,2026-10,3.2211189999999994,0,3.2211189999999994,2026-12-16
 valor|Máquinas de oficina y máquinas de procesamiento automático de datos,1992-01,1.376722,0,1.376722,2026-11-11
 valor|Máquinas de oficina y máquinas de procesamiento automático de datos,1992-02,0.6295130000000001,0,0.6295130000000001,2026-11-11
 valor|Máquinas de oficina y máquinas de procesamiento automático de datos,1992-03,0.7838010000000001,0,0.7838010000000001,2026-11-11
@@ -21009,7 +21060,8 @@ valor|Máquinas de oficina y máquinas de procesamiento automático de datos,202
 valor|Máquinas de oficina y máquinas de procesamiento automático de datos,2026-06,9.853475000000003,0,9.853475000000003,2026-11-11
 valor|Máquinas de oficina y máquinas de procesamiento automático de datos,2026-07,12.979103000000002,0,12.979103000000002,2026-11-11
 valor|Máquinas de oficina y máquinas de procesamiento automático de datos,2026-08,10.245951,0,10.245951,2026-11-11
-valor|Máquinas de oficina y máquinas de procesamiento automático de datos,2026-09,7.493866999999995,0,7.493866999999995,2026-11-11
+valor|Máquinas de oficina y máquinas de procesamiento automático de datos,2026-09,7.792489999999998,0,7.493866999999995,2026-11-11
+valor|Máquinas de oficina y máquinas de procesamiento automático de datos,2026-10,6.560643,0,6.560643,2026-12-16
 valor|Máquinas para trabajar metales,1992-01,0.754376,0,0.754376,2026-11-11
 valor|Máquinas para trabajar metales,1992-02,0.63707,0,0.63707,2026-11-11
 valor|Máquinas para trabajar metales,1992-03,0.794065,0,0.794065,2026-11-11
@@ -21426,7 +21478,8 @@ valor|Máquinas para trabajar metales,2026-05,2.789547,0,2.789547,2026-11-11
 valor|Máquinas para trabajar metales,2026-06,1.1043710000000002,0,1.1043710000000002,2026-11-11
 valor|Máquinas para trabajar metales,2026-07,3.549148,0,3.549148,2026-11-11
 valor|Máquinas para trabajar metales,2026-08,1.586387,0,1.586387,2026-11-11
-valor|Máquinas para trabajar metales,2026-09,1.430169,0,1.430169,2026-11-11
+valor|Máquinas para trabajar metales,2026-09,1.435226,0,1.430169,2026-11-11
+valor|Máquinas para trabajar metales,2026-10,1.289798,0,1.289798,2026-12-16
 valor|OPERACIONES Y MERCANCÍAS ESPECIALES NO CLASIFICADAS SEGÚN SU NATURALEZA,1992-01,3.465567,0,3.465567,2026-11-11
 valor|OPERACIONES Y MERCANCÍAS ESPECIALES NO CLASIFICADAS SEGÚN SU NATURALEZA,1992-02,4.241077,0,4.241077,2026-11-11
 valor|OPERACIONES Y MERCANCÍAS ESPECIALES NO CLASIFICADAS SEGÚN SU NATURALEZA,1992-03,1.684837,0,1.684837,2026-11-11
@@ -21828,6 +21881,7 @@ valor|OPERACIONES Y MERCANCÍAS ESPECIALES NO CLASIFICADAS SEGÚN SU NATURALEZA,
 valor|OPERACIONES Y MERCANCÍAS ESPECIALES NO CLASIFICADAS SEGÚN SU NATURALEZA,2026-05,0.39356199999999997,0,0.39356199999999997,2026-11-11
 valor|OPERACIONES Y MERCANCÍAS ESPECIALES NO CLASIFICADAS SEGÚN SU NATURALEZA,2026-08,0.016143,0,0.016143,2026-11-11
 valor|OPERACIONES Y MERCANCÍAS ESPECIALES NO CLASIFICADAS SEGÚN SU NATURALEZA,2026-09,1.013914,0,1.013914,2026-11-11
+valor|OPERACIONES Y MERCANCÍAS ESPECIALES NO CLASIFICADAS SEGÚN SU NATURALEZA,2026-10,0.470196,0,0.470196,2026-12-16
 valor|Operaciones y Mercancías Especiales no Clasificadas según su Naturaleza en otro rubro,1992-01,0.000226,0,0.000226,2026-11-11
 valor|Operaciones y Mercancías Especiales no Clasificadas según su Naturaleza en otro rubro,1992-02,1.883348,0,1.883348,2026-11-11
 valor|Operaciones y Mercancías Especiales no Clasificadas según su Naturaleza en otro rubro,1992-03,8.2e-05,0,8.2e-05,2026-11-11
@@ -22686,7 +22740,8 @@ valor|Otro equipo de transporte,2026-05,3.88633,0,3.88633,2026-11-11
 valor|Otro equipo de transporte,2026-06,0.30729700000000015,0,0.30729700000000015,2026-11-11
 valor|Otro equipo de transporte,2026-07,6.940644000000001,0,6.940644000000001,2026-11-11
 valor|Otro equipo de transporte,2026-08,0.6467230000000003,0,0.6467230000000003,2026-11-11
-valor|Otro equipo de transporte,2026-09,0.372557,0,0.372557,2026-11-11
+valor|Otro equipo de transporte,2026-09,0.377536,0,0.372557,2026-11-11
+valor|Otro equipo de transporte,2026-10,1.355487,0,1.355487,2026-12-16
 valor|PRODUCTOS QUÍMICOS Y PRODUCTOS CONEXOS,1992-01,9.48982,0,9.48982,2026-11-11
 valor|PRODUCTOS QUÍMICOS Y PRODUCTOS CONEXOS,1992-02,9.001201,0,9.001201,2026-11-11
 valor|PRODUCTOS QUÍMICOS Y PRODUCTOS CONEXOS,1992-03,7.156846999999999,0,7.156846999999999,2026-11-11
@@ -23103,7 +23158,8 @@ valor|PRODUCTOS QUÍMICOS Y PRODUCTOS CONEXOS,2026-05,100.87304400000002,0,100.8
 valor|PRODUCTOS QUÍMICOS Y PRODUCTOS CONEXOS,2026-06,96.996823,0,96.996823,2026-11-11
 valor|PRODUCTOS QUÍMICOS Y PRODUCTOS CONEXOS,2026-07,164.40574400000003,0,164.40574400000003,2026-11-11
 valor|PRODUCTOS QUÍMICOS Y PRODUCTOS CONEXOS,2026-08,152.46824399999997,0,152.46824399999997,2026-11-11
-valor|PRODUCTOS QUÍMICOS Y PRODUCTOS CONEXOS,2026-09,160.93246600000003,0,160.93246600000003,2026-11-11
+valor|PRODUCTOS QUÍMICOS Y PRODUCTOS CONEXOS,2026-09,165.919874,0,160.93246600000003,2026-11-11
+valor|PRODUCTOS QUÍMICOS Y PRODUCTOS CONEXOS,2026-10,168.21289,0,168.21289,2026-12-16
 "valor|Papel, cartón y artículos de pasta de papel",1992-01,2.151802,0,2.151802,2026-11-11
 "valor|Papel, cartón y artículos de pasta de papel",1992-02,2.3712640000000005,0,2.3712640000000005,2026-11-11
 "valor|Papel, cartón y artículos de pasta de papel",1992-03,1.4364989999999997,0,1.4364989999999997,2026-11-11
@@ -23520,7 +23576,8 @@ valor|PRODUCTOS QUÍMICOS Y PRODUCTOS CONEXOS,2026-09,160.93246600000003,0,160.9
 "valor|Papel, cartón y artículos de pasta de papel",2026-06,8.945838999999994,0,8.945838999999994,2026-11-11
 "valor|Papel, cartón y artículos de pasta de papel",2026-07,18.61299499999999,0,18.61299499999999,2026-11-11
 "valor|Papel, cartón y artículos de pasta de papel",2026-08,11.41791999999999,0,11.41791999999999,2026-11-11
-"valor|Papel, cartón y artículos de pasta de papel",2026-09,12.864494,0,12.864494,2026-11-11
+"valor|Papel, cartón y artículos de pasta de papel",2026-09,13.347662999999995,0,12.864494,2026-11-11
+"valor|Papel, cartón y artículos de pasta de papel",2026-10,13.367625,0,13.367625,2026-12-16
 valor|Pasta y desperdicio de papel,1992-01,0.053217,0,0.053217,2026-11-11
 valor|Pasta y desperdicio de papel,1992-06,0.000172,0,0.000172,2026-11-11
 valor|Pasta y desperdicio de papel,1992-07,0.020745,0,0.020745,2026-11-11
@@ -23898,7 +23955,8 @@ valor|Pasta y desperdicio de papel,2026-05,3.1780350000000004,0,3.17803500000000
 valor|Pasta y desperdicio de papel,2026-06,3.138514,0,3.138514,2026-11-11
 valor|Pasta y desperdicio de papel,2026-07,1.754281,0,1.754281,2026-11-11
 valor|Pasta y desperdicio de papel,2026-08,3.7210210000000004,0,3.7210210000000004,2026-11-11
-valor|Pasta y desperdicio de papel,2026-09,2.743558,0,2.743558,2026-11-11
+valor|Pasta y desperdicio de papel,2026-09,3.004212,0,2.743558,2026-11-11
+valor|Pasta y desperdicio de papel,2026-10,3.3910029999999995,0,3.3910029999999995,2026-12-16
 "valor|Pescado , crustáceos, moluscos e invertebrados acuáticos y sus preparados",1992-01,0.037577000000000006,0,0.037577000000000006,2026-11-11
 "valor|Pescado , crustáceos, moluscos e invertebrados acuáticos y sus preparados",1992-02,0.010971999999999999,0,0.010971999999999999,2026-11-11
 "valor|Pescado , crustáceos, moluscos e invertebrados acuáticos y sus preparados",1992-03,0.116813,0,0.116813,2026-11-11
@@ -24316,6 +24374,7 @@ valor|Pasta y desperdicio de papel,2026-09,2.743558,0,2.743558,2026-11-11
 "valor|Pescado , crustáceos, moluscos e invertebrados acuáticos y sus preparados",2026-07,0.8894759999999999,0,0.8894759999999999,2026-11-11
 "valor|Pescado , crustáceos, moluscos e invertebrados acuáticos y sus preparados",2026-08,0.9870369999999998,0,0.9870369999999998,2026-11-11
 "valor|Pescado , crustáceos, moluscos e invertebrados acuáticos y sus preparados",2026-09,0.9360950000000001,0,0.9360950000000001,2026-11-11
+"valor|Pescado , crustáceos, moluscos e invertebrados acuáticos y sus preparados",2026-10,0.8516520000000001,0,0.8516520000000001,2026-12-16
 "valor|Petróleo, productos derivados del petróleo y productos conexos(1)",1992-01,1.9932880000000002,0,1.9932880000000002,2026-11-11
 "valor|Petróleo, productos derivados del petróleo y productos conexos(1)",1992-02,1.9033680000000002,0,1.9033680000000002,2026-11-11
 "valor|Petróleo, productos derivados del petróleo y productos conexos(1)",1992-03,2.5704180000000005,0,2.5704180000000005,2026-11-11
@@ -24732,7 +24791,8 @@ valor|Pasta y desperdicio de papel,2026-09,2.743558,0,2.743558,2026-11-11
 "valor|Petróleo, productos derivados del petróleo y productos conexos(1)",2026-06,142.295548,0,142.295548,2026-11-11
 "valor|Petróleo, productos derivados del petróleo y productos conexos(1)",2026-07,561.7134839999999,0,561.7134839999999,2026-11-11
 "valor|Petróleo, productos derivados del petróleo y productos conexos(1)",2026-08,120.11951800000001,0,120.11951800000001,2026-11-11
-"valor|Petróleo, productos derivados del petróleo y productos conexos(1)",2026-09,402.94601700000004,0,402.94601700000004,2026-11-11
+"valor|Petróleo, productos derivados del petróleo y productos conexos(1)",2026-09,405.59100500000005,0,402.94601700000004,2026-11-11
+"valor|Petróleo, productos derivados del petróleo y productos conexos(1)",2026-10,518.2206519999999,0,518.2206519999999,2026-12-16
 valor|Plásticos en formas no primarias,1992-01,0.8965379999999998,0,0.8965379999999998,2026-11-11
 valor|Plásticos en formas no primarias,1992-02,0.8535860000000001,0,0.8535860000000001,2026-11-11
 valor|Plásticos en formas no primarias,1992-03,0.42115100000000005,0,0.42115100000000005,2026-11-11
@@ -25149,7 +25209,8 @@ valor|Plásticos en formas no primarias,2026-05,6.887074,0,6.887074,2026-11-11
 valor|Plásticos en formas no primarias,2026-06,5.523874,0,5.523874,2026-11-11
 valor|Plásticos en formas no primarias,2026-07,11.567165000000003,0,11.567165000000003,2026-11-11
 valor|Plásticos en formas no primarias,2026-08,8.379312000000002,0,8.379312000000002,2026-11-11
-valor|Plásticos en formas no primarias,2026-09,8.533315,0,8.533315,2026-11-11
+valor|Plásticos en formas no primarias,2026-09,9.375321000000001,0,8.533315,2026-11-11
+valor|Plásticos en formas no primarias,2026-10,10.055421000000003,0,10.055421000000003,2026-12-16
 valor|Plásticos en formas primarias,1992-01,1.752538,0,1.752538,2026-11-11
 valor|Plásticos en formas primarias,1992-02,1.598502,0,1.598502,2026-11-11
 valor|Plásticos en formas primarias,1992-03,1.502825,0,1.502825,2026-11-11
@@ -25566,7 +25627,8 @@ valor|Plásticos en formas primarias,2026-05,15.707177000000003,0,15.70717700000
 valor|Plásticos en formas primarias,2026-06,17.399013,0,17.399013,2026-11-11
 valor|Plásticos en formas primarias,2026-07,21.749962,0,21.749962,2026-11-11
 valor|Plásticos en formas primarias,2026-08,23.811944000000004,0,23.811944000000004,2026-11-11
-valor|Plásticos en formas primarias,2026-09,21.675507000000007,0,21.675507000000007,2026-11-11
+valor|Plásticos en formas primarias,2026-09,22.31182800000001,0,21.675507000000007,2026-11-11
+valor|Plásticos en formas primarias,2026-10,23.842067999999998,0,23.842067999999998,2026-12-16
 valor|Prendas y accesorios de vestir,1992-01,0.43777800000000017,0,0.43777800000000017,2026-11-11
 valor|Prendas y accesorios de vestir,1992-02,0.5563229999999999,0,0.5563229999999999,2026-11-11
 valor|Prendas y accesorios de vestir,1992-03,0.4534720000000001,0,0.4534720000000001,2026-11-11
@@ -25983,7 +26045,8 @@ valor|Prendas y accesorios de vestir,2026-05,2.761261000000001,0,2.7612610000000
 valor|Prendas y accesorios de vestir,2026-06,2.4899579999999997,0,2.4899579999999997,2026-11-11
 valor|Prendas y accesorios de vestir,2026-07,3.5257610000000015,0,3.5257610000000015,2026-11-11
 valor|Prendas y accesorios de vestir,2026-08,3.113085,0,3.113085,2026-11-11
-valor|Prendas y accesorios de vestir,2026-09,3.2943230000000003,0,3.2943230000000003,2026-11-11
+valor|Prendas y accesorios de vestir,2026-09,3.426247000000001,0,3.2943230000000003,2026-11-11
+valor|Prendas y accesorios de vestir,2026-10,3.600430999999999,0,3.600430999999999,2026-12-16
 valor|Productos animales y vegetales en bruto,1992-01,0.08265199999999999,0,0.08265199999999999,2026-11-11
 valor|Productos animales y vegetales en bruto,1992-02,0.069198,0,0.069198,2026-11-11
 valor|Productos animales y vegetales en bruto,1992-03,0.139948,0,0.139948,2026-11-11
@@ -26400,7 +26463,8 @@ valor|Productos animales y vegetales en bruto,2026-05,0.7006599999999998,0,0.700
 valor|Productos animales y vegetales en bruto,2026-06,1.1941349999999997,0,1.1941349999999997,2026-11-11
 valor|Productos animales y vegetales en bruto,2026-07,0.67704,0,0.67704,2026-11-11
 valor|Productos animales y vegetales en bruto,2026-08,1.917234,0,1.917234,2026-11-11
-valor|Productos animales y vegetales en bruto,2026-09,2.019521,0,2.019521,2026-11-11
+valor|Productos animales y vegetales en bruto,2026-09,2.2917150000000004,0,2.019521,2026-11-11
+valor|Productos animales y vegetales en bruto,2026-10,3.2968469999999996,0,3.2968469999999996,2026-12-16
 valor|Productos lácteos y huevos de ave,1992-01,1.225853,0,1.225853,2026-11-11
 valor|Productos lácteos y huevos de ave,1992-02,0.341956,0,0.341956,2026-11-11
 valor|Productos lácteos y huevos de ave,1992-03,0.7629499999999999,0,0.7629499999999999,2026-11-11
@@ -26817,7 +26881,8 @@ valor|Productos lácteos y huevos de ave,2026-05,1.167777,0,1.167777,2026-11-11
 valor|Productos lácteos y huevos de ave,2026-06,0.685594,0,0.685594,2026-11-11
 valor|Productos lácteos y huevos de ave,2026-07,0.773792,0,0.773792,2026-11-11
 valor|Productos lácteos y huevos de ave,2026-08,1.1064249999999998,0,1.1064249999999998,2026-11-11
-valor|Productos lácteos y huevos de ave,2026-09,1.21742,0,1.21742,2026-11-11
+valor|Productos lácteos y huevos de ave,2026-09,1.358981,0,1.21742,2026-11-11
+valor|Productos lácteos y huevos de ave,2026-10,1.3203760000000002,0,1.3203760000000002,2026-12-16
 valor|Productos medicinales y farmacéuticos,1992-01,1.5572270000000001,0,1.5572270000000001,2026-11-11
 valor|Productos medicinales y farmacéuticos,1992-02,1.5146259999999998,0,1.5146259999999998,2026-11-11
 valor|Productos medicinales y farmacéuticos,1992-03,0.9828979999999999,0,0.9828979999999999,2026-11-11
@@ -27234,7 +27299,8 @@ valor|Productos medicinales y farmacéuticos,2026-05,18.914743999999995,0,18.914
 valor|Productos medicinales y farmacéuticos,2026-06,16.559235,0,16.559235,2026-11-11
 valor|Productos medicinales y farmacéuticos,2026-07,21.831233000000005,0,21.831233000000005,2026-11-11
 valor|Productos medicinales y farmacéuticos,2026-08,21.409576999999995,0,21.409576999999995,2026-11-11
-valor|Productos medicinales y farmacéuticos,2026-09,20.560298,0,20.560298,2026-11-11
+valor|Productos medicinales y farmacéuticos,2026-09,21.273725999999996,0,20.560298,2026-11-11
+valor|Productos medicinales y farmacéuticos,2026-10,24.253912999999994,0,24.253912999999994,2026-12-16
 valor|Productos químicos,1992-01,0.5261819999999999,0,0.5261819999999999,2026-11-11
 valor|Productos químicos,1992-02,0.5667540000000001,0,0.5667540000000001,2026-11-11
 valor|Productos químicos,1992-03,0.6179349999999999,0,0.6179349999999999,2026-11-11
@@ -27651,7 +27717,8 @@ valor|Productos químicos,2026-05,4.710071999999999,0,4.710071999999999,2026-11-
 valor|Productos químicos,2026-06,7.539322,0,7.539322,2026-11-11
 valor|Productos químicos,2026-07,8.306237000000001,0,8.306237000000001,2026-11-11
 valor|Productos químicos,2026-08,13.023007000000002,0,13.023007000000002,2026-11-11
-valor|Productos químicos,2026-09,9.909371999999998,0,9.909371999999998,2026-11-11
+valor|Productos químicos,2026-09,9.983725,0,9.909371999999998,2026-11-11
+valor|Productos químicos,2026-10,9.129462,0,9.129462,2026-12-16
 valor|Productos químicos inorgánicos,1992-01,0.631242,0,0.631242,2026-11-11
 valor|Productos químicos inorgánicos,1992-02,0.6886389999999999,0,0.6886389999999999,2026-11-11
 valor|Productos químicos inorgánicos,1992-03,0.810953,0,0.810953,2026-11-11
@@ -28068,7 +28135,8 @@ valor|Productos químicos inorgánicos,2026-05,4.498837,0,4.498837,2026-11-11
 valor|Productos químicos inorgánicos,2026-06,4.025785,0,4.025785,2026-11-11
 valor|Productos químicos inorgánicos,2026-07,12.045706,0,12.045706,2026-11-11
 valor|Productos químicos inorgánicos,2026-08,10.680171000000001,0,10.680171000000001,2026-11-11
-valor|Productos químicos inorgánicos,2026-09,8.938162999999998,0,8.938162999999998,2026-11-11
+valor|Productos químicos inorgánicos,2026-09,9.392306,0,8.938162999999998,2026-11-11
+valor|Productos químicos inorgánicos,2026-10,9.173443000000002,0,9.173443000000002,2026-12-16
 valor|Productos y preparados comestibles diversos,1992-01,0.918498,0,0.918498,2026-11-11
 valor|Productos y preparados comestibles diversos,1992-02,0.790452,0,0.790452,2026-11-11
 valor|Productos y preparados comestibles diversos,1992-03,0.6682109999999999,0,0.6682109999999999,2026-11-11
@@ -28485,7 +28553,8 @@ valor|Productos y preparados comestibles diversos,2026-05,10.357249000000003,0,1
 valor|Productos y preparados comestibles diversos,2026-06,12.693335000000001,0,12.693335000000001,2026-11-11
 valor|Productos y preparados comestibles diversos,2026-07,17.099348,0,17.099348,2026-11-11
 valor|Productos y preparados comestibles diversos,2026-08,17.783642999999998,0,17.783642999999998,2026-11-11
-valor|Productos y preparados comestibles diversos,2026-09,20.216480000000008,0,20.216480000000008,2026-11-11
+valor|Productos y preparados comestibles diversos,2026-09,21.343105000000005,0,20.216480000000008,2026-11-11
+valor|Productos y preparados comestibles diversos,2026-10,19.455558,0,19.455558,2026-12-16
 valor|Semillas y frutos oleaginosos,1992-01,0.000442,0,0.000442,2026-11-11
 valor|Semillas y frutos oleaginosos,1992-02,0.010385,0,0.010385,2026-11-11
 valor|Semillas y frutos oleaginosos,1992-03,0.002112,0,0.002112,2026-11-11
@@ -28901,6 +28970,7 @@ valor|Semillas y frutos oleaginosos,2026-06,0.09648999999999999,0,0.096489999999
 valor|Semillas y frutos oleaginosos,2026-07,0.19922099999999998,0,0.19922099999999998,2026-11-11
 valor|Semillas y frutos oleaginosos,2026-08,0.239059,0,0.239059,2026-11-11
 valor|Semillas y frutos oleaginosos,2026-09,1.0710969999999997,0,1.0710969999999997,2026-11-11
+valor|Semillas y frutos oleaginosos,2026-10,0.7744019999999999,0,0.7744019999999999,2026-12-16
 valor|TOTAL,1992-01,98.38687000000003,0,98.38687000000003,2026-11-11
 valor|TOTAL,1992-02,92.71313699999999,0,92.71313699999999,2026-11-11
 valor|TOTAL,1992-03,77.02448399999999,0,77.02448399999999,2026-11-11
@@ -29317,7 +29387,8 @@ valor|TOTAL,2026-05,743.814057,0,743.814057,2026-11-11
 valor|TOTAL,2026-06,660.0737740000001,0,660.0737740000001,2026-11-11
 valor|TOTAL,2026-07,1399.7954789999997,0,1399.7954789999997,2026-11-11
 valor|TOTAL,2026-08,815.8329969999999,0,815.8329969999999,2026-11-11
-valor|TOTAL,2026-09,1121.2433700000001,0,1121.2433700000001,2026-11-11
+valor|TOTAL,2026-09,1153.3853380000005,0,1121.2433700000001,2026-11-11
+valor|TOTAL,2026-10,1267.7112190000003,0,1267.7112190000003,2026-12-16
 valor|Tabaco y sus productos,1992-01,0.023539,0,0.023539,2026-11-11
 valor|Tabaco y sus productos,1992-02,0.625517,0,0.625517,2026-11-11
 valor|Tabaco y sus productos,1992-03,0.03777,0,0.03777,2026-11-11
@@ -29733,6 +29804,7 @@ valor|Tabaco y sus productos,2026-06,1.635766,0,1.635766,2026-11-11
 valor|Tabaco y sus productos,2026-07,1.753877,0,1.753877,2026-11-11
 valor|Tabaco y sus productos,2026-08,1.5033800000000002,0,1.5033800000000002,2026-11-11
 valor|Tabaco y sus productos,2026-09,1.189563,0,1.189563,2026-11-11
+valor|Tabaco y sus productos,2026-10,2.5474300000000003,0,2.5474300000000003,2026-12-16
 "valor|Torta de Soya, Torta de Girasol y Cereales",1992-01,0.126475,0,0.126475,2026-11-11
 "valor|Torta de Soya, Torta de Girasol y Cereales",1992-02,0.062477,0,0.062477,2026-11-11
 "valor|Torta de Soya, Torta de Girasol y Cereales",1992-03,0.057279,0,0.057279,2026-11-11
@@ -30149,7 +30221,8 @@ valor|Tabaco y sus productos,2026-09,1.189563,0,1.189563,2026-11-11
 "valor|Torta de Soya, Torta de Girasol y Cereales",2026-06,4.425279999999999,0,4.425279999999999,2026-11-11
 "valor|Torta de Soya, Torta de Girasol y Cereales",2026-07,5.715562,0,5.715562,2026-11-11
 "valor|Torta de Soya, Torta de Girasol y Cereales",2026-08,5.5390359999999985,0,5.5390359999999985,2026-11-11
-"valor|Torta de Soya, Torta de Girasol y Cereales",2026-09,5.5022,0,5.5022,2026-11-11
+"valor|Torta de Soya, Torta de Girasol y Cereales",2026-09,5.861505,0,5.5022,2026-11-11
+"valor|Torta de Soya, Torta de Girasol y Cereales",2026-10,5.6540859999999995,0,5.6540859999999995,2026-12-16
 valor|Vehículos de Carretera (incluso aerodeslizadores),1992-01,16.053648000000003,0,16.053648000000003,2026-11-11
 valor|Vehículos de Carretera (incluso aerodeslizadores),1992-02,16.555239999999998,0,16.555239999999998,2026-11-11
 valor|Vehículos de Carretera (incluso aerodeslizadores),1992-03,15.922035000000001,0,15.922035000000001,2026-11-11
@@ -30566,7 +30639,8 @@ valor|Vehículos de Carretera (incluso aerodeslizadores),2026-05,55.152739000000
 valor|Vehículos de Carretera (incluso aerodeslizadores),2026-06,70.36689600000001,0,70.36689600000001,2026-11-11
 valor|Vehículos de Carretera (incluso aerodeslizadores),2026-07,130.1078490000001,0,130.1078490000001,2026-11-11
 valor|Vehículos de Carretera (incluso aerodeslizadores),2026-08,111.79539099999998,0,111.79539099999998,2026-11-11
-valor|Vehículos de Carretera (incluso aerodeslizadores),2026-09,120.449371,0,120.449371,2026-11-11
+valor|Vehículos de Carretera (incluso aerodeslizadores),2026-09,125.53729099999995,0,120.449371,2026-11-11
+valor|Vehículos de Carretera (incluso aerodeslizadores),2026-10,129.45326400000008,0,129.45326400000008,2026-12-16
 "volumen|ACEITES, GRASAS DE ORIGEN ANIMAL Y VEGETAL",1992-01,745.556,0,745.556,2026-11-11
 "volumen|ACEITES, GRASAS DE ORIGEN ANIMAL Y VEGETAL",1992-02,74.89099999999999,0,74.89099999999999,2026-11-11
 "volumen|ACEITES, GRASAS DE ORIGEN ANIMAL Y VEGETAL",1992-03,334.16,0,334.16,2026-11-11
@@ -30983,7 +31057,8 @@ valor|Vehículos de Carretera (incluso aerodeslizadores),2026-09,120.449371,0,12
 "volumen|ACEITES, GRASAS DE ORIGEN ANIMAL Y VEGETAL",2026-06,763.9819999999999,0,763.9819999999999,2026-11-11
 "volumen|ACEITES, GRASAS DE ORIGEN ANIMAL Y VEGETAL",2026-07,1065.1419999999998,0,1065.1419999999998,2026-11-11
 "volumen|ACEITES, GRASAS DE ORIGEN ANIMAL Y VEGETAL",2026-08,730.262,0,730.262,2026-11-11
-"volumen|ACEITES, GRASAS DE ORIGEN ANIMAL Y VEGETAL",2026-09,989.145,0,989.145,2026-11-11
+"volumen|ACEITES, GRASAS DE ORIGEN ANIMAL Y VEGETAL",2026-09,1111.157,0,989.145,2026-11-11
+"volumen|ACEITES, GRASAS DE ORIGEN ANIMAL Y VEGETAL",2026-10,1218.399,0,1218.399,2026-12-16
 volumen|ANIMALES VIVOS Y PRODUCTOS ALIMENTICIOS,1992-01,45264.952000000005,0,45264.952000000005,2026-11-11
 volumen|ANIMALES VIVOS Y PRODUCTOS ALIMENTICIOS,1992-02,38908.79299999999,0,38908.79299999999,2026-11-11
 volumen|ANIMALES VIVOS Y PRODUCTOS ALIMENTICIOS,1992-03,16251.521999999999,0,16251.521999999999,2026-11-11
@@ -31400,7 +31475,8 @@ volumen|ANIMALES VIVOS Y PRODUCTOS ALIMENTICIOS,2026-05,46508.699,0,46508.699,20
 volumen|ANIMALES VIVOS Y PRODUCTOS ALIMENTICIOS,2026-06,41176.55599999999,0,41176.55599999999,2026-11-11
 volumen|ANIMALES VIVOS Y PRODUCTOS ALIMENTICIOS,2026-07,57079.66199999999,0,57079.66199999999,2026-11-11
 volumen|ANIMALES VIVOS Y PRODUCTOS ALIMENTICIOS,2026-08,49405.415,0,49405.415,2026-11-11
-volumen|ANIMALES VIVOS Y PRODUCTOS ALIMENTICIOS,2026-09,61662.90300000002,0,61662.90300000002,2026-11-11
+volumen|ANIMALES VIVOS Y PRODUCTOS ALIMENTICIOS,2026-09,63136.626000000004,0,61662.90300000002,2026-11-11
+volumen|ANIMALES VIVOS Y PRODUCTOS ALIMENTICIOS,2026-10,48749.507,0,48749.507,2026-12-16
 volumen|ARTÍCULOS MANUFACTURADOS DIVERSOS,1992-01,1750.847,0,1750.847,2026-11-11
 volumen|ARTÍCULOS MANUFACTURADOS DIVERSOS,1992-02,2010.7689999999998,0,2010.7689999999998,2026-11-11
 volumen|ARTÍCULOS MANUFACTURADOS DIVERSOS,1992-03,1648.0629999999999,0,1648.0629999999999,2026-11-11
@@ -31817,7 +31893,8 @@ volumen|ARTÍCULOS MANUFACTURADOS DIVERSOS,2026-05,10669.11600000002,0,10669.116
 volumen|ARTÍCULOS MANUFACTURADOS DIVERSOS,2026-06,12423.531000000006,0,12423.531000000006,2026-11-11
 volumen|ARTÍCULOS MANUFACTURADOS DIVERSOS,2026-07,21170.47800000001,0,21170.47800000001,2026-11-11
 volumen|ARTÍCULOS MANUFACTURADOS DIVERSOS,2026-08,15068.39000000001,0,15068.39000000001,2026-11-11
-volumen|ARTÍCULOS MANUFACTURADOS DIVERSOS,2026-09,15851.996000000014,0,15851.996000000014,2026-11-11
+volumen|ARTÍCULOS MANUFACTURADOS DIVERSOS,2026-09,16513.541000000016,0,15851.996000000014,2026-11-11
+volumen|ARTÍCULOS MANUFACTURADOS DIVERSOS,2026-10,17775.204000000012,0,17775.204000000012,2026-12-16
 "volumen|ARTÍCULOS MANUFACTURADOS, CLASIFICADOS PRINCIPALMENTE SEGÚN EL MATERIAL",1992-01,22962.867000000006,0,22962.867000000006,2026-11-11
 "volumen|ARTÍCULOS MANUFACTURADOS, CLASIFICADOS PRINCIPALMENTE SEGÚN EL MATERIAL",1992-02,24792.759999999995,0,24792.759999999995,2026-11-11
 "volumen|ARTÍCULOS MANUFACTURADOS, CLASIFICADOS PRINCIPALMENTE SEGÚN EL MATERIAL",1992-03,14166.404999999999,0,14166.404999999999,2026-11-11
@@ -32234,7 +32311,8 @@ volumen|ARTÍCULOS MANUFACTURADOS DIVERSOS,2026-09,15851.996000000014,0,15851.99
 "volumen|ARTÍCULOS MANUFACTURADOS, CLASIFICADOS PRINCIPALMENTE SEGÚN EL MATERIAL",2026-06,77051.48500000003,0,77051.48500000003,2026-11-11
 "volumen|ARTÍCULOS MANUFACTURADOS, CLASIFICADOS PRINCIPALMENTE SEGÚN EL MATERIAL",2026-07,129611.99199999998,0,129611.99199999998,2026-11-11
 "volumen|ARTÍCULOS MANUFACTURADOS, CLASIFICADOS PRINCIPALMENTE SEGÚN EL MATERIAL",2026-08,102345.73300000001,0,102345.73300000001,2026-11-11
-"volumen|ARTÍCULOS MANUFACTURADOS, CLASIFICADOS PRINCIPALMENTE SEGÚN EL MATERIAL",2026-09,91568.23000000001,0,91568.23000000001,2026-11-11
+"volumen|ARTÍCULOS MANUFACTURADOS, CLASIFICADOS PRINCIPALMENTE SEGÚN EL MATERIAL",2026-09,97386.79500000003,0,91568.23000000001,2026-11-11
+"volumen|ARTÍCULOS MANUFACTURADOS, CLASIFICADOS PRINCIPALMENTE SEGÚN EL MATERIAL",2026-10,102816.93000000001,0,102816.93000000001,2026-12-16
 volumen|Abonos,1992-01,1503.3740000000003,0,1503.3740000000003,2026-11-11
 volumen|Abonos,1992-02,1620.483,0,1620.483,2026-11-11
 volumen|Abonos,1992-03,149.55200000000002,0,149.55200000000002,2026-11-11
@@ -32651,7 +32729,8 @@ volumen|Abonos,2026-05,3910.633,0,3910.633,2026-11-11
 volumen|Abonos,2026-06,2879.0620000000004,0,2879.0620000000004,2026-11-11
 volumen|Abonos,2026-07,10265.786,0,10265.786,2026-11-11
 volumen|Abonos,2026-08,9526.136000000002,0,9526.136000000002,2026-11-11
-volumen|Abonos,2026-09,11003.65,0,11003.65,2026-11-11
+volumen|Abonos,2026-09,11190.470000000001,0,11003.65,2026-11-11
+volumen|Abonos,2026-10,20776.563000000002,0,20776.563000000002,2026-12-16
 volumen|Abonos en bruto y minerales en bruto,1992-01,1073.628,0,1073.628,2026-11-11
 volumen|Abonos en bruto y minerales en bruto,1992-02,662.874,0,662.874,2026-11-11
 volumen|Abonos en bruto y minerales en bruto,1992-03,471.51,0,471.51,2026-11-11
@@ -33068,7 +33147,8 @@ volumen|Abonos en bruto y minerales en bruto,2026-05,10019.824,0,10019.824,2026-
 volumen|Abonos en bruto y minerales en bruto,2026-06,6369.803,0,6369.803,2026-11-11
 volumen|Abonos en bruto y minerales en bruto,2026-07,4375.324,0,4375.324,2026-11-11
 volumen|Abonos en bruto y minerales en bruto,2026-08,3973.758,0,3973.758,2026-11-11
-volumen|Abonos en bruto y minerales en bruto,2026-09,7329.710999999999,0,7329.710999999999,2026-11-11
+volumen|Abonos en bruto y minerales en bruto,2026-09,8067.921,0,7329.710999999999,2026-11-11
+volumen|Abonos en bruto y minerales en bruto,2026-10,7825.494,0,7825.494,2026-12-16
 volumen|Aceites esenciales,1992-01,926.326,0,926.326,2026-11-11
 volumen|Aceites esenciales,1992-02,605.926,0,605.926,2026-11-11
 volumen|Aceites esenciales,1992-03,1209.856,0,1209.856,2026-11-11
@@ -33485,7 +33565,8 @@ volumen|Aceites esenciales,2026-05,7638.393000000001,0,7638.393000000001,2026-11
 volumen|Aceites esenciales,2026-06,5857.653,0,5857.653,2026-11-11
 volumen|Aceites esenciales,2026-07,14541.536000000002,0,14541.536000000002,2026-11-11
 volumen|Aceites esenciales,2026-08,11476.228,0,11476.228,2026-11-11
-volumen|Aceites esenciales,2026-09,11754.446999999998,0,11754.446999999998,2026-11-11
+volumen|Aceites esenciales,2026-09,11920.828000000001,0,11754.446999999998,2026-11-11
+volumen|Aceites esenciales,2026-10,10352.276999999998,0,10352.276999999998,2026-12-16
 volumen|Aceites y grasas de origen animal,1992-01,181.367,0,181.367,2026-11-11
 volumen|Aceites y grasas de origen animal,1992-02,0.532,0,0.532,2026-11-11
 volumen|Aceites y grasas de origen animal,1992-03,130.294,0,130.294,2026-11-11
@@ -33901,6 +33982,7 @@ volumen|Aceites y grasas de origen animal,2026-06,424.02599999999995,0,424.02599
 volumen|Aceites y grasas de origen animal,2026-07,373.83699999999993,0,373.83699999999993,2026-11-11
 volumen|Aceites y grasas de origen animal,2026-08,163.059,0,163.059,2026-11-11
 volumen|Aceites y grasas de origen animal,2026-09,250.465,0,250.465,2026-11-11
+volumen|Aceites y grasas de origen animal,2026-10,298.276,0,298.276,2026-12-16
 "volumen|Aceites y grasas de origen animal y vegetal, elaborados",1992-01,10.469000000000001,0,10.469000000000001,2026-11-11
 "volumen|Aceites y grasas de origen animal y vegetal, elaborados",1992-02,40.812000000000005,0,40.812000000000005,2026-11-11
 "volumen|Aceites y grasas de origen animal y vegetal, elaborados",1992-03,100.443,0,100.443,2026-11-11
@@ -34313,7 +34395,8 @@ volumen|Aceites y grasas de origen animal,2026-09,250.465,0,250.465,2026-11-11
 "volumen|Aceites y grasas de origen animal y vegetal, elaborados",2026-06,135.823,0,135.823,2026-11-11
 "volumen|Aceites y grasas de origen animal y vegetal, elaborados",2026-07,388.034,0,388.034,2026-11-11
 "volumen|Aceites y grasas de origen animal y vegetal, elaborados",2026-08,255.044,0,255.044,2026-11-11
-"volumen|Aceites y grasas de origen animal y vegetal, elaborados",2026-09,540.03,0,540.03,2026-11-11
+"volumen|Aceites y grasas de origen animal y vegetal, elaborados",2026-09,611.5089999999999,0,540.03,2026-11-11
+"volumen|Aceites y grasas de origen animal y vegetal, elaborados",2026-10,510.292,0,510.292,2026-12-16
 "volumen|Aceites y grasas fijos de origen vegetal, en bruto, refinados o fraccionados",1992-01,553.72,0,553.72,2026-11-11
 "volumen|Aceites y grasas fijos de origen vegetal, en bruto, refinados o fraccionados",1992-02,33.547,0,33.547,2026-11-11
 "volumen|Aceites y grasas fijos de origen vegetal, en bruto, refinados o fraccionados",1992-03,103.423,0,103.423,2026-11-11
@@ -34730,7 +34813,8 @@ volumen|Aceites y grasas de origen animal,2026-09,250.465,0,250.465,2026-11-11
 "volumen|Aceites y grasas fijos de origen vegetal, en bruto, refinados o fraccionados",2026-06,204.13299999999998,0,204.13299999999998,2026-11-11
 "volumen|Aceites y grasas fijos de origen vegetal, en bruto, refinados o fraccionados",2026-07,303.271,0,303.271,2026-11-11
 "volumen|Aceites y grasas fijos de origen vegetal, en bruto, refinados o fraccionados",2026-08,312.15899999999993,0,312.15899999999993,2026-11-11
-"volumen|Aceites y grasas fijos de origen vegetal, en bruto, refinados o fraccionados",2026-09,198.65,0,198.65,2026-11-11
+"volumen|Aceites y grasas fijos de origen vegetal, en bruto, refinados o fraccionados",2026-09,249.183,0,198.65,2026-11-11
+"volumen|Aceites y grasas fijos de origen vegetal, en bruto, refinados o fraccionados",2026-10,409.831,0,409.831,2026-12-16
 volumen|Animales vivos,1992-01,8.912,0,8.912,2026-11-11
 volumen|Animales vivos,1992-02,3.561,0,3.561,2026-11-11
 volumen|Animales vivos,1992-03,45.99099999999999,0,45.99099999999999,2026-11-11
@@ -35147,7 +35231,8 @@ volumen|Animales vivos,2026-05,16.437000000000005,0,16.437000000000005,2026-11-1
 volumen|Animales vivos,2026-06,66.42099999999999,0,66.42099999999999,2026-11-11
 volumen|Animales vivos,2026-07,20.613,0,20.613,2026-11-11
 volumen|Animales vivos,2026-08,17.500999999999998,0,17.500999999999998,2026-11-11
-volumen|Animales vivos,2026-09,11.456,0,11.456,2026-11-11
+volumen|Animales vivos,2026-09,13.787,0,11.456,2026-11-11
+volumen|Animales vivos,2026-10,67.45,0,67.45,2026-12-16
 volumen|Aparatos y equipo para telecomunicaciones y para grabación y reproducción de sonido,1992-01,565.5649999999999,0,565.5649999999999,2026-11-11
 volumen|Aparatos y equipo para telecomunicaciones y para grabación y reproducción de sonido,1992-02,92.73700000000001,0,92.73700000000001,2026-11-11
 volumen|Aparatos y equipo para telecomunicaciones y para grabación y reproducción de sonido,1992-03,128.665,0,128.665,2026-11-11
@@ -35564,7 +35649,8 @@ volumen|Aparatos y equipo para telecomunicaciones y para grabación y reproducci
 volumen|Aparatos y equipo para telecomunicaciones y para grabación y reproducción de sonido,2026-06,990.603,0,990.603,2026-11-11
 volumen|Aparatos y equipo para telecomunicaciones y para grabación y reproducción de sonido,2026-07,1402.839,0,1402.839,2026-11-11
 volumen|Aparatos y equipo para telecomunicaciones y para grabación y reproducción de sonido,2026-08,1055.7939999999999,0,1055.7939999999999,2026-11-11
-volumen|Aparatos y equipo para telecomunicaciones y para grabación y reproducción de sonido,2026-09,960.3199999999996,0,960.3199999999996,2026-11-11
+volumen|Aparatos y equipo para telecomunicaciones y para grabación y reproducción de sonido,2026-09,993.8259999999998,0,960.3199999999996,2026-11-11
+volumen|Aparatos y equipo para telecomunicaciones y para grabación y reproducción de sonido,2026-10,945.3129999999993,0,945.3129999999993,2026-12-16
 "volumen|Aparatos, equipos y materiales fotográficos y artículos de óptica, n.e.p., relojes",1992-01,48.07100000000001,0,48.07100000000001,2026-11-11
 "volumen|Aparatos, equipos y materiales fotográficos y artículos de óptica, n.e.p., relojes",1992-02,54.555,0,54.555,2026-11-11
 "volumen|Aparatos, equipos y materiales fotográficos y artículos de óptica, n.e.p., relojes",1992-03,47.906000000000006,0,47.906000000000006,2026-11-11
@@ -35981,7 +36067,8 @@ volumen|Aparatos y equipo para telecomunicaciones y para grabación y reproducci
 "volumen|Aparatos, equipos y materiales fotográficos y artículos de óptica, n.e.p., relojes",2026-06,144.40000000000006,0,144.40000000000006,2026-11-11
 "volumen|Aparatos, equipos y materiales fotográficos y artículos de óptica, n.e.p., relojes",2026-07,182.22600000000003,0,182.22600000000003,2026-11-11
 "volumen|Aparatos, equipos y materiales fotográficos y artículos de óptica, n.e.p., relojes",2026-08,207.13899999999992,0,207.13899999999992,2026-11-11
-"volumen|Aparatos, equipos y materiales fotográficos y artículos de óptica, n.e.p., relojes",2026-09,132.09300000000002,0,132.09300000000002,2026-11-11
+"volumen|Aparatos, equipos y materiales fotográficos y artículos de óptica, n.e.p., relojes",2026-09,132.96200000000007,0,132.09300000000002,2026-11-11
+"volumen|Aparatos, equipos y materiales fotográficos y artículos de óptica, n.e.p., relojes",2026-10,168.8250000000001,0,168.8250000000001,2026-12-16
 "volumen|Artículos de viaje, bolsos de mano y artículos análogos",1992-01,7.039,0,7.039,2026-11-11
 "volumen|Artículos de viaje, bolsos de mano y artículos análogos",1992-02,7.856999999999999,0,7.856999999999999,2026-11-11
 "volumen|Artículos de viaje, bolsos de mano y artículos análogos",1992-03,3.521,0,3.521,2026-11-11
@@ -36398,7 +36485,8 @@ volumen|Aparatos y equipo para telecomunicaciones y para grabación y reproducci
 "volumen|Artículos de viaje, bolsos de mano y artículos análogos",2026-06,190.14,0,190.14,2026-11-11
 "volumen|Artículos de viaje, bolsos de mano y artículos análogos",2026-07,387.7909999999998,0,387.7909999999998,2026-11-11
 "volumen|Artículos de viaje, bolsos de mano y artículos análogos",2026-08,286.43199999999985,0,286.43199999999985,2026-11-11
-"volumen|Artículos de viaje, bolsos de mano y artículos análogos",2026-09,363.0039999999999,0,363.0039999999999,2026-11-11
+"volumen|Artículos de viaje, bolsos de mano y artículos análogos",2026-09,377.27199999999993,0,363.0039999999999,2026-11-11
+"volumen|Artículos de viaje, bolsos de mano y artículos análogos",2026-10,530.4879999999999,0,530.4879999999999,2026-12-16
 volumen|Artículos manufacturados diversos n.e.p.,1992-01,953.495,0,953.495,2026-11-11
 volumen|Artículos manufacturados diversos n.e.p.,1992-02,903.68,0,903.68,2026-11-11
 volumen|Artículos manufacturados diversos n.e.p.,1992-03,986.7749999999999,0,986.7749999999999,2026-11-11
@@ -36815,7 +36903,8 @@ volumen|Artículos manufacturados diversos n.e.p.,2026-05,6330.465000000019,0,63
 volumen|Artículos manufacturados diversos n.e.p.,2026-06,8001.632000000008,0,8001.632000000008,2026-11-11
 volumen|Artículos manufacturados diversos n.e.p.,2026-07,12921.087000000012,0,12921.087000000012,2026-11-11
 volumen|Artículos manufacturados diversos n.e.p.,2026-08,9476.348000000009,0,9476.348000000009,2026-11-11
-volumen|Artículos manufacturados diversos n.e.p.,2026-09,10720.906000000014,0,10720.906000000014,2026-11-11
+volumen|Artículos manufacturados diversos n.e.p.,2026-09,11117.255000000016,0,10720.906000000014,2026-11-11
+volumen|Artículos manufacturados diversos n.e.p.,2026-10,12134.66700000001,0,12134.66700000001,2026-12-16
 "volumen|Azúcares, preparados de azúcar y miel",1992-01,274.13300000000004,0,274.13300000000004,2026-11-11
 "volumen|Azúcares, preparados de azúcar y miel",1992-02,636.8029999999999,0,636.8029999999999,2026-11-11
 "volumen|Azúcares, preparados de azúcar y miel",1992-03,203.131,0,203.131,2026-11-11
@@ -37232,7 +37321,8 @@ volumen|Artículos manufacturados diversos n.e.p.,2026-09,10720.906000000014,0,1
 "volumen|Azúcares, preparados de azúcar y miel",2026-06,1977.276,0,1977.276,2026-11-11
 "volumen|Azúcares, preparados de azúcar y miel",2026-07,2922.9760000000006,0,2922.9760000000006,2026-11-11
 "volumen|Azúcares, preparados de azúcar y miel",2026-08,2197.7300000000005,0,2197.7300000000005,2026-11-11
-"volumen|Azúcares, preparados de azúcar y miel",2026-09,2097.703,0,2097.703,2026-11-11
+"volumen|Azúcares, preparados de azúcar y miel",2026-09,2101.1140000000005,0,2097.703,2026-11-11
+"volumen|Azúcares, preparados de azúcar y miel",2026-10,2347.0469999999996,0,2347.0469999999996,2026-12-16
 volumen|BEBIDAS Y TABACO,1992-01,18.328000000000003,0,18.328000000000003,2026-11-11
 volumen|BEBIDAS Y TABACO,1992-02,308.95599999999996,0,308.95599999999996,2026-11-11
 volumen|BEBIDAS Y TABACO,1992-03,61.681000000000004,0,61.681000000000004,2026-11-11
@@ -37649,7 +37739,8 @@ volumen|BEBIDAS Y TABACO,2026-05,5521.494000000001,0,5521.494000000001,2026-11-1
 volumen|BEBIDAS Y TABACO,2026-06,8987.983,0,8987.983,2026-11-11
 volumen|BEBIDAS Y TABACO,2026-07,9339.192000000001,0,9339.192000000001,2026-11-11
 volumen|BEBIDAS Y TABACO,2026-08,12121.019000000004,0,12121.019000000004,2026-11-11
-volumen|BEBIDAS Y TABACO,2026-09,6376.638,0,6376.638,2026-11-11
+volumen|BEBIDAS Y TABACO,2026-09,6543.205999999999,0,6376.638,2026-11-11
+volumen|BEBIDAS Y TABACO,2026-10,8920.235,0,8920.235,2026-12-16
 volumen|Bebidas,1992-01,18.136000000000003,0,18.136000000000003,2026-11-11
 volumen|Bebidas,1992-02,219.70799999999997,0,219.70799999999997,2026-11-11
 volumen|Bebidas,1992-03,49.883,0,49.883,2026-11-11
@@ -38066,7 +38157,8 @@ volumen|Bebidas,2026-05,5459.513000000001,0,5459.513000000001,2026-11-11
 volumen|Bebidas,2026-06,8883.651,0,8883.651,2026-11-11
 volumen|Bebidas,2026-07,9150.834,0,9150.834,2026-11-11
 volumen|Bebidas,2026-08,12032.283000000003,0,12032.283000000003,2026-11-11
-volumen|Bebidas,2026-09,6250.159,0,6250.159,2026-11-11
+volumen|Bebidas,2026-09,6416.726999999999,0,6250.159,2026-11-11
+volumen|Bebidas,2026-10,8717.692000000001,0,8717.692000000001,2026-12-16
 volumen|COMBUSTIBLES Y LUBRICANTES MINERALES,1992-01,6913.497000000001,0,6913.497000000001,2026-11-11
 volumen|COMBUSTIBLES Y LUBRICANTES MINERALES,1992-02,5566.093000000001,0,5566.093000000001,2026-11-11
 volumen|COMBUSTIBLES Y LUBRICANTES MINERALES,1992-03,7677.087999999999,0,7677.087999999999,2026-11-11
@@ -38483,7 +38575,8 @@ volumen|COMBUSTIBLES Y LUBRICANTES MINERALES,2026-05,152065.292,0,152065.292,202
 volumen|COMBUSTIBLES Y LUBRICANTES MINERALES,2026-06,101214.35100000004,0,101214.35100000004,2026-11-11
 volumen|COMBUSTIBLES Y LUBRICANTES MINERALES,2026-07,392081.8809999999,0,392081.8809999999,2026-11-11
 volumen|COMBUSTIBLES Y LUBRICANTES MINERALES,2026-08,81987.628,0,81987.628,2026-11-11
-volumen|COMBUSTIBLES Y LUBRICANTES MINERALES,2026-09,252866.31999999995,0,252866.31999999995,2026-11-11
+volumen|COMBUSTIBLES Y LUBRICANTES MINERALES,2026-09,254331.17499999996,0,252866.31999999995,2026-11-11
+volumen|COMBUSTIBLES Y LUBRICANTES MINERALES,2026-10,298101.6909999999,0,298101.6909999999,2026-12-16
 "volumen|Café, té, cacao, especias y sus preparados",1992-01,127.12299999999999,0,127.12299999999999,2026-11-11
 "volumen|Café, té, cacao, especias y sus preparados",1992-02,201.69399999999996,0,201.69399999999996,2026-11-11
 "volumen|Café, té, cacao, especias y sus preparados",1992-03,86.23299999999999,0,86.23299999999999,2026-11-11
@@ -38900,7 +38993,8 @@ volumen|COMBUSTIBLES Y LUBRICANTES MINERALES,2026-09,252866.31999999995,0,252866
 "volumen|Café, té, cacao, especias y sus preparados",2026-06,840.9879999999998,0,840.9879999999998,2026-11-11
 "volumen|Café, té, cacao, especias y sus preparados",2026-07,2194.006,0,2194.006,2026-11-11
 "volumen|Café, té, cacao, especias y sus preparados",2026-08,1644.6290000000004,0,1644.6290000000004,2026-11-11
-"volumen|Café, té, cacao, especias y sus preparados",2026-09,1934.6140000000003,0,1934.6140000000003,2026-11-11
+"volumen|Café, té, cacao, especias y sus preparados",2026-09,2012.0499999999997,0,1934.6140000000003,2026-11-11
+"volumen|Café, té, cacao, especias y sus preparados",2026-10,1442.061,0,1442.061,2026-12-16
 volumen|Calzado,1992-01,93.98100000000002,0,93.98100000000002,2026-11-11
 volumen|Calzado,1992-02,249.769,0,249.769,2026-11-11
 volumen|Calzado,1992-03,73.503,0,73.503,2026-11-11
@@ -39317,7 +39411,8 @@ volumen|Calzado,2026-05,890.5460000000002,0,890.5460000000002,2026-11-11
 volumen|Calzado,2026-06,925.0230000000001,0,925.0230000000001,2026-11-11
 volumen|Calzado,2026-07,1553.507,0,1553.507,2026-11-11
 volumen|Calzado,2026-08,1168.9180000000003,0,1168.9180000000003,2026-11-11
-volumen|Calzado,2026-09,1296.6990000000008,0,1296.6990000000008,2026-11-11
+volumen|Calzado,2026-09,1381.3740000000007,0,1296.6990000000008,2026-11-11
+volumen|Calzado,2026-10,1111.314,0,1111.314,2026-12-16
 volumen|Carne y preparados de carne,1992-01,21.719,0,21.719,2026-11-11
 volumen|Carne y preparados de carne,1992-02,11.299,0,11.299,2026-11-11
 volumen|Carne y preparados de carne,1992-03,164.65800000000002,0,164.65800000000002,2026-11-11
@@ -39734,7 +39829,8 @@ volumen|Carne y preparados de carne,2026-05,651.674,0,651.674,2026-11-11
 volumen|Carne y preparados de carne,2026-06,411.76300000000003,0,411.76300000000003,2026-11-11
 volumen|Carne y preparados de carne,2026-07,656.1360000000001,0,656.1360000000001,2026-11-11
 volumen|Carne y preparados de carne,2026-08,318.84900000000005,0,318.84900000000005,2026-11-11
-volumen|Carne y preparados de carne,2026-09,566.315,0,566.315,2026-11-11
+volumen|Carne y preparados de carne,2026-09,621.3900000000001,0,566.315,2026-11-11
+volumen|Carne y preparados de carne,2026-10,364.01199999999994,0,364.01199999999994,2026-12-16
 volumen|Caucho en bruto (incluso el caucho sintético y regenerado),1992-01,48.294,0,48.294,2026-11-11
 volumen|Caucho en bruto (incluso el caucho sintético y regenerado),1992-02,14.809000000000001,0,14.809000000000001,2026-11-11
 volumen|Caucho en bruto (incluso el caucho sintético y regenerado),1992-03,10.32,0,10.32,2026-11-11
@@ -40149,7 +40245,8 @@ volumen|Caucho en bruto (incluso el caucho sintético y regenerado),2026-05,57.8
 volumen|Caucho en bruto (incluso el caucho sintético y regenerado),2026-06,12.706,0,12.706,2026-11-11
 volumen|Caucho en bruto (incluso el caucho sintético y regenerado),2026-07,44.903999999999996,0,44.903999999999996,2026-11-11
 volumen|Caucho en bruto (incluso el caucho sintético y regenerado),2026-08,43.44199999999999,0,43.44199999999999,2026-11-11
-volumen|Caucho en bruto (incluso el caucho sintético y regenerado),2026-09,63.081,0,63.081,2026-11-11
+volumen|Caucho en bruto (incluso el caucho sintético y regenerado),2026-09,65.51100000000001,0,63.081,2026-11-11
+volumen|Caucho en bruto (incluso el caucho sintético y regenerado),2026-10,23.341,0,23.341,2026-12-16
 volumen|Cereales y preparados de cereales,1992-01,41956.248,0,41956.248,2026-11-11
 volumen|Cereales y preparados de cereales,1992-02,36631.193999999996,0,36631.193999999996,2026-11-11
 volumen|Cereales y preparados de cereales,1992-03,14892.860999999999,0,14892.860999999999,2026-11-11
@@ -40566,7 +40663,8 @@ volumen|Cereales y preparados de cereales,2026-05,36586.008,0,36586.008,2026-11-
 volumen|Cereales y preparados de cereales,2026-06,29218.214999999997,0,29218.214999999997,2026-11-11
 volumen|Cereales y preparados de cereales,2026-07,37171.25099999999,0,37171.25099999999,2026-11-11
 volumen|Cereales y preparados de cereales,2026-08,33056.06,0,33056.06,2026-11-11
-volumen|Cereales y preparados de cereales,2026-09,43741.49200000001,0,43741.49200000001,2026-11-11
+volumen|Cereales y preparados de cereales,2026-09,44254.071,0,43741.49200000001,2026-11-11
+volumen|Cereales y preparados de cereales,2026-10,32051.427,0,32051.427,2026-12-16
 volumen|Corcho y madera,1992-02,0.017,0,0.017,2026-11-11
 volumen|Corcho y madera,1992-04,5.171,0,5.171,2026-11-11
 volumen|Corcho y madera,1992-07,16.615,0,16.615,2026-11-11
@@ -40942,6 +41040,7 @@ volumen|Corcho y madera,2026-04,42.289,0,42.289,2026-11-11
 volumen|Corcho y madera,2026-07,266.61,0,266.61,2026-11-11
 volumen|Corcho y madera,2026-08,176.19400000000002,0,176.19400000000002,2026-11-11
 volumen|Corcho y madera,2026-09,22.142,0,22.142,2026-11-11
+volumen|Corcho y madera,2026-10,165.0,0,165.0,2026-12-16
 volumen|Corriente Electrica,1992-12,0.0,0,0.0,2026-11-11
 volumen|Corriente Electrica,1993-12,0.0,0,0.0,2026-11-11
 volumen|Corriente Electrica,1994-12,0.0,0,0.0,2026-11-11
@@ -41361,6 +41460,7 @@ volumen|Cueros y manufacturas de cuero,2026-06,16.201999999999998,0,16.201999999
 volumen|Cueros y manufacturas de cuero,2026-07,28.602,0,28.602,2026-11-11
 volumen|Cueros y manufacturas de cuero,2026-08,29.289000000000005,0,29.289000000000005,2026-11-11
 volumen|Cueros y manufacturas de cuero,2026-09,15.14,0,15.14,2026-11-11
+volumen|Cueros y manufacturas de cuero,2026-10,21.015,0,21.015,2026-12-16
 "volumen|Cueros, pieles y pieles finas sin curtir",1992-11,0.062,0,0.062,2026-11-11
 "volumen|Cueros, pieles y pieles finas sin curtir",1993-03,0.755,0,0.755,2026-11-11
 "volumen|Cueros, pieles y pieles finas sin curtir",1994-04,0.055,0,0.055,2026-11-11
@@ -41908,7 +42008,8 @@ volumen|Cueros y manufacturas de cuero,2026-09,15.14,0,15.14,2026-11-11
 "volumen|Edificios prefabricados; artefactos y accesorios sanitarios y para sistemas de conducción de aguas, calefacción y alumbrado n.e.p.",2026-06,1155.4369999999994,0,1155.4369999999994,2026-11-11
 "volumen|Edificios prefabricados; artefactos y accesorios sanitarios y para sistemas de conducción de aguas, calefacción y alumbrado n.e.p.",2026-07,2431.965,0,2431.965,2026-11-11
 "volumen|Edificios prefabricados; artefactos y accesorios sanitarios y para sistemas de conducción de aguas, calefacción y alumbrado n.e.p.",2026-08,1510.4239999999998,0,1510.4239999999998,2026-11-11
-"volumen|Edificios prefabricados; artefactos y accesorios sanitarios y para sistemas de conducción de aguas, calefacción y alumbrado n.e.p.",2026-09,943.2649999999999,0,943.2649999999999,2026-11-11
+"volumen|Edificios prefabricados; artefactos y accesorios sanitarios y para sistemas de conducción de aguas, calefacción y alumbrado n.e.p.",2026-09,1037.491,0,943.2649999999999,2026-11-11
+"volumen|Edificios prefabricados; artefactos y accesorios sanitarios y para sistemas de conducción de aguas, calefacción y alumbrado n.e.p.",2026-10,1589.5360000000003,0,1589.5360000000003,2026-12-16
 volumen|Efectos Personales,1992-01,38.477999999999994,0,38.477999999999994,2026-11-11
 volumen|Efectos Personales,1992-02,13.038,0,13.038,2026-11-11
 volumen|Efectos Personales,1992-03,60.44499999999999,0,60.44499999999999,2026-11-11
@@ -42234,7 +42335,8 @@ volumen|Efectos Personales,2026-05,84.246,0,84.246,2026-11-11
 volumen|Efectos Personales,2026-06,29.179,0,29.179,2026-11-11
 volumen|Efectos Personales,2026-07,78.64499999999998,0,78.64499999999998,2026-11-11
 volumen|Efectos Personales,2026-08,153.08099999999993,0,153.08099999999993,2026-11-11
-volumen|Efectos Personales,2026-09,165.009,0,165.009,2026-11-11
+volumen|Efectos Personales,2026-09,165.06700000000004,0,165.009,2026-11-11
+volumen|Efectos Personales,2026-10,154.06700000000004,0,154.06700000000004,2026-12-16
 volumen|Fibras textiles y desperdicios,1992-01,599.856,0,599.856,2026-11-11
 volumen|Fibras textiles y desperdicios,1992-02,842.665,0,842.665,2026-11-11
 volumen|Fibras textiles y desperdicios,1992-03,1089.2859999999998,0,1089.2859999999998,2026-11-11
@@ -42651,7 +42753,8 @@ volumen|Fibras textiles y desperdicios,2026-05,686.8870000000001,0,686.887000000
 volumen|Fibras textiles y desperdicios,2026-06,491.431,0,491.431,2026-11-11
 volumen|Fibras textiles y desperdicios,2026-07,1081.1200000000001,0,1081.1200000000001,2026-11-11
 volumen|Fibras textiles y desperdicios,2026-08,1079.982,0,1079.982,2026-11-11
-volumen|Fibras textiles y desperdicios,2026-09,1091.5210000000002,0,1091.5210000000002,2026-11-11
+volumen|Fibras textiles y desperdicios,2026-09,1117.216,0,1091.5210000000002,2026-11-11
+volumen|Fibras textiles y desperdicios,2026-10,708.4189999999999,0,708.4189999999999,2026-12-16
 volumen|Gas natural y manufacturado,1992-02,0.117,0,0.117,2026-11-11
 volumen|Gas natural y manufacturado,1992-04,0.002,0,0.002,2026-11-11
 volumen|Gas natural y manufacturado,1992-07,0.001,0,0.001,2026-11-11
@@ -42944,6 +43047,7 @@ volumen|Gas natural y manufacturado,2026-01,10.059000000000001,0,10.059000000000
 volumen|Gas natural y manufacturado,2026-02,19.984,0,19.984,2026-11-11
 volumen|Gas natural y manufacturado,2026-08,9.077000000000002,0,9.077000000000002,2026-11-11
 volumen|Gas natural y manufacturado,2026-09,0.001,0,0.001,2026-11-11
+volumen|Gas natural y manufacturado,2026-10,9.676,0,9.676,2026-12-16
 volumen|Hierro y acero,1992-01,10798.799000000003,0,10798.799000000003,2026-11-11
 volumen|Hierro y acero,1992-02,12323.094,0,12323.094,2026-11-11
 volumen|Hierro y acero,1992-03,6539.719999999999,0,6539.719999999999,2026-11-11
@@ -43360,7 +43464,8 @@ volumen|Hierro y acero,2026-05,39457.82,0,39457.82,2026-11-11
 volumen|Hierro y acero,2026-06,32377.543000000012,0,32377.543000000012,2026-11-11
 volumen|Hierro y acero,2026-07,50027.00599999997,0,50027.00599999997,2026-11-11
 volumen|Hierro y acero,2026-08,49539.86699999999,0,49539.86699999999,2026-11-11
-volumen|Hierro y acero,2026-09,39932.53199999999,0,39932.53199999999,2026-11-11
+volumen|Hierro y acero,2026-09,43246.702000000005,0,39932.53199999999,2026-11-11
+volumen|Hierro y acero,2026-10,47663.484,0,47663.484,2026-12-16
 "volumen|Hilados, tejidos, artículos confeccionados de fibras textiles",1992-01,552.184,0,552.184,2026-11-11
 "volumen|Hilados, tejidos, artículos confeccionados de fibras textiles",1992-02,593.976,0,593.976,2026-11-11
 "volumen|Hilados, tejidos, artículos confeccionados de fibras textiles",1992-03,384.627,0,384.627,2026-11-11
@@ -43777,7 +43882,8 @@ volumen|Hierro y acero,2026-09,39932.53199999999,0,39932.53199999999,2026-11-11
 "volumen|Hilados, tejidos, artículos confeccionados de fibras textiles",2026-06,3873.6630000000027,0,3873.6630000000027,2026-11-11
 "volumen|Hilados, tejidos, artículos confeccionados de fibras textiles",2026-07,8611.842000000004,0,8611.842000000004,2026-11-11
 "volumen|Hilados, tejidos, artículos confeccionados de fibras textiles",2026-08,4841.651,0,4841.651,2026-11-11
-"volumen|Hilados, tejidos, artículos confeccionados de fibras textiles",2026-09,5035.958000000002,0,5035.958000000002,2026-11-11
+"volumen|Hilados, tejidos, artículos confeccionados de fibras textiles",2026-09,5202.947000000004,0,5035.958000000002,2026-11-11
+"volumen|Hilados, tejidos, artículos confeccionados de fibras textiles",2026-10,5513.815000000001,0,5513.815000000001,2026-12-16
 "volumen|Hulla, coque y briquetas",1992-09,0.078,0,0.078,2026-11-11
 "volumen|Hulla, coque y briquetas",1992-10,5.0,0,5.0,2026-11-11
 "volumen|Hulla, coque y briquetas",1993-01,5.005,0,5.005,2026-11-11
@@ -44046,6 +44152,7 @@ volumen|Hierro y acero,2026-09,39932.53199999999,0,39932.53199999999,2026-11-11
 "volumen|Hulla, coque y briquetas",2026-07,927.86,0,927.86,2026-11-11
 "volumen|Hulla, coque y briquetas",2026-08,803.98,0,803.98,2026-11-11
 "volumen|Hulla, coque y briquetas",2026-09,606.13,0,606.13,2026-11-11
+"volumen|Hulla, coque y briquetas",2026-10,1054.23,0,1054.23,2026-12-16
 "volumen|Instrumentos y Aparatos profesionales, Científicos y de Control n.e.p.",1992-01,119.30999999999999,0,119.30999999999999,2026-11-11
 "volumen|Instrumentos y Aparatos profesionales, Científicos y de Control n.e.p.",1992-02,208.964,0,208.964,2026-11-11
 "volumen|Instrumentos y Aparatos profesionales, Científicos y de Control n.e.p.",1992-03,155.93199999999996,0,155.93199999999996,2026-11-11
@@ -44462,7 +44569,8 @@ volumen|Hierro y acero,2026-09,39932.53199999999,0,39932.53199999999,2026-11-11
 "volumen|Instrumentos y Aparatos profesionales, Científicos y de Control n.e.p.",2026-06,481.7169999999997,0,481.7169999999997,2026-11-11
 "volumen|Instrumentos y Aparatos profesionales, Científicos y de Control n.e.p.",2026-07,763.5659999999997,0,763.5659999999997,2026-11-11
 "volumen|Instrumentos y Aparatos profesionales, Científicos y de Control n.e.p.",2026-08,648.8240000000002,0,648.8240000000002,2026-11-11
-"volumen|Instrumentos y Aparatos profesionales, Científicos y de Control n.e.p.",2026-09,598.9859999999993,0,598.9859999999993,2026-11-11
+"volumen|Instrumentos y Aparatos profesionales, Científicos y de Control n.e.p.",2026-09,617.6609999999995,0,598.9859999999993,2026-11-11
+"volumen|Instrumentos y Aparatos profesionales, Científicos y de Control n.e.p.",2026-10,408.7949999999999,0,408.7949999999999,2026-12-16
 volumen|Legumbres y frutas,1992-01,1806.942,0,1806.942,2026-11-11
 volumen|Legumbres y frutas,1992-02,1010.8710000000001,0,1010.8710000000001,2026-11-11
 volumen|Legumbres y frutas,1992-03,197.00699999999998,0,197.00699999999998,2026-11-11
@@ -44879,7 +44987,8 @@ volumen|Legumbres y frutas,2026-05,3067.5719999999997,0,3067.5719999999997,2026-
 volumen|Legumbres y frutas,2026-06,3309.421999999999,0,3309.421999999999,2026-11-11
 volumen|Legumbres y frutas,2026-07,6270.122999999998,0,6270.122999999998,2026-11-11
 volumen|Legumbres y frutas,2026-08,5045.339,0,5045.339,2026-11-11
-volumen|Legumbres y frutas,2026-09,5778.2159999999985,0,5778.2159999999985,2026-11-11
+volumen|Legumbres y frutas,2026-09,6080.655,0,5778.2159999999985,2026-11-11
+volumen|Legumbres y frutas,2026-10,5164.752,0,5164.752,2026-12-16
 volumen|MAQUINARIA Y EQUIPO DE TRANSPORTE,1992-01,9292.404999999997,0,9292.404999999997,2026-11-11
 volumen|MAQUINARIA Y EQUIPO DE TRANSPORTE,1992-02,9334.948000000002,0,9334.948000000002,2026-11-11
 volumen|MAQUINARIA Y EQUIPO DE TRANSPORTE,1992-03,8106.029999999999,0,8106.029999999999,2026-11-11
@@ -45296,7 +45405,8 @@ volumen|MAQUINARIA Y EQUIPO DE TRANSPORTE,2026-05,30280.55600000002,0,30280.5560
 volumen|MAQUINARIA Y EQUIPO DE TRANSPORTE,2026-06,33098.28900000002,0,33098.28900000002,2026-11-11
 volumen|MAQUINARIA Y EQUIPO DE TRANSPORTE,2026-07,64193.02700000002,0,64193.02700000002,2026-11-11
 volumen|MAQUINARIA Y EQUIPO DE TRANSPORTE,2026-08,51631.95400000002,0,51631.95400000002,2026-11-11
-volumen|MAQUINARIA Y EQUIPO DE TRANSPORTE,2026-09,53802.592000000004,0,53802.592000000004,2026-11-11
+volumen|MAQUINARIA Y EQUIPO DE TRANSPORTE,2026-09,56059.728,0,53802.592000000004,2026-11-11
+volumen|MAQUINARIA Y EQUIPO DE TRANSPORTE,2026-10,53551.04900000001,0,53551.04900000001,2026-12-16
 volumen|MATERIALES CRUDOS NO COMESTIBLES,1992-01,1793.4449999999997,0,1793.4449999999997,2026-11-11
 volumen|MATERIALES CRUDOS NO COMESTIBLES,1992-02,1560.346,0,1560.346,2026-11-11
 volumen|MATERIALES CRUDOS NO COMESTIBLES,1992-03,1577.848,0,1577.848,2026-11-11
@@ -45713,7 +45823,8 @@ volumen|MATERIALES CRUDOS NO COMESTIBLES,2026-05,19856.942,0,19856.942,2026-11-1
 volumen|MATERIALES CRUDOS NO COMESTIBLES,2026-06,18139.646,0,18139.646,2026-11-11
 volumen|MATERIALES CRUDOS NO COMESTIBLES,2026-07,15013.210000000001,0,15013.210000000001,2026-11-11
 volumen|MATERIALES CRUDOS NO COMESTIBLES,2026-08,18458.907000000003,0,18458.907000000003,2026-11-11
-volumen|MATERIALES CRUDOS NO COMESTIBLES,2026-09,20003.438999999995,0,20003.438999999995,2026-11-11
+volumen|MATERIALES CRUDOS NO COMESTIBLES,2026-09,21318.003999999997,0,20003.438999999995,2026-11-11
+volumen|MATERIALES CRUDOS NO COMESTIBLES,2026-10,21343.723000000005,0,21343.723000000005,2026-12-16
 volumen|Manufacturas de caucho,1992-01,502.5149999999999,0,502.5149999999999,2026-11-11
 volumen|Manufacturas de caucho,1992-02,330.204,0,330.204,2026-11-11
 volumen|Manufacturas de caucho,1992-03,278.088,0,278.088,2026-11-11
@@ -46130,7 +46241,8 @@ volumen|Manufacturas de caucho,2026-05,7185.092,0,7185.092,2026-11-11
 volumen|Manufacturas de caucho,2026-06,7778.764000000001,0,7778.764000000001,2026-11-11
 volumen|Manufacturas de caucho,2026-07,10870.784000000003,0,10870.784000000003,2026-11-11
 volumen|Manufacturas de caucho,2026-08,6625.176,0,6625.176,2026-11-11
-volumen|Manufacturas de caucho,2026-09,5128.451999999999,0,5128.451999999999,2026-11-11
+volumen|Manufacturas de caucho,2026-09,5454.210000000002,0,5128.451999999999,2026-11-11
+volumen|Manufacturas de caucho,2026-10,5257.028000000001,0,5257.028000000001,2026-12-16
 volumen|Manufacturas de corcho y de madera,1992-01,22.903000000000002,0,22.903000000000002,2026-11-11
 volumen|Manufacturas de corcho y de madera,1992-02,206.67399999999998,0,206.67399999999998,2026-11-11
 volumen|Manufacturas de corcho y de madera,1992-03,43.635999999999996,0,43.635999999999996,2026-11-11
@@ -46547,7 +46659,8 @@ volumen|Manufacturas de corcho y de madera,2026-05,5860.448000000002,0,5860.4480
 volumen|Manufacturas de corcho y de madera,2026-06,5044.206,0,5044.206,2026-11-11
 volumen|Manufacturas de corcho y de madera,2026-07,6566.348000000001,0,6566.348000000001,2026-11-11
 volumen|Manufacturas de corcho y de madera,2026-08,5037.5520000000015,0,5037.5520000000015,2026-11-11
-volumen|Manufacturas de corcho y de madera,2026-09,6928.123000000001,0,6928.123000000001,2026-11-11
+volumen|Manufacturas de corcho y de madera,2026-09,7286.349000000002,0,6928.123000000001,2026-11-11
+volumen|Manufacturas de corcho y de madera,2026-10,5864.157000000003,0,5864.157000000003,2026-12-16
 volumen|Manufacturas de metales,1992-01,6128.26,0,6128.26,2026-11-11
 volumen|Manufacturas de metales,1992-02,6318.781000000001,0,6318.781000000001,2026-11-11
 volumen|Manufacturas de metales,1992-03,3033.8799999999997,0,3033.8799999999997,2026-11-11
@@ -46964,7 +47077,8 @@ volumen|Manufacturas de metales,2026-05,9754.135000000007,0,9754.135000000007,20
 volumen|Manufacturas de metales,2026-06,7131.634000000005,0,7131.634000000005,2026-11-11
 volumen|Manufacturas de metales,2026-07,13502.569000000003,0,13502.569000000003,2026-11-11
 volumen|Manufacturas de metales,2026-08,10913.582000000011,0,10913.582000000011,2026-11-11
-volumen|Manufacturas de metales,2026-09,9403.61100000001,0,9403.61100000001,2026-11-11
+volumen|Manufacturas de metales,2026-09,9934.96600000001,0,9403.61100000001,2026-11-11
+volumen|Manufacturas de metales,2026-10,9440.32600000001,0,9440.32600000001,2026-12-16
 volumen|Manufacturas de minerales no metálicos,1992-01,2290.8759999999997,0,2290.8759999999997,2026-11-11
 volumen|Manufacturas de minerales no metálicos,1992-02,2069.243,0,2069.243,2026-11-11
 volumen|Manufacturas de minerales no metálicos,1992-03,2244.961,0,2244.961,2026-11-11
@@ -47381,7 +47495,8 @@ volumen|Manufacturas de minerales no metálicos,2026-05,14551.60200000001,0,1455
 volumen|Manufacturas de minerales no metálicos,2026-06,11347.258,0,11347.258,2026-11-11
 volumen|Manufacturas de minerales no metálicos,2026-07,21245.464999999993,0,21245.464999999993,2026-11-11
 volumen|Manufacturas de minerales no metálicos,2026-08,13513.120000000008,0,13513.120000000008,2026-11-11
-volumen|Manufacturas de minerales no metálicos,2026-09,13802.160000000005,0,13802.160000000005,2026-11-11
+volumen|Manufacturas de minerales no metálicos,2026-09,14536.384000000004,0,13802.160000000005,2026-11-11
+volumen|Manufacturas de minerales no metálicos,2026-10,16129.298999999999,0,16129.298999999999,2026-12-16
 volumen|Maquinaria y equipo generadores de fuerza,1992-01,445.73699999999997,0,445.73699999999997,2026-11-11
 volumen|Maquinaria y equipo generadores de fuerza,1992-02,344.58599999999996,0,344.58599999999996,2026-11-11
 volumen|Maquinaria y equipo generadores de fuerza,1992-03,575.808,0,575.808,2026-11-11
@@ -47798,7 +47913,8 @@ volumen|Maquinaria y equipo generadores de fuerza,2026-05,1547.9759999999997,0,1
 volumen|Maquinaria y equipo generadores de fuerza,2026-06,1701.6799999999996,0,1701.6799999999996,2026-11-11
 volumen|Maquinaria y equipo generadores de fuerza,2026-07,2829.1210000000015,0,2829.1210000000015,2026-11-11
 volumen|Maquinaria y equipo generadores de fuerza,2026-08,2263.3689999999997,0,2263.3689999999997,2026-11-11
-volumen|Maquinaria y equipo generadores de fuerza,2026-09,1900.0239999999997,0,1900.0239999999997,2026-11-11
+volumen|Maquinaria y equipo generadores de fuerza,2026-09,1939.3550000000002,0,1900.0239999999997,2026-11-11
+volumen|Maquinaria y equipo generadores de fuerza,2026-10,2426.486,0,2426.486,2026-12-16
 "volumen|Maquinaria, aparatos y artefactos eléctricos",1992-01,839.153,0,839.153,2026-11-11
 "volumen|Maquinaria, aparatos y artefactos eléctricos",1992-02,780.4089999999999,0,780.4089999999999,2026-11-11
 "volumen|Maquinaria, aparatos y artefactos eléctricos",1992-03,795.6589999999998,0,795.6589999999998,2026-11-11
@@ -48215,7 +48331,8 @@ volumen|Maquinaria y equipo generadores de fuerza,2026-09,1900.0239999999997,0,1
 "volumen|Maquinaria, aparatos y artefactos eléctricos",2026-06,5036.561000000009,0,5036.561000000009,2026-11-11
 "volumen|Maquinaria, aparatos y artefactos eléctricos",2026-07,9150.449000000017,0,9150.449000000017,2026-11-11
 "volumen|Maquinaria, aparatos y artefactos eléctricos",2026-08,8925.52500000002,0,8925.52500000002,2026-11-11
-"volumen|Maquinaria, aparatos y artefactos eléctricos",2026-09,6848.747000000004,0,6848.747000000004,2026-11-11
+"volumen|Maquinaria, aparatos y artefactos eléctricos",2026-09,7036.426000000007,0,6848.747000000004,2026-11-11
+"volumen|Maquinaria, aparatos y artefactos eléctricos",2026-10,6112.22500000001,0,6112.22500000001,2026-12-16
 volumen|Maquinarias especiales para determinadas industrias,1992-01,1907.85,0,1907.85,2026-11-11
 volumen|Maquinarias especiales para determinadas industrias,1992-02,2605.019,0,2605.019,2026-11-11
 volumen|Maquinarias especiales para determinadas industrias,1992-03,1377.798,0,1377.798,2026-11-11
@@ -48632,7 +48749,8 @@ volumen|Maquinarias especiales para determinadas industrias,2026-05,9276.358,0,9
 volumen|Maquinarias especiales para determinadas industrias,2026-06,10557.542000000003,0,10557.542000000003,2026-11-11
 volumen|Maquinarias especiales para determinadas industrias,2026-07,20546.727000000003,0,20546.727000000003,2026-11-11
 volumen|Maquinarias especiales para determinadas industrias,2026-08,12009.559999999998,0,12009.559999999998,2026-11-11
-volumen|Maquinarias especiales para determinadas industrias,2026-09,18317.219999999998,0,18317.219999999998,2026-11-11
+volumen|Maquinarias especiales para determinadas industrias,2026-09,19252.322000000004,0,18317.219999999998,2026-11-11
+volumen|Maquinarias especiales para determinadas industrias,2026-10,17375.613000000005,0,17375.613000000005,2026-12-16
 "volumen|Maquinas y equipo industrial en general n.e.p.; y partes de y piezas de maquinas, n.e.p.",1992-01,830.1709999999999,0,830.1709999999999,2026-11-11
 "volumen|Maquinas y equipo industrial en general n.e.p.; y partes de y piezas de maquinas, n.e.p.",1992-02,706.651,0,706.651,2026-11-11
 "volumen|Maquinas y equipo industrial en general n.e.p.; y partes de y piezas de maquinas, n.e.p.",1992-03,617.3480000000001,0,617.3480000000001,2026-11-11
@@ -49049,7 +49167,8 @@ volumen|Maquinarias especiales para determinadas industrias,2026-09,18317.219999
 "volumen|Maquinas y equipo industrial en general n.e.p.; y partes de y piezas de maquinas, n.e.p.",2026-06,3849.983999999999,0,3849.983999999999,2026-11-11
 "volumen|Maquinas y equipo industrial en general n.e.p.; y partes de y piezas de maquinas, n.e.p.",2026-07,7805.103000000005,0,7805.103000000005,2026-11-11
 "volumen|Maquinas y equipo industrial en general n.e.p.; y partes de y piezas de maquinas, n.e.p.",2026-08,6973.427000000003,0,6973.427000000003,2026-11-11
-"volumen|Maquinas y equipo industrial en general n.e.p.; y partes de y piezas de maquinas, n.e.p.",2026-09,6208.181000000003,0,6208.181000000003,2026-11-11
+"volumen|Maquinas y equipo industrial en general n.e.p.; y partes de y piezas de maquinas, n.e.p.",2026-09,6531.195999999997,0,6208.181000000003,2026-11-11
+"volumen|Maquinas y equipo industrial en general n.e.p.; y partes de y piezas de maquinas, n.e.p.",2026-10,6040.036999999999,0,6040.036999999999,2026-12-16
 "volumen|Materias tintóreas, curtientes y colorantes",1992-01,541.219,0,541.219,2026-11-11
 "volumen|Materias tintóreas, curtientes y colorantes",1992-02,463.18700000000007,0,463.18700000000007,2026-11-11
 "volumen|Materias tintóreas, curtientes y colorantes",1992-03,499.5300000000001,0,499.5300000000001,2026-11-11
@@ -49466,7 +49585,8 @@ volumen|Maquinarias especiales para determinadas industrias,2026-09,18317.219999
 "volumen|Materias tintóreas, curtientes y colorantes",2026-06,2416.426999999999,0,2416.426999999999,2026-11-11
 "volumen|Materias tintóreas, curtientes y colorantes",2026-07,3004.3450000000003,0,3004.3450000000003,2026-11-11
 "volumen|Materias tintóreas, curtientes y colorantes",2026-08,2312.934,0,2312.934,2026-11-11
-"volumen|Materias tintóreas, curtientes y colorantes",2026-09,2037.432,0,2037.432,2026-11-11
+"volumen|Materias tintóreas, curtientes y colorantes",2026-09,2050.8759999999993,0,2037.432,2026-11-11
+"volumen|Materias tintóreas, curtientes y colorantes",2026-10,2239.651,0,2239.651,2026-12-16
 volumen|Materias y productos químicos,1992-01,968.7610000000001,0,968.7610000000001,2026-11-11
 volumen|Materias y productos químicos,1992-02,856.1990000000001,0,856.1990000000001,2026-11-11
 volumen|Materias y productos químicos,1992-03,907.5779999999997,0,907.5779999999997,2026-11-11
@@ -49883,7 +50003,8 @@ volumen|Materias y productos químicos,2026-05,8783.997000000001,0,8783.99700000
 volumen|Materias y productos químicos,2026-06,6043.2300000000005,0,6043.2300000000005,2026-11-11
 volumen|Materias y productos químicos,2026-07,15003.042,0,15003.042,2026-11-11
 volumen|Materias y productos químicos,2026-08,14478.476,0,14478.476,2026-11-11
-volumen|Materias y productos químicos,2026-09,16719.222999999994,0,16719.222999999994,2026-11-11
+volumen|Materias y productos químicos,2026-09,17344.064000000006,0,16719.222999999994,2026-11-11
+volumen|Materias y productos químicos,2026-10,13079.062000000004,0,13079.062000000004,2026-12-16
 volumen|Metales no ferrosos,1992-01,130.29500000000002,0,130.29500000000002,2026-11-11
 volumen|Metales no ferrosos,1992-02,133.353,0,133.353,2026-11-11
 volumen|Metales no ferrosos,1992-03,136.591,0,136.591,2026-11-11
@@ -50300,7 +50421,8 @@ volumen|Metales no ferrosos,2026-05,841.318,0,841.318,2026-11-11
 volumen|Metales no ferrosos,2026-06,1245.9150000000002,0,1245.9150000000002,2026-11-11
 volumen|Metales no ferrosos,2026-07,2260.1740000000013,0,2260.1740000000013,2026-11-11
 volumen|Metales no ferrosos,2026-08,1857.0759999999993,0,1857.0759999999993,2026-11-11
-volumen|Metales no ferrosos,2026-09,1408.6889999999999,0,1408.6889999999999,2026-11-11
+volumen|Metales no ferrosos,2026-09,1418.651,0,1408.6889999999999,2026-11-11
+volumen|Metales no ferrosos,2026-10,976.3359999999999,0,976.3359999999999,2026-12-16
 volumen|Minerales y desechos de metales,1992-03,0.005,0,0.005,2026-11-11
 volumen|Minerales y desechos de metales,1992-05,36.16,0,36.16,2026-11-11
 volumen|Minerales y desechos de metales,1992-06,17.09,0,17.09,2026-11-11
@@ -50705,7 +50827,8 @@ volumen|Minerales y desechos de metales,2026-05,3757.7070000000003,0,3757.707000
 volumen|Minerales y desechos de metales,2026-06,6207.939,0,6207.939,2026-11-11
 volumen|Minerales y desechos de metales,2026-07,5854.678,0,5854.678,2026-11-11
 volumen|Minerales y desechos de metales,2026-08,5931.639,0,5931.639,2026-11-11
-volumen|Minerales y desechos de metales,2026-09,5038.423000000001,0,5038.423000000001,2026-11-11
+volumen|Minerales y desechos de metales,2026-09,5038.495,0,5038.423000000001,2026-11-11
+volumen|Minerales y desechos de metales,2026-10,4337.33,0,4337.33,2026-12-16
 volumen|Monedas (Excepto de oro) que no tengan curso legal,1996-12,0.045,0,0.045,2026-11-11
 volumen|Monedas (Excepto de oro) que no tengan curso legal,1998-04,0.036,0,0.036,2026-11-11
 volumen|Monedas (Excepto de oro) que no tengan curso legal,2001-07,0.001,0,0.001,2026-11-11
@@ -50744,6 +50867,7 @@ volumen|Monedas (Excepto de oro) que no tengan curso legal,2025-11,31.38,0,31.38
 volumen|Monedas (Excepto de oro) que no tengan curso legal,2025-12,179.38,0,179.38,2026-11-11
 volumen|Monedas (Excepto de oro) que no tengan curso legal,2026-05,47.08,0,47.08,2026-11-11
 volumen|Monedas (Excepto de oro) que no tengan curso legal,2026-09,111.875,0,111.875,2026-11-11
+volumen|Monedas (Excepto de oro) que no tengan curso legal,2026-10,61.2,0,61.2,2026-12-16
 volumen|Muebles y sus partes,1992-01,138.98,0,138.98,2026-11-11
 volumen|Muebles y sus partes,1992-02,222.664,0,222.664,2026-11-11
 volumen|Muebles y sus partes,1992-03,117.67299999999999,0,117.67299999999999,2026-11-11
@@ -51160,7 +51284,8 @@ volumen|Muebles y sus partes,2026-05,1590.2660000000003,0,1590.2660000000003,202
 volumen|Muebles y sus partes,2026-06,1185.2259999999999,0,1185.2259999999999,2026-11-11
 volumen|Muebles y sus partes,2026-07,2310.098,0,2310.098,2026-11-11
 volumen|Muebles y sus partes,2026-08,1402.174,0,1402.174,2026-11-11
-volumen|Muebles y sus partes,2026-09,1384.1650000000002,0,1384.1650000000002,2026-11-11
+volumen|Muebles y sus partes,2026-09,1427.7589999999998,0,1384.1650000000002,2026-11-11
+volumen|Muebles y sus partes,2026-10,1345.0690000000002,0,1345.0690000000002,2026-12-16
 volumen|Máquinas de oficina y máquinas de procesamiento automático de datos,1992-01,56.961000000000006,0,56.961000000000006,2026-11-11
 volumen|Máquinas de oficina y máquinas de procesamiento automático de datos,1992-02,60.80500000000001,0,60.80500000000001,2026-11-11
 volumen|Máquinas de oficina y máquinas de procesamiento automático de datos,1992-03,59.49,0,59.49,2026-11-11
@@ -51577,7 +51702,8 @@ volumen|Máquinas de oficina y máquinas de procesamiento automático de datos,2
 volumen|Máquinas de oficina y máquinas de procesamiento automático de datos,2026-06,166.72100000000003,0,166.72100000000003,2026-11-11
 volumen|Máquinas de oficina y máquinas de procesamiento automático de datos,2026-07,313.3669999999999,0,313.3669999999999,2026-11-11
 volumen|Máquinas de oficina y máquinas de procesamiento automático de datos,2026-08,185.48,0,185.48,2026-11-11
-volumen|Máquinas de oficina y máquinas de procesamiento automático de datos,2026-09,233.27099999999996,0,233.27099999999996,2026-11-11
+volumen|Máquinas de oficina y máquinas de procesamiento automático de datos,2026-09,241.55100000000004,0,233.27099999999996,2026-11-11
+volumen|Máquinas de oficina y máquinas de procesamiento automático de datos,2026-10,150.28000000000006,0,150.28000000000006,2026-12-16
 volumen|Máquinas para trabajar metales,1992-01,146.603,0,146.603,2026-11-11
 volumen|Máquinas para trabajar metales,1992-02,80.566,0,80.566,2026-11-11
 volumen|Máquinas para trabajar metales,1992-03,83.50300000000001,0,83.50300000000001,2026-11-11
@@ -51994,7 +52120,8 @@ volumen|Máquinas para trabajar metales,2026-05,439.8489999999999,0,439.84899999
 volumen|Máquinas para trabajar metales,2026-06,189.72400000000002,0,189.72400000000002,2026-11-11
 volumen|Máquinas para trabajar metales,2026-07,923.527,0,923.527,2026-11-11
 volumen|Máquinas para trabajar metales,2026-08,524.621,0,524.621,2026-11-11
-volumen|Máquinas para trabajar metales,2026-09,496.16999999999996,0,496.16999999999996,2026-11-11
+volumen|Máquinas para trabajar metales,2026-09,497.54900000000004,0,496.16999999999996,2026-11-11
+volumen|Máquinas para trabajar metales,2026-10,324.45400000000006,0,324.45400000000006,2026-12-16
 volumen|OPERACIONES Y MERCANCÍAS ESPECIALES NO CLASIFICADAS SEGÚN SU NATURALEZA,1992-01,0.938,0,0.938,2026-11-11
 volumen|OPERACIONES Y MERCANCÍAS ESPECIALES NO CLASIFICADAS SEGÚN SU NATURALEZA,1992-02,475.531,0,475.531,2026-11-11
 volumen|OPERACIONES Y MERCANCÍAS ESPECIALES NO CLASIFICADAS SEGÚN SU NATURALEZA,1992-03,0.275,0,0.275,2026-11-11
@@ -52396,6 +52523,7 @@ volumen|OPERACIONES Y MERCANCÍAS ESPECIALES NO CLASIFICADAS SEGÚN SU NATURALEZ
 volumen|OPERACIONES Y MERCANCÍAS ESPECIALES NO CLASIFICADAS SEGÚN SU NATURALEZA,2026-05,47.082,0,47.082,2026-11-11
 volumen|OPERACIONES Y MERCANCÍAS ESPECIALES NO CLASIFICADAS SEGÚN SU NATURALEZA,2026-08,0.001,0,0.001,2026-11-11
 volumen|OPERACIONES Y MERCANCÍAS ESPECIALES NO CLASIFICADAS SEGÚN SU NATURALEZA,2026-09,111.879,0,111.879,2026-11-11
+volumen|OPERACIONES Y MERCANCÍAS ESPECIALES NO CLASIFICADAS SEGÚN SU NATURALEZA,2026-10,61.2,0,61.2,2026-12-16
 volumen|Operaciones y Mercancías Especiales no Clasificadas según su Naturaleza en otro rubro,1992-01,0.355,0,0.355,2026-11-11
 volumen|Operaciones y Mercancías Especiales no Clasificadas según su Naturaleza en otro rubro,1992-02,475.151,0,475.151,2026-11-11
 volumen|Operaciones y Mercancías Especiales no Clasificadas según su Naturaleza en otro rubro,1992-03,0.002,0,0.002,2026-11-11
@@ -53255,7 +53383,8 @@ volumen|Otro equipo de transporte,2026-05,100.34700000000001,0,100.3470000000000
 volumen|Otro equipo de transporte,2026-06,9.429,0,9.429,2026-11-11
 volumen|Otro equipo de transporte,2026-07,73.47699999999999,0,73.47699999999999,2026-11-11
 volumen|Otro equipo de transporte,2026-08,72.47399999999998,0,72.47399999999998,2026-11-11
-volumen|Otro equipo de transporte,2026-09,15.935000000000002,0,15.935000000000002,2026-11-11
+volumen|Otro equipo de transporte,2026-09,23.297,0,15.935000000000002,2026-11-11
+volumen|Otro equipo de transporte,2026-10,40.791,0,40.791,2026-12-16
 volumen|PRODUCTOS QUÍMICOS Y PRODUCTOS CONEXOS,1992-01,7414.253000000001,0,7414.253000000001,2026-11-11
 volumen|PRODUCTOS QUÍMICOS Y PRODUCTOS CONEXOS,1992-02,7724.351000000001,0,7724.351000000001,2026-11-11
 volumen|PRODUCTOS QUÍMICOS Y PRODUCTOS CONEXOS,1992-03,6902.8409999999985,0,6902.8409999999985,2026-11-11
@@ -53672,7 +53801,8 @@ volumen|PRODUCTOS QUÍMICOS Y PRODUCTOS CONEXOS,2026-05,42603.631,0,42603.631,20
 volumen|PRODUCTOS QUÍMICOS Y PRODUCTOS CONEXOS,2026-06,36060.311,0,36060.311,2026-11-11
 volumen|PRODUCTOS QUÍMICOS Y PRODUCTOS CONEXOS,2026-07,79004.872,0,79004.872,2026-11-11
 volumen|PRODUCTOS QUÍMICOS Y PRODUCTOS CONEXOS,2026-08,74931.113,0,74931.113,2026-11-11
-volumen|PRODUCTOS QUÍMICOS Y PRODUCTOS CONEXOS,2026-09,74670.833,0,74670.833,2026-11-11
+volumen|PRODUCTOS QUÍMICOS Y PRODUCTOS CONEXOS,2026-09,76840.17800000001,0,74670.833,2026-11-11
+volumen|PRODUCTOS QUÍMICOS Y PRODUCTOS CONEXOS,2026-10,81450.56100000002,0,81450.56100000002,2026-12-16
 "volumen|Papel, cartón y artículos de pasta de papel",1992-01,2536.8260000000005,0,2536.8260000000005,2026-11-11
 "volumen|Papel, cartón y artículos de pasta de papel",1992-02,2734.9219999999996,0,2734.9219999999996,2026-11-11
 "volumen|Papel, cartón y artículos de pasta de papel",1992-03,1504.89,0,1504.89,2026-11-11
@@ -54089,7 +54219,8 @@ volumen|PRODUCTOS QUÍMICOS Y PRODUCTOS CONEXOS,2026-09,74670.833,0,74670.833,20
 "volumen|Papel, cartón y artículos de pasta de papel",2026-06,8236.300000000001,0,8236.300000000001,2026-11-11
 "volumen|Papel, cartón y artículos de pasta de papel",2026-07,16499.202,0,16499.202,2026-11-11
 "volumen|Papel, cartón y artículos de pasta de papel",2026-08,9988.419999999998,0,9988.419999999998,2026-11-11
-"volumen|Papel, cartón y artículos de pasta de papel",2026-09,9913.564999999999,0,9913.564999999999,2026-11-11
+"volumen|Papel, cartón y artículos de pasta de papel",2026-09,10291.445999999996,0,9913.564999999999,2026-11-11
+"volumen|Papel, cartón y artículos de pasta de papel",2026-10,11951.469999999998,0,11951.469999999998,2026-12-16
 volumen|Pasta y desperdicio de papel,1992-01,57.407,0,57.407,2026-11-11
 volumen|Pasta y desperdicio de papel,1992-06,0.223,0,0.223,2026-11-11
 volumen|Pasta y desperdicio de papel,1992-07,83.996,0,83.996,2026-11-11
@@ -54467,7 +54598,8 @@ volumen|Pasta y desperdicio de papel,2026-05,5113.839,0,5113.839,2026-11-11
 volumen|Pasta y desperdicio de papel,2026-06,4808.202,0,4808.202,2026-11-11
 volumen|Pasta y desperdicio de papel,2026-07,3101.094,0,3101.094,2026-11-11
 volumen|Pasta y desperdicio de papel,2026-08,6646.317000000001,0,6646.317000000001,2026-11-11
-volumen|Pasta y desperdicio de papel,2026-09,4770.753999999999,0,4770.753999999999,2026-11-11
+volumen|Pasta y desperdicio de papel,2026-09,5241.753999999999,0,4770.753999999999,2026-11-11
+volumen|Pasta y desperdicio de papel,2026-10,6410.245000000002,0,6410.245000000002,2026-12-16
 "volumen|Pescado , crustáceos, moluscos e invertebrados acuáticos y sus preparados",1992-01,19.09,0,19.09,2026-11-11
 "volumen|Pescado , crustáceos, moluscos e invertebrados acuáticos y sus preparados",1992-02,3.762,0,3.762,2026-11-11
 "volumen|Pescado , crustáceos, moluscos e invertebrados acuáticos y sus preparados",1992-03,45.522999999999996,0,45.522999999999996,2026-11-11
@@ -54885,6 +55017,7 @@ volumen|Pasta y desperdicio de papel,2026-09,4770.753999999999,0,4770.7539999999
 "volumen|Pescado , crustáceos, moluscos e invertebrados acuáticos y sus preparados",2026-07,551.0519999999999,0,551.0519999999999,2026-11-11
 "volumen|Pescado , crustáceos, moluscos e invertebrados acuáticos y sus preparados",2026-08,543.644,0,543.644,2026-11-11
 "volumen|Pescado , crustáceos, moluscos e invertebrados acuáticos y sus preparados",2026-09,584.4830000000001,0,584.4830000000001,2026-11-11
+"volumen|Pescado , crustáceos, moluscos e invertebrados acuáticos y sus preparados",2026-10,477.32500000000005,0,477.32500000000005,2026-12-16
 "volumen|Petróleo, productos derivados del petróleo y productos conexos(1)",1992-01,6913.497000000001,0,6913.497000000001,2026-11-11
 "volumen|Petróleo, productos derivados del petróleo y productos conexos(1)",1992-02,5565.976000000001,0,5565.976000000001,2026-11-11
 "volumen|Petróleo, productos derivados del petróleo y productos conexos(1)",1992-03,7677.087999999999,0,7677.087999999999,2026-11-11
@@ -55301,7 +55434,8 @@ volumen|Pasta y desperdicio de papel,2026-09,4770.753999999999,0,4770.7539999999
 "volumen|Petróleo, productos derivados del petróleo y productos conexos(1)",2026-06,101214.35100000004,0,101214.35100000004,2026-11-11
 "volumen|Petróleo, productos derivados del petróleo y productos conexos(1)",2026-07,391154.0209999999,0,391154.0209999999,2026-11-11
 "volumen|Petróleo, productos derivados del petróleo y productos conexos(1)",2026-08,81174.571,0,81174.571,2026-11-11
-"volumen|Petróleo, productos derivados del petróleo y productos conexos(1)",2026-09,252260.18899999995,0,252260.18899999995,2026-11-11
+"volumen|Petróleo, productos derivados del petróleo y productos conexos(1)",2026-09,253725.04399999997,0,252260.18899999995,2026-11-11
+"volumen|Petróleo, productos derivados del petróleo y productos conexos(1)",2026-10,297037.7849999999,0,297037.7849999999,2026-12-16
 volumen|Plásticos en formas no primarias,1992-01,279.48400000000004,0,279.48400000000004,2026-11-11
 volumen|Plásticos en formas no primarias,1992-02,536.773,0,536.773,2026-11-11
 volumen|Plásticos en formas no primarias,1992-03,257.311,0,257.311,2026-11-11
@@ -55718,7 +55852,8 @@ volumen|Plásticos en formas no primarias,2026-05,2287.079,0,2287.079,2026-11-11
 volumen|Plásticos en formas no primarias,2026-06,2193.1049999999996,0,2193.1049999999996,2026-11-11
 volumen|Plásticos en formas no primarias,2026-07,4243.459000000001,0,4243.459000000001,2026-11-11
 volumen|Plásticos en formas no primarias,2026-08,3315.893,0,3315.893,2026-11-11
-volumen|Plásticos en formas no primarias,2026-09,3283.48,0,3283.48,2026-11-11
+volumen|Plásticos en formas no primarias,2026-09,3552.6609999999996,0,3283.48,2026-11-11
+volumen|Plásticos en formas no primarias,2026-10,3792.7040000000006,0,3792.7040000000006,2026-12-16
 volumen|Plásticos en formas primarias,1992-01,1666.3600000000001,0,1666.3600000000001,2026-11-11
 volumen|Plásticos en formas primarias,1992-02,1659.844,0,1659.844,2026-11-11
 volumen|Plásticos en formas primarias,1992-03,1648.8109999999997,0,1648.8109999999997,2026-11-11
@@ -56135,7 +56270,8 @@ volumen|Plásticos en formas primarias,2026-05,10495.793000000001,0,10495.793000
 volumen|Plásticos en formas primarias,2026-06,10506.81,0,10506.81,2026-11-11
 volumen|Plásticos en formas primarias,2026-07,15377.782000000003,0,15377.782000000003,2026-11-11
 volumen|Plásticos en formas primarias,2026-08,17944.122000000003,0,17944.122000000003,2026-11-11
-volumen|Plásticos en formas primarias,2026-09,17249.881999999998,0,17249.881999999998,2026-11-11
+volumen|Plásticos en formas primarias,2026-09,17683.134000000002,0,17249.881999999998,2026-11-11
+volumen|Plásticos en formas primarias,2026-10,19367.937,0,19367.937,2026-12-16
 volumen|Prendas y accesorios de vestir,1992-01,179.16799999999995,0,179.16799999999995,2026-11-11
 volumen|Prendas y accesorios de vestir,1992-02,215.929,0,215.929,2026-11-11
 volumen|Prendas y accesorios de vestir,1992-03,163.04,0,163.04,2026-11-11
@@ -56552,7 +56688,8 @@ volumen|Prendas y accesorios de vestir,2026-05,286.488,0,286.488,2026-11-11
 volumen|Prendas y accesorios de vestir,2026-06,339.9559999999999,0,339.9559999999999,2026-11-11
 volumen|Prendas y accesorios de vestir,2026-07,620.2379999999997,0,620.2379999999997,2026-11-11
 volumen|Prendas y accesorios de vestir,2026-08,368.13100000000003,0,368.13100000000003,2026-11-11
-volumen|Prendas y accesorios de vestir,2026-09,412.878,0,412.878,2026-11-11
+volumen|Prendas y accesorios de vestir,2026-09,421.767,0,412.878,2026-11-11
+volumen|Prendas y accesorios de vestir,2026-10,486.51000000000005,0,486.51000000000005,2026-12-16
 volumen|Productos animales y vegetales en bruto,1992-01,13.937,0,13.937,2026-11-11
 volumen|Productos animales y vegetales en bruto,1992-02,19.782999999999998,0,19.782999999999998,2026-11-11
 volumen|Productos animales y vegetales en bruto,1992-03,4.732,0,4.732,2026-11-11
@@ -56969,7 +57106,8 @@ volumen|Productos animales y vegetales en bruto,2026-05,93.55300000000001,0,93.5
 volumen|Productos animales y vegetales en bruto,2026-06,167.445,0,167.445,2026-11-11
 volumen|Productos animales y vegetales en bruto,2026-07,113.27499999999999,0,113.27499999999999,2026-11-11
 volumen|Productos animales y vegetales en bruto,2026-08,401.11199999999997,0,401.11199999999997,2026-11-11
-volumen|Productos animales y vegetales en bruto,2026-09,448.902,0,448.902,2026-11-11
+volumen|Productos animales y vegetales en bruto,2026-09,526.0600000000002,0,448.902,2026-11-11
+volumen|Productos animales y vegetales en bruto,2026-10,816.229,0,816.229,2026-12-16
 volumen|Productos lácteos y huevos de ave,1992-01,863.437,0,863.437,2026-11-11
 volumen|Productos lácteos y huevos de ave,1992-02,78.031,0,78.031,2026-11-11
 volumen|Productos lácteos y huevos de ave,1992-03,393.40600000000006,0,393.40600000000006,2026-11-11
@@ -57386,7 +57524,8 @@ volumen|Productos lácteos y huevos de ave,2026-05,509.842,0,509.842,2026-11-11
 volumen|Productos lácteos y huevos de ave,2026-06,243.928,0,243.928,2026-11-11
 volumen|Productos lácteos y huevos de ave,2026-07,361.751,0,361.751,2026-11-11
 volumen|Productos lácteos y huevos de ave,2026-08,399.685,0,399.685,2026-11-11
-volumen|Productos lácteos y huevos de ave,2026-09,494.40299999999996,0,494.40299999999996,2026-11-11
+volumen|Productos lácteos y huevos de ave,2026-09,548.6389999999999,0,494.40299999999996,2026-11-11
+volumen|Productos lácteos y huevos de ave,2026-10,510.51800000000003,0,510.51800000000003,2026-12-16
 volumen|Productos medicinales y farmacéuticos,1992-01,218.82199999999997,0,218.82199999999997,2026-11-11
 volumen|Productos medicinales y farmacéuticos,1992-02,217.21800000000002,0,217.21800000000002,2026-11-11
 volumen|Productos medicinales y farmacéuticos,1992-03,203.89100000000002,0,203.89100000000002,2026-11-11
@@ -57803,7 +57942,8 @@ volumen|Productos medicinales y farmacéuticos,2026-05,548.6979999999998,0,548.6
 volumen|Productos medicinales y farmacéuticos,2026-06,529.0579999999999,0,529.0579999999999,2026-11-11
 volumen|Productos medicinales y farmacéuticos,2026-07,928.2289999999998,0,928.2289999999998,2026-11-11
 volumen|Productos medicinales y farmacéuticos,2026-08,966.361,0,966.361,2026-11-11
-volumen|Productos medicinales y farmacéuticos,2026-09,605.569,0,605.569,2026-11-11
+volumen|Productos medicinales y farmacéuticos,2026-09,635.1149999999997,0,605.569,2026-11-11
+volumen|Productos medicinales y farmacéuticos,2026-10,801.9190000000001,0,801.9190000000001,2026-12-16
 volumen|Productos químicos,1992-01,336.742,0,336.742,2026-11-11
 volumen|Productos químicos,1992-02,346.32599999999996,0,346.32599999999996,2026-11-11
 volumen|Productos químicos,1992-03,342.06499999999994,0,342.06499999999994,2026-11-11
@@ -58220,7 +58360,8 @@ volumen|Productos químicos,2026-05,2172.3139999999994,0,2172.3139999999994,2026
 volumen|Productos químicos,2026-06,1717.6139999999998,0,1717.6139999999998,2026-11-11
 volumen|Productos químicos,2026-07,3571.92,0,3571.92,2026-11-11
 volumen|Productos químicos,2026-08,5052.305999999997,0,5052.305999999997,2026-11-11
-volumen|Productos químicos,2026-09,3792.7940000000003,0,3792.7940000000003,2026-11-11
+volumen|Productos químicos,2026-09,3811.871,0,3792.7940000000003,2026-11-11
+volumen|Productos químicos,2026-10,3392.278,0,3392.278,2026-12-16
 volumen|Productos químicos inorgánicos,1992-01,973.165,0,973.165,2026-11-11
 volumen|Productos químicos inorgánicos,1992-02,1418.395,0,1418.395,2026-11-11
 volumen|Productos químicos inorgánicos,1992-03,1684.247,0,1684.247,2026-11-11
@@ -58637,7 +58778,8 @@ volumen|Productos químicos inorgánicos,2026-05,4230.196999999999,0,4230.196999
 volumen|Productos químicos inorgánicos,2026-06,3917.3520000000008,0,3917.3520000000008,2026-11-11
 volumen|Productos químicos inorgánicos,2026-07,12068.773,0,12068.773,2026-11-11
 volumen|Productos químicos inorgánicos,2026-08,9858.657000000001,0,9858.657000000001,2026-11-11
-volumen|Productos químicos inorgánicos,2026-09,8224.356,0,8224.356,2026-11-11
+volumen|Productos químicos inorgánicos,2026-09,8651.159,0,8224.356,2026-11-11
+volumen|Productos químicos inorgánicos,2026-10,7648.17,0,7648.17,2026-12-16
 volumen|Productos y preparados comestibles diversos,1992-01,141.212,0,141.212,2026-11-11
 volumen|Productos y preparados comestibles diversos,1992-02,303.452,0,303.452,2026-11-11
 volumen|Productos y preparados comestibles diversos,1992-03,198.995,0,198.995,2026-11-11
@@ -59054,7 +59196,8 @@ volumen|Productos y preparados comestibles diversos,2026-05,1511.484,0,1511.484,
 volumen|Productos y preparados comestibles diversos,2026-06,2101.797,0,2101.797,2026-11-11
 volumen|Productos y preparados comestibles diversos,2026-07,3232.5050000000006,0,3232.5050000000006,2026-11-11
 volumen|Productos y preparados comestibles diversos,2026-08,2908.729,0,2908.729,2026-11-11
-volumen|Productos y preparados comestibles diversos,2026-09,3294.152,0,3294.152,2026-11-11
+volumen|Productos y preparados comestibles diversos,2026-09,3604.32,0,3294.152,2026-11-11
+volumen|Productos y preparados comestibles diversos,2026-10,3139.948,0,3139.948,2026-12-16
 volumen|Semillas y frutos oleaginosos,1992-01,0.323,0,0.323,2026-11-11
 volumen|Semillas y frutos oleaginosos,1992-02,20.198,0,20.198,2026-11-11
 volumen|Semillas y frutos oleaginosos,1992-03,1.995,0,1.995,2026-11-11
@@ -59470,6 +59613,7 @@ volumen|Semillas y frutos oleaginosos,2026-06,82.12,0,82.12,2026-11-11
 volumen|Semillas y frutos oleaginosos,2026-07,176.20499999999998,0,176.20499999999998,2026-11-11
 volumen|Semillas y frutos oleaginosos,2026-08,206.463,0,206.463,2026-11-11
 volumen|Semillas y frutos oleaginosos,2026-09,1222.2090000000003,0,1222.2090000000003,2026-11-11
+volumen|Semillas y frutos oleaginosos,2026-10,1057.6649999999997,0,1057.6649999999997,2026-12-16
 volumen|TOTAL,1992-01,96195.56600000004,0,96195.56600000004,2026-11-11
 volumen|TOTAL,1992-02,90770.476,0,90770.476,2026-11-11
 volumen|TOTAL,1992-03,56786.35799999998,0,56786.35799999998,2026-11-11
@@ -59886,7 +60030,8 @@ volumen|TOTAL,2026-05,397417.4030000001,0,397417.4030000001,2026-11-11
 volumen|TOTAL,2026-06,328945.313,0,328945.313,2026-11-11
 volumen|TOTAL,2026-07,768638.101,0,768638.101,2026-11-11
 volumen|TOTAL,2026-08,406833.50299999997,0,406833.50299999997,2026-11-11
-volumen|TOTAL,2026-09,578068.9839999999,0,578068.9839999999,2026-11-11
+volumen|TOTAL,2026-09,593517.3559999999,0,578068.9839999999,2026-11-11
+volumen|TOTAL,2026-10,634142.5659999998,0,634142.5659999998,2026-12-16
 volumen|Tabaco y sus productos,1992-01,0.192,0,0.192,2026-11-11
 volumen|Tabaco y sus productos,1992-02,89.24799999999999,0,89.24799999999999,2026-11-11
 volumen|Tabaco y sus productos,1992-03,11.798,0,11.798,2026-11-11
@@ -60302,6 +60447,7 @@ volumen|Tabaco y sus productos,2026-06,104.332,0,104.332,2026-11-11
 volumen|Tabaco y sus productos,2026-07,188.358,0,188.358,2026-11-11
 volumen|Tabaco y sus productos,2026-08,88.736,0,88.736,2026-11-11
 volumen|Tabaco y sus productos,2026-09,126.47900000000001,0,126.47900000000001,2026-11-11
+volumen|Tabaco y sus productos,2026-10,202.543,0,202.543,2026-12-16
 "volumen|Torta de Soya, Torta de Girasol y Cereales",1992-01,46.135999999999996,0,46.135999999999996,2026-11-11
 "volumen|Torta de Soya, Torta de Girasol y Cereales",1992-02,28.126,0,28.126,2026-11-11
 "volumen|Torta de Soya, Torta de Girasol y Cereales",1992-03,23.717,0,23.717,2026-11-11
@@ -60718,7 +60864,8 @@ volumen|Tabaco y sus productos,2026-09,126.47900000000001,0,126.47900000000001,2
 "volumen|Torta de Soya, Torta de Girasol y Cereales",2026-06,2521.073,0,2521.073,2026-11-11
 "volumen|Torta de Soya, Torta de Girasol y Cereales",2026-07,3699.2490000000003,0,3699.2490000000003,2026-11-11
 "volumen|Torta de Soya, Torta de Girasol y Cereales",2026-08,3273.2490000000007,0,3273.2490000000007,2026-11-11
-"volumen|Torta de Soya, Torta de Girasol y Cereales",2026-09,3160.069,0,3160.069,2026-11-11
+"volumen|Torta de Soya, Torta de Girasol y Cereales",2026-09,3316.1169999999997,0,3160.069,2026-11-11
+"volumen|Torta de Soya, Torta de Girasol y Cereales",2026-10,3184.9670000000006,0,3184.9670000000006,2026-12-16
 volumen|Vehículos de Carretera (incluso aerodeslizadores),1992-01,4488.482999999998,0,4488.482999999998,2026-11-11
 volumen|Vehículos de Carretera (incluso aerodeslizadores),1992-02,4646.216000000001,0,4646.216000000001,2026-11-11
 volumen|Vehículos de Carretera (incluso aerodeslizadores),1992-03,4463.249,0,4463.249,2026-11-11
@@ -61135,4 +61282,5 @@ volumen|Vehículos de Carretera (incluso aerodeslizadores),2026-05,8043.03499999
 volumen|Vehículos de Carretera (incluso aerodeslizadores),2026-06,10596.045000000004,0,10596.045000000004,2026-11-11
 volumen|Vehículos de Carretera (incluso aerodeslizadores),2026-07,21148.416999999994,0,21148.416999999994,2026-11-11
 volumen|Vehículos de Carretera (incluso aerodeslizadores),2026-08,19621.703999999998,0,19621.703999999998,2026-11-11
-volumen|Vehículos de Carretera (incluso aerodeslizadores),2026-09,18822.724000000006,0,18822.724000000006,2026-11-11
+volumen|Vehículos de Carretera (incluso aerodeslizadores),2026-09,19544.206000000002,0,18822.724000000006,2026-11-11
+volumen|Vehículos de Carretera (incluso aerodeslizadores),2026-10,20135.850000000002,0,20135.850000000002,2026-12-16

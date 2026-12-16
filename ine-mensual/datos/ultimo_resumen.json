@@ -1,7 +1,10 @@
 {
- "fecha": "2026-11-15",
+ "fecha": "2026-12-16",
  "fuentes": 24,
  "con_datos_nuevos": [
+  "cemento_consumo",
+  "cemento_ventas",
+  "cemento_produccion",
   "icc_beni",
   "icc_chuquisaca",
   "icc_cochabamba",
@@ -10,7 +13,11 @@
   "icc_pando",
   "icc_potosi",
   "icc_santacruz",
-  "icc_tarija"
+  "icc_tarija",
+  "permisos_superficie",
+  "permisos_numero",
+  "imp_cuci",
+  "imp_micro_2026"
  ],
  "errores": [],
  "atrasadas": [],
