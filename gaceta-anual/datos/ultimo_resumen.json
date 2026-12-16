@@ -1,8 +1,12 @@
 {
- "fecha": "2026-11-15",
+ "fecha": "2026-12-16",
  "empresas": 8,
- "con_memorias_nuevas": [],
- "por_revisar": [],
+ "con_memorias_nuevas": [
+  "gl"
+ ],
+ "por_revisar": [
+  "gl"
+ ],
  "errores": [],
  "atrasadas": [],
  "descubiertas": []
