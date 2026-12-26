@@ -63,6 +63,7 @@ Pendientes o dudas:
 - Nunca inventar datos: un número sin evidencia suficiente se devuelve vacío o con advertencia.
 - Ante ambigüedad, preguntar antes de improvisar.
 - Al cerrar una tarea, Luna actualiza `docs/ESTADO.md`: qué se hizo, qué sigue y las decisiones, con fecha. Máximo una página; lo antiguo se resume.
+- No dejar un `/goal` persistente corriendo sin supervisión: gasta la cuota que comparten ChatGPT y Codex. Todo goal lleva una condición de fin comprobable y se pausa o se borra al terminar.
 
 ### Con Hugo
 
